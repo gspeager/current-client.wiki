@@ -1,0 +1,28 @@
+**[Home](Home)**
+
+**Getting started**
+- [Getting Started](Getting-Started)
+
+**Everyday work**
+- [Working Copy & Staging](Working-Copy-and-Staging)
+- [The Diff Viewer](The-Diff-Viewer)
+- [Committing Changes](Committing-Changes)
+- [Branches](Branches)
+- [Remotes & Syncing](Remotes-and-Syncing)
+
+**History**
+- [History & the Commit Graph](History-and-the-Commit-Graph)
+- [Blame & Bisect](Blame-and-Bisect)
+- [Stashes & Tags](Stashes-and-Tags)
+
+**When things go wrong**
+- [Resolving Conflicts](Resolving-Conflicts)
+- [Undo & Recovering Work](Undo-and-Recovering-Work)
+
+**Insights**
+- [Activity & Repository Health](Activity-and-Repository-Health)
+- [Changelog Generator](Changelog-Generator)
+
+**Configuration**
+- [Settings & Preferences](Settings-and-Preferences)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
