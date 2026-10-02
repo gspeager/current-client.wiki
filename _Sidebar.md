@@ -9,6 +9,7 @@
 - [Committing Changes](Committing-Changes)
 - [Branches](Branches)
 - [Remotes & Syncing](Remotes-and-Syncing)
+- [Signing In to Remotes](Signing-In-to-Remotes)
 
 **History**
 - [History & the Commit Graph](History-and-the-Commit-Graph)

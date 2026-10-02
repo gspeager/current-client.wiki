@@ -6,7 +6,7 @@ From the repository switcher you can:
 
 - **Open** an existing repository with the native folder picker.
 - **Initialize** a new repository in an empty or existing folder.
-- **Clone** a repository by URL — pick a destination folder, then clone. Cloning can be cancelled mid-download.
+- **Clone** a repository by URL — pick a destination folder, then clone. Cloning can be cancelled mid-download. For a private repository you may need to sign in — see [Signing In to Remotes](Signing-In-to-Remotes).
 
 Recently used repositories show up as cards with the repo name, path, current branch, ahead/behind counts, a dirty-changes indicator, and a small commit-activity sparkline. If a recent repository can't be found on disk anymore, its card is disabled and marked "Not found." You can remove any card from the list without deleting anything on disk.
 

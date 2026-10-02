@@ -13,6 +13,8 @@ Listed in the Nav Pane, each remote shows a friendly host label with per-remote 
 - **Push** uploads your commits. If no upstream is set yet, you'll be asked to confirm and it's set for you automatically.
 - All of these can be cancelled mid-operation.
 
+If a remote needs you to sign in, see [Signing In to Remotes](Signing-In-to-Remotes).
+
 A banner nudges you to push or pull when you're ahead or behind your upstream. It's dismissible, and reappears if the count changes.
 
 ## Force push, safely
