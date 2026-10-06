@@ -16,6 +16,8 @@ This wiki is a user manual — it explains what each part of the app does and ho
 - **[Branches](Branches)** — creating, switching, merging, and comparing branches
 - **[Remotes & Syncing](Remotes-and-Syncing)** — fetch, pull, push, and remote safety
 - **[Signing In to Remotes](Signing-In-to-Remotes)** — usernames, access tokens, and saved credentials
+- **[Worktrees & Submodules](Worktrees-and-Submodules)** — several branches checked out at once, nested repositories, and Git LFS
+- **[Search in Files](Search-in-Files)** — finding text across the repository, on any branch or tag
 
 ## History and investigation
 

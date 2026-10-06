@@ -8,6 +8,7 @@ The commit composer sits below the file list in Working Copy.
 - If your team uses [Conventional Commits](https://www.conventionalcommits.org), a type/scope picker appears — it's hidden if that setting is off. History will still detect and show commit types either way.
 - Add co-authors from a picker of recently used authors; this adds proper `Co-authored-by:` trailers.
 - **Amend** prefills the previous commit's message so you can edit and replace it.
+- After **Squash into current** (see [Branches](Branches#merging-and-rebasing)), the message starts out listing the squashed commits, ready to edit.
 - **Allow empty** lets you commit with nothing staged (useful for marker commits).
 - **Sign** signs the commit with GPG; its default comes from your Git configuration.
 

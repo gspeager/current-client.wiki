@@ -1,5 +1,11 @@
 # Getting Started
 
+## Installing
+
+Download the package for your system from the [Releases page](https://github.com/gspeager/current-client/releases): a DMG for macOS, an installer for Windows (x64 or ARM64), or an AppImage, `.deb`, or `.rpm` for Linux.
+
+On Windows, Current Client installs to `C:\Program Files\Current Client`. Installing over 0.1.1 or earlier removes the old `C:\Program Files\Garrett Speager\Current Client` folder. The installer isn't code-signed yet, so Windows SmartScreen warns the first time you run it.
+
 ## Opening a repository
 
 From the repository switcher you can:
@@ -22,11 +28,11 @@ Each tab remembers its own state — the active view, selected file or commit, a
 
 ## The main layout
 
-- **Header bar** — repository tabs, branch switcher, pull/push buttons, and Quick Switch.
-- **Nav Pane** (left, collapsible) — branches, stash, tags, remotes, and the current commit.
+- **Header bar** — repository tabs, branch switcher, fetch/pull/push buttons, and Quick Switch.
+- **Nav Pane** (left, collapsible) — branches, stash, tags, remotes, worktrees, submodules (when the repository has any), and the current commit.
 - **Main area** — four tabs: **Activity**, **Working Copy**, **Branch Graph & History**, and **Changelog**.
 - **Status bar** (bottom) — current branch, repository path, and Git/app version.
 
 ## Quick Switch
 
-Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Quick Switch — a searchable palette for jumping to branches, other open or recent repositories, files, commits, and settings, or running quick actions like fetch, pull, push, or opening a terminal.
+Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Quick Switch — a searchable palette for jumping to branches, other open or recent repositories, files, commits, and settings, or running quick actions like fetch, pull, pull with rebase, push, [search in files](Search-in-Files), or opening a terminal.

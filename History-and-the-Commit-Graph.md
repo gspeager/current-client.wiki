@@ -4,7 +4,7 @@ The **Branch Graph & History** tab shows your commit history as a graph, with ea
 
 ## Browsing
 
-The commit list is virtualized, so it stays fast even in large repositories, and shows ref badges and author identity badges alongside each commit. Clicking a ref badge highlights that branch's ancestor chain and dims everything else.
+The commit list is virtualized, so it stays fast even in large repositories, and shows ref badges and author identity badges alongside each commit. Long branch and tag names are shortened to fit, with the full name on hover. Clicking a ref badge highlights that branch's ancestor chain and dims everything else.
 
 ## Searching and filtering
 
@@ -24,13 +24,16 @@ You can also copy the currently visible graph as ASCII text.
 Right-click any commit for:
 
 - Copy SHA
+- Check out — to look at an old version. You're then on a detached `HEAD`: the header and status bar show `HEAD` and the commit until you check out a branch again.
 - Branch here
 - Export as a patch
 - Reset to here (soft, mixed, or hard)
 
 A hard reset always asks for explicit confirmation, since it discards uncommitted changes and any commits after that point.
 
-Opening a commit shows its full detail: metadata, signature status, changed files with an inline diff, and **Branch here** / **Cherry-pick** / **Revert** actions.
+Opening a commit shows its full detail: metadata, signature status, changed files, and **Branch here** / **Cherry-pick** / **Revert** actions. Clicking a changed file opens its diff in a large window, with the commit's other files beside it.
+
+**Cherry-pick** and **Revert** also work on merge commits, using the changes the merge brought in — so a merged pull request can be backed out in one step.
 
 ## Staying current
 

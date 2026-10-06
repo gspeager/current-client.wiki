@@ -10,6 +10,8 @@
 - [Branches](Branches)
 - [Remotes & Syncing](Remotes-and-Syncing)
 - [Signing In to Remotes](Signing-In-to-Remotes)
+- [Worktrees & Submodules](Worktrees-and-Submodules)
+- [Search in Files](Search-in-Files)
 
 **History**
 - [History & the Commit Graph](History-and-the-Commit-Graph)

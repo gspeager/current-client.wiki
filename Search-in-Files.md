@@ -1,0 +1,15 @@
+# Search in Files
+
+**Search in files** finds text across every file in your repository. Open it with **⌘⇧F** (macOS) or **Ctrl+Shift+F** (Windows/Linux), or choose **Search in files** in Quick Switch.
+
+## Searching
+
+- Type what you're looking for; results update as you type, grouped by file with each matching line.
+- **Search in** chooses where to look: your working tree, including uncommitted changes and untracked files, or any branch or tag — without checking it out.
+- **Match case**, **Whole word**, and **Regular expression** narrow the search.
+
+## Opening a match
+
+When searching your working tree, click a matching line to open the file in your configured editor at that line. Set your editor in [Settings & Preferences](Settings-and-Preferences).
+
+When searching a branch or tag, clicking a match opens that file's history instead, since the version you found may not be the one on disk.
