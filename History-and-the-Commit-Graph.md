@@ -21,7 +21,7 @@ You can also copy the currently visible graph as ASCII text.
 
 ## Acting on a commit
 
-Right-click any commit for:
+Right-click any commit, or use its **More actions** button, for:
 
 - Copy SHA
 - Check out — to look at an old version. You're then on a detached `HEAD`: the header and status bar show `HEAD` and the commit until you check out a branch again.

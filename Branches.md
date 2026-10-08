@@ -5,7 +5,7 @@ The branch list lives in the Nav Pane, and also as a dropdown from the header's 
 ## Basics
 
 - **Click** a branch to check it out.
-- **Right-click** for: Checkout, Merge into current, Merge into current (no fast-forward), Squash into current, Rebase current onto, Compare with current, Set upstream…, Unset upstream, Rename, and Delete — plus, for a branch with an upstream, Delete *upstream* on remote…
+- **Right-click**, or use the row's **More actions** button, for: Checkout, Merge into current, Merge into current (no fast-forward), Squash into current, Rebase current onto, Compare with current, Set upstream…, Unset upstream, Rename, and Delete — plus, for a branch with an upstream, Delete *upstream* on remote…
 - Each branch shows ahead/behind counts against its upstream and when it was last committed to.
 - A branch checked out in another worktree is marked as such — see [Worktrees & Submodules](Worktrees-and-Submodules).
 - If switching would overwrite uncommitted changes, Git refuses and the app says **Uncommitted changes would be overwritten. Commit or stash them first.** — commit or [stash](Stashes-and-Tags) them, then switch.

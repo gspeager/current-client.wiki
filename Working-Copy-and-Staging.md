@@ -18,6 +18,8 @@ A file list sits on the left (switch between a flat list or a folder tree, and f
 
 ## Right-click actions on a file
 
+Right-click a file, or use its **More actions** button:
+
 - Stage / unstage
 - Stash (just this file)
 - Copy path
