@@ -9,9 +9,13 @@ The banner tells you:
 
 ## Resolving a conflict
 
-1. Click a conflicted file to open it.
-2. Edit it to resolve the conflict, then stage it like a normal change.
-3. Once every conflicted file is resolved and staged, the banner's **Continue** button becomes enabled.
+Conflicted files have their own **Conflicted** group in Working Copy. Open one, then use the buttons above its diff, or right-click it in the list:
+
+- **Keep main's version** or **Keep feature-x's version** resolves the whole file with one side, named by branch, and marks it resolved. The other side's changes to that file are discarded, so it asks first. During a rebase the branch you're rebasing onto and the branch being rebased are named the same way, so you don't have to remember which one Git calls "ours". If one side deleted the file, its button says **Keep it deleted, as in main**. This works for binary files too.
+- **Open in editor** opens that file in your editor at its first conflict marker.
+- **Mark resolved** marks the file resolved once you've edited it. If it still has conflict markers, it asks before marking it.
+
+Once every conflicted file is resolved, the banner's **Continue** button becomes enabled.
 
 ## Backing out
 
