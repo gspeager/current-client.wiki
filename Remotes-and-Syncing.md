@@ -13,7 +13,7 @@ Listed in the Nav Pane, each remote shows a friendly host label with per-remote 
 - **Pull with rebase** replays your local commits on top of the upstream instead of merging: Shift-click the header's Pull button, or choose **Pull (rebase)** from the menu beside it or in Quick Switch.
 - **Pull (merge)**, in the same menu and in Quick Switch, merges the upstream into your branch whatever your `pull.rebase` setting says.
 - **Push** uploads your commits. If no upstream is set yet, you'll be asked to confirm and it's set for you automatically.
-- All of these can be cancelled mid-operation.
+- All of these can be cancelled mid-operation. Their progress and any error show in the tab of the repository they're for, and keep running if you switch to another tab.
 
 If a remote needs you to sign in, see [Signing In to Remotes](Signing-In-to-Remotes).
 
