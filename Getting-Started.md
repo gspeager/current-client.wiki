@@ -33,7 +33,7 @@ Each tab remembers its own state — the active view, selected file or commit, a
 - **Header bar** — repository tabs, branch switcher, fetch/pull/push buttons, and Quick Switch.
 - **Nav Pane** (left, collapsible) — branches, stash, tags, remotes, worktrees, submodules (when the repository has any), and the current commit.
 - **Main area** — four tabs: **Working Copy**, **Branch Graph & History**, **Activity**, and **Changelog**. A repository opens on Working Copy.
-- **Status bar** (bottom) — current branch, repository path, and Git/app version.
+- **Status bar** (bottom) — current branch, repository path (click it to copy the full path), and Git/app version.
 
 ## Quick Switch
 
