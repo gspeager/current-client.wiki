@@ -6,6 +6,8 @@ Download the package for your system from the [Releases page](https://github.com
 
 On Windows, Current Client installs to `C:\Program Files\Current Client`. Installing over 0.1.1 or earlier removes the old `C:\Program Files\Garrett Speager\Current Client` folder. The installer isn't code-signed yet, so Windows SmartScreen warns the first time you run it.
 
+Current Client uses the Git already installed on your computer, version 2.23 or later. If it can't find one, it says so and offers **Download Git**, a way to point it at a Git you've installed elsewhere, and **Check again**. On a Mac, Git comes with Apple's Command Line Tools: without them, Current Client offers **Install Command Line Tools**, which opens Apple's installer (a few minutes), then **Check again**. A Git installed with Homebrew works too.
+
 ## Opening a repository
 
 From the repository switcher you can:
