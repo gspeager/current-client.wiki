@@ -18,7 +18,7 @@
 Reachable from Quick Switch or the Nav Pane's icon rail (when collapsed):
 
 - Open Terminal
-- Reveal in File Explorer
+- Reveal in Finder (macOS), Reveal in File Explorer (Windows) or Open in File Manager (Linux)
 - Open in editor
 - Undo last operation
 - Reflog
