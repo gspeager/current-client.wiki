@@ -11,7 +11,7 @@ The commit list is virtualized, so it stays fast even in large repositories, and
 The toolbar lets you filter by:
 
 - Free-text search (subject, author, or SHA)
-- Branch (current, all, or a specific one)
+- Branch: all branches (the default), the current branch, or a specific one. Your choice is remembered next time; if that branch no longer exists, History shows all branches.
 - Date range
 - Author
 - Commit type (if you use Conventional Commits) — including a dedicated filter for breaking changes
