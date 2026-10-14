@@ -4,7 +4,7 @@ Git rarely deletes anything right away, and Current Client gives you two ways to
 
 ## Undo last operation
 
-Found in the Nav Pane's workspace actions. This reverses whatever most recently moved your branch: a commit, amend, merge, pull, rebase, reset, cherry-pick, revert, or branch switch.
+Found in the Nav Pane's row of Workspace buttons, as the curved-arrow icon. This reverses whatever most recently moved your branch: a commit, amend, merge, pull, rebase, reset, cherry-pick, revert, or branch switch.
 
 - The confirmation explains what will happen in plain language, plus the equivalent Git command (for example, "Same as `git reset --soft <sha>`").
 - If undoing would remove a commit that's already been pushed, the confirmation is styled as destructive to make that clear.

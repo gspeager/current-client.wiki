@@ -31,7 +31,7 @@ Each tab remembers its own state — the active view, selected file or commit, a
 ## The main layout
 
 - **Header bar** — repository tabs, branch switcher, fetch/pull/push buttons, and Quick Switch.
-- **Nav Pane** (left, collapsible) — branches, stash, tags, remotes, worktrees, submodules (when the repository has any), and the current commit.
+- **Nav Pane** (left, collapsible) — a row of Workspace buttons at the top (Open Terminal, reveal in your file manager, Open in Editor, Undo, Reflog, Bisect, Import Patch; hover one for its name), then branches, stash, tags, remotes, worktrees, submodules (when the repository has any), and the current commit.
 - **Main area** — four tabs: **Working Copy**, **Branch Graph & History**, **Activity**, and **Changelog**. A repository opens on Working Copy.
 - **Status bar** (bottom) — current branch, repository path (click it to copy the full path), and Git/app version.
 
