@@ -6,6 +6,8 @@ The **Working Copy** tab is where you review and stage changes before committing
 
 A file list sits on the left (switch between a flat list or a folder tree, and filter by typing), with the diff for the selected file on the right. Files are grouped into **Staged** and **Unstaged** sections; during a merge or rebase, a **Conflicted** section appears too. A file can appear in both Staged and Unstaged at once if you've staged part of it and kept editing.
 
+Working Copy opens the first changed file straight away: a conflicted one if there is one, then unstaged, then staged. When the open file is staged, discarded or committed, the next file in its list opens.
+
 **Expand diff** hides the file list so the diff runs across to the sidebar — handy for long or wide changes. **Show file list** brings it back.
 
 ## Staging and unstaging
