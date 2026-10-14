@@ -16,7 +16,7 @@ A dedicated card flags things worth knowing about:
 
 - Branches that have gone stale (no activity past a configurable number of days)
 - Commits you haven't pushed yet
-- Whether your working tree is clean
+- Whether a merge, rebase or similar has stopped on conflicts. Uncommitted changes are shown too, but not counted as an issue, since having them is normal while you work.
 - A warning if loose objects have built up past a threshold, suggesting it's time to clean up
 
 ## Maintenance
