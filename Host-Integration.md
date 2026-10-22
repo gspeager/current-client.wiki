@@ -42,6 +42,10 @@ A branch whose upstream has a merge request / pull request shows a small square 
 
 With integration on, commits in History and branch tips in the sidebar show a small square in the pipeline's color: green passed, red failed, amber canceled, an outline while running or pending. Results for commits are fetched as they scroll into view, in batches and never twice for the same commit until the next refresh; branch tips and open merge requests get theirs on refresh. Click a square to see the pipeline's jobs with their stage, status and duration, and **Open on host** for the pipeline page.
 
+## Hover cards
+
+Rest the pointer on a merge request marker, a CI square or a `#123` / `!45` reference in a commit message or branch name (or give it keyboard focus) and a card shows what Current Client already knows: the merge request's title, author, state, branches, CI and unresolved threads; the pipeline's state and failed jobs; the issue's title and state. Hovering never contacts the host. Issue titles are fetched when a page of history that mentions them loads, each once until the next refresh. With integration off, a card shows the number and the link and says the rest needs the host.
+
 ## The host indicator
 
 While integration is on for the current repository, the status bar shows the API host actually contacted (`api.github.com`, not just `github.com`) and when it was last asked: "no requests yet", "last request 2m ago", or "request in flight". The promise can be watched, not just read. Clicking it opens Settings.
