@@ -36,6 +36,10 @@ Selecting a commit opens the inspector, a fixed-width pane on the right: author,
 
 **Cherry-pick** and **Revert** also work on merge commits, using the changes the merge brought in — so a merged pull request can be backed out in one step.
 
+## Links to issues and merge requests
+
+Issue and merge request references in a commit's subject or body are links: `#123`, `!45` on GitLab hosts, and `group/project#12`. Clicking one opens the page on your Git host in your browser. The links are built from the remote's URL alone, so they work without signing in to anything and make no request until you click. github.com and gitlab.com are recognised by name; a self-hosted server gets GitLab-style links when its name contains "gitlab" or the project is in a nested group, and GitHub-style links otherwise.
+
 ## Staying current
 
 New commits that arrive since you last looked briefly flash in the list. Go to anything (**⌘K**/**Ctrl+K**) can jump straight to a commit you search for.
