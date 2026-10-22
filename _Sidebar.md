@@ -28,4 +28,5 @@
 
 **Configuration**
 - [Settings & Preferences](Settings-and-Preferences)
+- [Host Integration](Host-Integration)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)

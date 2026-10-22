@@ -26,6 +26,10 @@ Open Settings from the gear icon in the header, or jump to it from Quick Switch 
 
 - Background fetch interval — off by default, so nothing reaches the network unless you ask it to.
 
+## Integrations
+
+Per-host switches for GitLab and GitHub integration, off by default, with the provider type, API address, token and a connection test for each host. See [Host Integration](Host-Integration).
+
 ## Identity colors
 
 Author badge colors are assigned automatically and consistently, but you can override any author's color here, or from the color swatch on a commit's detail panel. Overrides can be reset at any time.

@@ -1,0 +1,32 @@
+# Host Integration
+
+Current Client can show what your Git host knows about a repository: merge requests / pull requests, CI results and review threads, from GitLab (gitlab.com or self-managed) and GitHub (github.com or Enterprise Server). It is **off until you turn it on, per host**, and nothing contacts a host's API before then.
+
+## Turning it on
+
+When you open a repository whose remote is on a supported host, Current Client asks once:
+
+> Turn on GitLab integration? Turns on GitLab integration for gitlab.example.com. Current Client calls its API when you open merge requests or refresh, and at no other time. Nothing is sent until then.
+
+**Enable** turns it on. **Not now** is remembered for that host; you can turn it on later in Settings. Showing the prompt makes no request: the host is read from the remote's address.
+
+## Settings → Integrations
+
+Every host found in the open repository's remotes is listed, with any you added by hand (**Add host…**). For each:
+
+- **The switch.** Off by default. While it is on, the host's API may be contacted when you open merge requests or refresh. Turning it off clears everything fetched from the host.
+- **Provider.** GitHub or GitLab. github.com and gitlab.com are recognized; for your own server the type is guessed from its name and you can correct it. Links to the host follow this choice.
+- **API address.** Derived from the provider (`https://<host>/api/v4` for GitLab, `https://api.github.com` for github.com, `https://<host>/api/v3` for GitHub Enterprise Server) and editable for unusual installs, such as a custom port or GitLab served under a path.
+- **Credential.** With no token saved, Current Client asks Git's own credential helper for the host, so if Git Credential Manager already signs you in, there is nothing to set up. **Set token…** saves a personal access token with Git's credential helper (your keychain, Git Credential Manager, `store`…); Current Client never stores it itself. Read-only scope is enough: GitLab `read_api`, or GitHub read access to pull requests, checks, contents and issues. **Remove token** hands it back to the helper to delete.
+- **Test connection.** Asks the host who the token belongs to, through the same rules as every other request. It is the only thing on this page that contacts the host, and only while the switch is on.
+- **Remove.** Forgets the host's settings and, if one was saved, its token.
+
+If Git is configured with `http.sslVerify = false` for the API address, the host shows a warning. Certificate checks are never turned off; point Git's `http.sslCAInfo` at your certificate authority instead, and Current Client will trust it the way Git does.
+
+## The host indicator
+
+While integration is on for the current repository, the status bar shows the API host actually contacted (`api.github.com`, not just `github.com`) and when it was last asked: "no requests yet", "last request 2m ago", or "request in flight". The promise can be watched, not just read. Clicking it opens Settings.
+
+## What is contacted, and when
+
+Only the host your remote already points at, only while its switch is on, and only on a refresh: opening a host panel, its refresh button, or a fetch or pull you start. Switching branches, scrolling history or hovering never makes a request. The full list of endpoints, triggers and token scopes is in the repository's [integrations guide](https://github.com/gspeager/current-client/blob/main/docs/integrations.md).
