@@ -36,4 +36,4 @@ Author badge colors are assigned automatically and consistently, but you can ove
 
 ## Support
 
-A **Diagnostics** button copies your app and Git version, OS, and the last 20 errors shown to the clipboard, for sharing when troubleshooting. Repository paths are deliberately left out, and nothing is ever sent anywhere automatically.
+A **Diagnostics** button copies your app and Git version, OS, which hosts integration is on for, and the last 20 errors shown to the clipboard, for sharing when troubleshooting. Repository paths, tokens and host answers are deliberately left out, **Leave out hostnames** replaces host names too, and nothing is ever sent anywhere automatically.
