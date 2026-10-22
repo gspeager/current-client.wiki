@@ -41,4 +41,4 @@ The **Open repository** dialog (the **+** in the header, **Open another…** in 
 
 ## Go to anything
 
-Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Go to anything — a palette for jumping to branches, other open or recent repositories, files, commits, and settings, or running actions like fetch, pull, pull with rebase, push, [search in files](Search-in-Files), or opening a terminal.
+Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Go to anything — a palette for jumping to branches, other open or recent repositories, files, commits, and settings, or running actions like fetch, pull, pull with rebase, push, [search in files](Search-in-Files), or any of the Toolbox's actions (Open Terminal, Undo last operation, Reflog, Bisect, Apply patch…) by name.
