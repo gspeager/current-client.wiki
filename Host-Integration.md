@@ -38,6 +38,10 @@ Images in descriptions are shown as links and never loaded, so a description can
 
 When the branch you have checked out has a merge request / pull request, the top of the Branches sidebar shows it: number, title, state, target branch, the CI result with the failed jobs named, and unresolved threads, with **Details** to open it in the merge request tab and **Open on host**. It updates with each refresh and never contacts the host on its own.
 
+## Conflict forecast
+
+Before you open a merge request, Current Client can tell you whether your branch would conflict with someone else's open one. On each refresh it fetches the heads of the open merge requests that target the same base as your branch (newest first, up to 20) and merges each with your branch in memory, without touching your working copy. The Branches sidebar then lists "Conflicts with !138 by Ada in app/x.go", or says none of the checked ones conflict, and the merge request tab shows the same from the other side when you select one. Nothing about your local work is sent to the host; fetching the heads is ordinary Git traffic to your remote.
+
 ## Merge requests and pull requests on branches
 
 A branch whose upstream has a merge request / pull request shows a small square marker after its name in the Branches sidebar, and beside its remote-tracking ref in the History graph. With integration off, the marker shows the number alone, found through Git when you fetch (on GitLab the state can't be told that way, so it stays unknown). With integration on, a fetch or pull also refreshes the host's open merge requests, and the marker shows the state (draft, open, merged, closed) and the CI result as a colored dot. Hover it for the title; click it to open the merge request on the host.
