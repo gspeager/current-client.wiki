@@ -38,6 +38,10 @@ Images in descriptions are shown as links and never loaded, so a description can
 
 A branch whose upstream has a merge request / pull request shows a small square marker after its name in the Branches sidebar, and beside its remote-tracking ref in the History graph. With integration off, the marker shows the number alone, found through Git when you fetch (on GitLab the state can't be told that way, so it stays unknown). With integration on, a fetch or pull also refreshes the host's open merge requests, and the marker shows the state (draft, open, merged, closed) and the CI result as a colored dot. Hover it for the title; click it to open the merge request on the host.
 
+## CI results
+
+With integration on, commits in History and branch tips in the sidebar show a small square in the pipeline's color: green passed, red failed, amber canceled, an outline while running or pending. Results for commits are fetched as they scroll into view, in batches and never twice for the same commit until the next refresh; branch tips and open merge requests get theirs on refresh. Click a square to see the pipeline's jobs with their stage, status and duration, and **Open on host** for the pipeline page.
+
 ## The host indicator
 
 While integration is on for the current repository, the status bar shows the API host actually contacted (`api.github.com`, not just `github.com`) and when it was last asked: "no requests yet", "last request 2m ago", or "request in flight". The promise can be watched, not just read. Clicking it opens Settings.
