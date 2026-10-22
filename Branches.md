@@ -47,3 +47,7 @@ To remove a branch from its remote, right-click it and choose **Delete *upstream
 A small warning triangle appears next to any local branch that would conflict with your current branch if merged — hover it to see which files would conflict. Remote-tracking branches that would conflict are also called out separately. A branch touching the same files that would still merge cleanly is *not* flagged.
 
 > This prediction needs Git 2.38 or later. On older Git versions it's simply hidden — the rest of the app still works normally (its own minimum is Git 2.23).
+
+## Merge requests and pull requests
+
+With [host integration](Host-Integration), a branch whose upstream has a merge request / pull request shows a square marker with its number after the branch name, and its state and CI result once the host is on. Click it to open the merge request on the host.

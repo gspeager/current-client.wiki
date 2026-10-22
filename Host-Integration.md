@@ -23,6 +23,10 @@ Every host found in the open repository's remotes is listed, with any you added 
 
 If Git is configured with `http.sslVerify = false` for the API address, the host shows a warning. Certificate checks are never turned off; point Git's `http.sslCAInfo` at your certificate authority instead, and Current Client will trust it the way Git does.
 
+## Merge requests and pull requests on branches
+
+A branch whose upstream has a merge request / pull request shows a small square marker after its name in the Branches sidebar, and beside its remote-tracking ref in the History graph. With integration off, the marker shows the number alone, found through Git when you fetch (on GitLab the state can't be told that way, so it stays unknown). With integration on, a fetch or pull also refreshes the host's open merge requests, and the marker shows the state (draft, open, merged, closed) and the CI result as a colored dot. Hover it for the title; click it to open the merge request on the host.
+
 ## The host indicator
 
 While integration is on for the current repository, the status bar shows the API host actually contacted (`api.github.com`, not just `github.com`) and when it was last asked: "no requests yet", "last request 2m ago", or "request in flight". The promise can be watched, not just read. Clicking it opens Settings.
