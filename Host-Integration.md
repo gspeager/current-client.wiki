@@ -23,6 +23,17 @@ Every host found in the open repository's remotes is listed, with any you added 
 
 If Git is configured with `http.sslVerify = false` for the API address, the host shows a warning. Certificate checks are never turned off; point Git's `http.sslCAInfo` at your certificate authority instead, and Current Client will trust it the way Git does.
 
+## The Merge requests / Pull requests tab
+
+While integration is on for a repository, a tab named **Merge requests** (GitLab) or **Pull requests** (GitHub) lists the open ones: number, title, author, branches, labels, CI result and when each was updated, with an **Authored by me** filter. The list comes from the last refresh; opening the tab the first time refreshes it, and so does **Refresh**, a fetch or a pull. Background fetch refreshes it too, so there is no separate setting.
+
+Select one to read its description, see its branches, labels, CI and whether the host reports conflicts, and:
+
+- **Check out locally** fetches the merge request's commits from the remote, with Git's own credentials, and creates a local branch named after its source branch (`owner/branch` for one from a fork). From there the diff, history and blame views work as usual. A branch of that name that already exists is checked out as it is.
+- **Open on host** opens it in your browser.
+
+Images in descriptions are shown as links and never loaded, so a description cannot make the app contact anything but the host.
+
 ## Merge requests and pull requests on branches
 
 A branch whose upstream has a merge request / pull request shows a small square marker after its name in the Branches sidebar, and beside its remote-tracking ref in the History graph. With integration off, the marker shows the number alone, found through Git when you fetch (on GitLab the state can't be told that way, so it stays unknown). With integration on, a fetch or pull also refreshes the host's open merge requests, and the marker shows the state (draft, open, merged, closed) and the CI result as a colored dot. Hover it for the title; click it to open the merge request on the host.
