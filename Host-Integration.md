@@ -31,6 +31,10 @@ Whether integration is on or off, right-click a commit, a branch, a file in a co
 
 After you push a branch that has no merge request yet, a line above the views offers **Create merge request** (or pull request). It opens the host's own pre-filled form in your browser, using the link the host printed when it did. The same action is in the branch's menu and in the sidebar section for your branch. This works with integration off; nothing is sent to show it.
 
+## Creating a merge request in the app
+
+With integration on, **Create merge request** opens a form right in the app: the title and description are filled in from your branch's commits and your repository's merge request template, the target is the default branch, and there is a draft toggle. If the branch isn't pushed yet, it is pushed first. This is the one thing that needs a token with write access (GitLab `api` scope; GitHub write access to pull requests); with a read-only token the app tells you which scope is missing, and the host's own form is still one click away. The new merge request appears on the branch at once.
+
 ## The Merge requests / Pull requests tab
 
 While integration is on for a repository, a tab named **Merge requests** (GitLab) or **Pull requests** (GitHub) lists the open ones: number, title, author, branches, labels, CI result and when each was updated, with an **Authored by me** filter. The list comes from the last refresh; opening the tab the first time refreshes it, and so does **Refresh**, a fetch or a pull. Background fetch refreshes it too, so there is no separate setting.
