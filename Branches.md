@@ -38,6 +38,10 @@ Deleting a branch with unmerged commits is blocked by default; you'll be asked t
 
 To remove a branch from its remote, right-click it and choose **Delete *upstream* on remote…** (for example **Delete origin/feature/login on remote…**), or right-click a remote branch in the branch dropdown and choose **Delete on remote…**. It always asks for confirmation first.
 
+## Cleaning up merged branches
+
+Branches merged on a host with a squash or a rebase don't look merged to Git, so they pile up locally. The broom icon in the Branches header, **Clean up merged branches**, lists the local branches whose work is already on the default branch, squash and rebase merges included, each with why: **Merged into origin/main**, or, with host integration on, the merge request or pull request it was merged as. Branches with an upstream are considered; a branch with commits newer than what was merged is marked **Newer commits** and starts unselected. Pick the ones to delete and choose **Delete N branches**. If the branch you have checked out is among them, the default branch is checked out and pulled first. The same **Undo** as for a single deletion recreates all of them at their old tips. Building the list never contacts the host; what it knows about merged changes comes from the last refresh.
+
 ## Comparing branches
 
 "Compare with current" opens a two-branch comparison: pick any two refs and see the changed files with a full diff for each, without checking anything out.
