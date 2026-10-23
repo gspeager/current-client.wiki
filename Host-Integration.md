@@ -23,6 +23,10 @@ Every host found in the open repository's remotes is listed, with any you added 
 
 If Git is configured with `http.sslVerify = false` for the API address, the host shows a warning. Certificate checks are never turned off; point Git's `http.sslCAInfo` at your certificate authority instead, and Current Client will trust it the way Git does.
 
+## Open on host
+
+Whether integration is on or off, right-click a commit, a branch, a file in a commit or in Working Copy, or use a tag's button, and **Open on host** opens the same thing in your browser: the commit page, the file at that commit, the branch's merge request (or its tree), the tag. **Open repository on host** in Quick Switch opens the repository's home page. These are built from the remote's address and contact nothing.
+
 ## The Merge requests / Pull requests tab
 
 While integration is on for a repository, a tab named **Merge requests** (GitLab) or **Pull requests** (GitHub) lists the open ones: number, title, author, branches, labels, CI result and when each was updated, with an **Authored by me** filter. The list comes from the last refresh; opening the tab the first time refreshes it, and so does **Refresh**, a fetch or a pull. Background fetch refreshes it too, so there is no separate setting.
