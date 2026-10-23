@@ -1,6 +1,6 @@
 # Host Integration
 
-Current Client can show what your Git host knows about a repository: merge requests / pull requests, CI results and review threads, from GitLab (gitlab.com or self-managed) and GitHub (github.com or Enterprise Server). It is **off until you turn it on, per host**, and nothing contacts a host's API before then.
+Current Client can show what your Git host knows about a repository: merge requests / pull requests, CI results and review threads, from GitLab (gitlab.com or self-managed, 16.0 or newer) and GitHub (github.com or Enterprise Server 3.11 or newer; older servers get everything but protected-branch warnings). It is **off until you turn it on, per host**, and nothing contacts a host's API before then.
 
 ## Turning it on
 
@@ -64,7 +64,7 @@ A branch whose upstream has a merge request / pull request shows a small square 
 
 ## Review threads
 
-When your checked-out branch has a merge request, its review threads come along with each refresh. Open a file in Working Copy, or a file's diff from History, and each thread appears under the line it was left on: who wrote it, when, and the comment. Resolved threads are collapsed to one line; click to expand. Threads whose code has changed since, or on lines the diff doesn't show, are listed under the diff with their original line. File lists show how many unresolved threads each file has, and the count in the sidebar's merge request section opens the first file that has one. Replying, resolving and approving stay on the host.
+When your checked-out branch has a merge request, its review threads come along with each refresh. Open a file in Working Copy, or a file's diff from History, and each thread appears under the line it was left on: who wrote it, when, and the comment. Resolved threads are collapsed to one line; click to expand. Threads whose code has changed since, or on lines the diff doesn't show, are listed under the diff with their original line. File lists show how many unresolved threads each file has, and the count in the sidebar's merge request section opens the first file that has one. Replying, resolving and approving stay on the host. On GitHub, the threads are the review comments on the code; GitHub's REST API doesn't say whether a thread was resolved, so all of them count as unresolved there, and CI combines check runs and commit statuses into one result.
 
 ## CI results
 
