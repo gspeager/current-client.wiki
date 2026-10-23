@@ -37,14 +37,16 @@ With integration on, **Create merge request** opens a form right in the app: the
 
 ## The Merge requests / Pull requests tab
 
-While integration is on for a repository, a tab named **Merge requests** (GitLab) or **Pull requests** (GitHub) lists the open ones: number, title, author, branches, labels, CI result and when each was updated, with an **Authored by me** filter. The list comes from the last refresh; opening the tab the first time refreshes it, and so does **Refresh**, a fetch or a pull. Background fetch refreshes it too, so there is no separate setting.
+While integration is on for a repository, a tab named **Merge requests** (GitLab) or **Pull requests** (GitHub) lists the open ones as cards: number, CI result, title, branches and when each was updated. The header names the host and when the list was last refreshed, filters it to **Open**, **Mine** or **Closed**, and holds **Refresh** and **New merge request**, which opens the in-app form for the branch you have checked out (disabled, saying why, when that branch already has one). The list comes from the last refresh; opening the tab the first time refreshes it, and so does **Refresh**, a fetch or a pull. Background fetch refreshes it too, so there is no separate setting. **Closed** asks the host for its most recent merged and closed ones the first time you choose it, then remembers them until the next refresh.
 
-Select one to read its description, see its branches, labels, CI and whether the host reports conflicts, and:
+Select one to see its author, branches, checks, conflicts and labels, and:
 
 - **Check out locally** fetches the merge request's commits from the remote, with Git's own credentials, and creates a local branch named after its source branch (`owner/branch` for one from a fork). From there the diff, history and blame views work as usual. A branch of that name that already exists is checked out as it is.
-- **Open on host** opens it in your browser.
+- **Open on gitlab.com** (or whichever host) opens it in your browser.
 
-Images in descriptions are shown as links and never loaded, so a description cannot make the app contact anything but the host.
+Below the actions, five tabs: **Overview** is the description, **Checks** the jobs of its latest pipeline, **Threads** its review discussions, **Files** what it changes with line counts, and **Commits** its commits. The refresh brings the overview; each of the other four is asked for the first time you open it, once per merge request until the next refresh, and the tab shows a count once it knows one.
+
+Images in descriptions are shown as links and never loaded, so a description cannot make the app contact anything but the host. A line under the list says when the host is contacted and links to the integration settings.
 
 ## Your branch's merge request
 
@@ -80,8 +82,8 @@ When you push, force-push, push a branch for the first time or delete a branch o
 
 ## The host indicator
 
-While integration is on for the current repository, the status bar shows the API host actually contacted (`api.github.com`, not just `github.com`) and when it was last asked: "no requests yet", "last request 2m ago", or "request in flight". The promise can be watched, not just read. Clicking it opens Settings.
+While integration is on for the current repository, the status bar shows the API host actually contacted (`api.github.com`, not just `github.com`), the request budget it last reported ("42 of 60 requests left", with the reset time once it is spent), and when it was last asked: "no requests yet", "last request 2m ago", or "request in flight". The promise can be watched, not just read. Clicking it opens Settings.
 
 ## What is contacted, and when
 
-Only the host your remote already points at, only while its switch is on, and only on a refresh: opening a host panel, its refresh button, or a fetch or pull you start. Switching branches, scrolling history or hovering never makes a request. The full list of endpoints, triggers and token scopes is in the repository's [integrations guide](https://github.com/gspeager/current-client/blob/main/docs/integrations.md).
+Only the host your remote already points at, only while its switch is on, and only on a refresh: opening a host panel, its refresh button, or a fetch or pull you start. Beyond that, a click asks for what the refresh didn't bring: the **Closed** filter, a merge request's **Checks**, **Threads**, **Files** or **Commits** tab, a CI mark, and CI results for commits as they scroll into view, each once until the next refresh. Switching branches or hovering never makes a request. The full list of endpoints, triggers and token scopes is in the repository's [integrations guide](https://github.com/gspeager/current-client/blob/main/docs/integrations.md).
