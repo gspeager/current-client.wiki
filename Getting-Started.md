@@ -30,10 +30,10 @@ Each tab remembers its own state — the active view, selected file or commit, a
 
 ## The main layout
 
-- **Header bar** — repository tabs, branch switcher, fetch/pull/push buttons, and Go to anything.
+- **Header bar** — repository tabs and the branch switcher, then **Fetch**, **Pull** and **Push**, each with a menu of its other forms, then Go to anything, Settings and your identity badge.
 - **Nav Pane** (left, collapsible) — the HEAD commit on one line at the top (click it to open the commit), your branch's pull request when it has one, then Branches, Stash, Tags, Remotes, Worktrees and Submodules (when the repository has any). Every section folds from its header and keeps its count and add button while closed; an empty section starts closed, and what you open or close is remembered per repository. At the bottom, **Open in** (Terminal, your file manager, your editor, and the host when the repository has one) and **Tools** (Undo, Reflog, Bisect, Import patch, and Maintenance). Collapsed, the pane is a rail of the same actions and sections.
 - **Main area** — the tabs **Changes** (with the count of changed files), **History**, **Pull requests** or **Merge requests** when host integration is on, **Activity**, and **Changelog**. A repository opens on Changes.
-- **Status bar** (bottom) — current branch, repository path (click it to copy the full path), and Git/app version.
+- **Status bar** (bottom) — current branch, when the repository was last fetched, the host line when integration is on, the repository's name (hover for its path, click to copy it), and Git/app version.
 
 ## Go to anything
 

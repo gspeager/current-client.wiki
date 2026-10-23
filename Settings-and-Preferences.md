@@ -24,6 +24,7 @@ Open Settings from the gear icon in the header, or jump to it from Go to anythin
 
 ## Network
 
+- Prune on fetch — every fetch also forgets remote branches that are gone from the remote. Off, **Fetch and prune** in the header's Fetch menu does it once.
 - Background fetch interval — off by default, so nothing reaches the network unless you ask it to.
 
 ## Integrations

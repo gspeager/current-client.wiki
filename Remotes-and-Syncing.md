@@ -8,11 +8,11 @@ Listed in the Nav Pane, each remote shows its name and host (or, for a remote on
 
 ## Fetch, pull, push
 
-- **Fetch** downloads new commits without touching your working copy or current branch. The header's **Fetch** button, next to "fetched … ago", fetches all remotes; tick **Prune** beside it to also remove remote branches that were deleted on the remote. The Prune choice is remembered.
+- **Fetch** downloads new commits without touching your working copy or current branch. The header's **Fetch** button fetches `origin` (or your first remote); its menu has **Fetch and prune**, which also forgets remote branches that were deleted on the remote, and **Fetch all remotes**. Hover the button for when the repository was last fetched; the status bar says so too. To prune on every fetch, turn on **Prune on fetch** in Settings → Network.
 - **Pull** brings your current branch up to date using its configured upstream, following your Git `pull.rebase` setting.
 - **Pull with rebase** replays your local commits on top of the upstream instead of merging: Shift-click the header's Pull button, or choose **Pull (rebase)** from the menu beside it or in Go to anything.
 - **Pull (merge)**, in the same menu and in Go to anything, merges the upstream into your branch whatever your `pull.rebase` setting says.
-- **Push** uploads your commits. If no upstream is set yet, you'll be asked to confirm and it's set for you automatically.
+- **Push** uploads your commits. If no upstream is set yet, you'll be asked to confirm and it's set for you automatically. The Push menu has **Push tags**, **Set upstream…** and **Force-push (with lease)…**, which asks first and never overwrites commits someone else pushed since your last fetch; shift-clicking Push does the same.
 - All of these can be cancelled mid-operation. Their progress and any error show in the tab of the repository they're for, and keep running if you switch to another tab.
 
 If a remote needs you to sign in, see [Signing In to Remotes](Signing-In-to-Remotes).
