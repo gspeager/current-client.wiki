@@ -32,7 +32,7 @@ A commit has one list of actions, in the same order wherever you find it — the
 - Copy SHA
 - Open on host, when the repository has one
 
-Selecting a commit opens the inspector, a fixed-width pane on the right: author, when it was committed, its parent, how many files changed, the branches it is on, its signature status, and the changed files. The first four actions are buttons there and the rest are under **More**. The author's badge colour is the control next to the name. Clicking a changed file opens its diff in a large window, with the commit's other files beside it.
+Selecting a commit opens the inspector, a fixed-width pane on the right: author, when it was committed, its parent, how many files changed, the branches it is on, its signature status, and the changed files. The first four actions are buttons there and the rest are under **More**. The author's badge colour is the control next to the name. Clicking a changed file shows its diff in place of the graph, with **History** at the top left to go back; the inspector stays, so you can move between the commit's files there.
 
 **Cherry-pick** and **Revert** also work on merge commits, using the changes the merge brought in — so a merged pull request can be backed out in one step.
 

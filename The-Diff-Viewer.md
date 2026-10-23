@@ -5,7 +5,7 @@ The same diff viewer shows up throughout the app — in Changes, commit details,
 ## Reading a diff
 
 - Toggle between **side-by-side** and **unified** view.
-- **Wrap lines** in the diff toolbar turns line wrapping off, so each line stays on one row. Side by side, each half then has its own scroll bars, and scrolling one side scrolls the other to match; unified, the diff scrolls sideways. The choice is remembered everywhere in the app.
+- **Wrap lines**, in the diff header's **View** menu, turns line wrapping off, so each line stays on one row. Side by side, each half then has its own scroll bars, and scrolling one side scrolls the other to match; unified, the diff scrolls sideways. The choice is remembered everywhere in the app.
 - Changed lines are highlighted down to the word level, not just the whole line, so you can see exactly what changed.
 - Code gets syntax highlighting.
 - Long stretches of unchanged lines collapse automatically — click to expand them if you need the context.
@@ -21,7 +21,7 @@ Click the line number of a changed line to select it; Shift-click another to sel
 
 ## Special cases
 
-- **Whitespace** — an "Ignore whitespace" checkbox hides whitespace-only changes. You can set the default for this in Settings.
+- **Whitespace** — **Ignore whitespace**, in the same **View** menu, hides whitespace-only changes. You can set the default for this in Settings.
 - **Images** — PNG, JPEG, GIF, WebP, BMP, ICO, AVIF, and SVG files are shown as images: side by side, with a swipe slider, or as an onion skin that fades one over the other. SVG files can switch between the image and their text diff.
 - **Other binary files** — shown as a placeholder rather than an attempted (and meaningless) text diff.
 - **Submodules** — a changed submodule lists the commits it moved between, instead of two commit hashes. See [Worktrees & Submodules](Worktrees-and-Submodules).

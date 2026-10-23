@@ -14,7 +14,7 @@ This only works for operations Current Client itself just performed, and only wh
 
 ## The Reflog panel
 
-For anything older, or from outside the app, the **Reflog** panel (Nav Pane) shows your branch's last 200 HEAD movements. Any entry can be **Recovered**: pick a new branch name, and Current Client creates and checks out a branch at that exact point. Unlike "Undo last operation," this works at any time — even after restarting the app.
+For anything older, or from outside the app, **Reflog** (in the Nav Pane's Tools row) opens a sheet of your branch's last 200 HEAD movements, each with the commit it moved to. Any entry can be **Recovered**: pick a new branch name, and Current Client creates and checks out a branch at that exact point. Its **More actions** button offers everything a commit in History does — Check out, Branch here, Cherry-pick, Revert, Reset to here…, Export patch, Copy SHA. Unlike "Undo last operation," this works at any time — even after restarting the app.
 
 ## Undoing a branch delete
 
