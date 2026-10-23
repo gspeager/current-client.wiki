@@ -9,7 +9,7 @@ A stash shelves your current uncommitted changes so you can come back to a clean
 - The **Stash** button is disabled when your working tree is already clean — there'd be nothing to stash.
 - Add an optional message, and choose whether to include untracked files.
 - **Keep staged changes** stashes only what isn't staged, leaving your staged changes in place.
-- To stash just some files, select them in Working Copy — across Staged and Unstaged if you like — and choose **Stash** from the right-click menu. Only those files go into the stash; anything else you've staged stays staged.
+- To stash just some files, select them in Changes — across Staged and Unstaged if you like — and choose **Stash** from the right-click menu. Only those files go into the stash; anything else you've staged stays staged.
 - **Show changes** on a stash lists the files it changed, with a diff for each — including untracked files it saved.
 - Each stash entry can be **Applied** (kept in the stash list), **Popped** (applied and removed), or **Dropped** (removed without applying — this is destructive and asks for confirmation).
 

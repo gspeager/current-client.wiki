@@ -10,8 +10,8 @@ Listed in the Nav Pane, each remote shows a friendly host label with per-remote 
 
 - **Fetch** downloads new commits without touching your working copy or current branch. The header's **Fetch** button, next to "fetched … ago", fetches all remotes; tick **Prune** beside it to also remove remote branches that were deleted on the remote. The Prune choice is remembered.
 - **Pull** brings your current branch up to date using its configured upstream, following your Git `pull.rebase` setting.
-- **Pull with rebase** replays your local commits on top of the upstream instead of merging: Shift-click the header's Pull button, or choose **Pull (rebase)** from the menu beside it or in Quick Switch.
-- **Pull (merge)**, in the same menu and in Quick Switch, merges the upstream into your branch whatever your `pull.rebase` setting says.
+- **Pull with rebase** replays your local commits on top of the upstream instead of merging: Shift-click the header's Pull button, or choose **Pull (rebase)** from the menu beside it or in Go to anything.
+- **Pull (merge)**, in the same menu and in Go to anything, merges the upstream into your branch whatever your `pull.rebase` setting says.
 - **Push** uploads your commits. If no upstream is set yet, you'll be asked to confirm and it's set for you automatically.
 - All of these can be cancelled mid-operation. Their progress and any error show in the tab of the repository they're for, and keep running if you switch to another tab.
 

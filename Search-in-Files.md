@@ -1,6 +1,6 @@
 # Search in Files
 
-**Search in files** finds text across every file in your repository. Open it with **⌘⇧F** (macOS) or **Ctrl+Shift+F** (Windows/Linux), or choose **Search in files** in Quick Switch.
+**Search in files** finds text across every file in your repository. Open it with **⌘⇧F** (macOS) or **Ctrl+Shift+F** (Windows/Linux), or choose **Search in files** in Go to anything.
 
 ## Searching
 

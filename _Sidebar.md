@@ -4,7 +4,7 @@
 - [Getting Started](Getting-Started)
 
 **Everyday work**
-- [Working Copy & Staging](Working-Copy-and-Staging)
+- [Changes & Staging](Changes-and-Staging)
 - [The Diff Viewer](The-Diff-Viewer)
 - [Committing Changes](Committing-Changes)
 - [Branches](Branches)

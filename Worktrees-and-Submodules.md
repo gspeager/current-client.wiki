@@ -25,4 +25,4 @@ When a commit or your working copy changes which commit a submodule points to, i
 
 ## Git LFS
 
-Files stored with [Git LFS](https://git-lfs.com) are labelled **LFS** in Working Copy, and their diffs show the size change instead of the pointer text Git stores. If Git LFS isn't installed, the diff says so. See [The Diff Viewer](The-Diff-Viewer).
+Files stored with [Git LFS](https://git-lfs.com) are labelled **LFS** in Changes, and their diffs show the size change instead of the pointer text Git stores. If Git LFS isn't installed, the diff says so. See [The Diff Viewer](The-Diff-Viewer).

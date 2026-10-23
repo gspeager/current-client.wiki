@@ -5,11 +5,11 @@ Whenever a merge, rebase, cherry-pick, revert, or `git am` leaves conflicts, a b
 The banner tells you:
 
 - **What operation** is in progress (merge, rebase, etc.)
-- **Which files** are conflicted, as clickable chips — clicking one opens it directly in Working Copy
+- **Which files** are conflicted, as clickable chips — clicking one opens it directly in Changes
 
 ## Resolving a conflict
 
-Conflicted files have their own **Conflicted** group in Working Copy. Open one, then use the buttons above its diff, or right-click it in the list:
+Conflicted files have their own **Conflicted** group in Changes. Open one, then use the buttons above its diff, or right-click it in the list:
 
 - **Keep main's version** or **Keep feature-x's version** resolves the whole file with one side, named by branch, and marks it resolved. The other side's changes to that file are discarded, so it asks first. During a rebase the branch you're rebasing onto and the branch being rebased are named the same way, so you don't have to remember which one Git calls "ours". If one side deleted the file, its button says **Keep it deleted, as in main**. This works for binary files too.
 - **Open in editor** opens that file in your editor at its first conflict marker.

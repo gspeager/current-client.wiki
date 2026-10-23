@@ -1,6 +1,6 @@
 # Committing Changes
 
-The commit composer sits below the file list in Working Copy.
+The commit composer sits below the file list in Changes.
 
 ## Writing a commit
 

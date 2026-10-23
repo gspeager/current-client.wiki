@@ -1,6 +1,6 @@
 # The Diff Viewer
 
-The same diff viewer shows up throughout the app — in Working Copy, commit details, History, and the branch-compare view. It works the same way everywhere.
+The same diff viewer shows up throughout the app — in Changes, commit details, History, and the branch-compare view. It works the same way everywhere.
 
 ## Reading a diff
 
@@ -13,7 +13,7 @@ The same diff viewer shows up throughout the app — in Working Copy, commit det
 
 ## Acting on a hunk
 
-Where staging applies (Working Copy), each hunk has its own **Stage**, **Unstage**, and **Discard** buttons — you don't have to stage or discard an entire file at once. Discarding a hunk always asks for confirmation.
+Where staging applies (Changes), each hunk has its own **Stage**, **Unstage**, and **Discard** buttons — you don't have to stage or discard an entire file at once. Discarding a hunk always asks for confirmation.
 
 ## Staging single lines
 
@@ -25,7 +25,7 @@ Click the line number of a changed line to select it; Shift-click another to sel
 - **Images** — PNG, JPEG, GIF, WebP, BMP, ICO, AVIF, and SVG files are shown as images: side by side, with a swipe slider, or as an onion skin that fades one over the other. SVG files can switch between the image and their text diff.
 - **Other binary files** — shown as a placeholder rather than an attempted (and meaningless) text diff.
 - **Submodules** — a changed submodule lists the commits it moved between, instead of two commit hashes. See [Worktrees & Submodules](Worktrees-and-Submodules).
-- **Git LFS files** — labelled **LFS** in Working Copy, and show their size change instead of the pointer text Git stores. If Git LFS isn't installed, the diff says so.
+- **Git LFS files** — labelled **LFS** in Changes, and show their size change instead of the pointer text Git stores. If Git LFS isn't installed, the diff says so.
 - **Large files** — files over 1 MiB show a size warning instead of rendering immediately, with a "Load anyway" option. This protects against the app freezing on huge files.
 
 ## Opening elsewhere

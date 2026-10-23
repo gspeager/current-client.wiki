@@ -30,11 +30,11 @@ Each tab remembers its own state — the active view, selected file or commit, a
 
 ## The main layout
 
-- **Header bar** — repository tabs, branch switcher, fetch/pull/push buttons, and Quick Switch.
+- **Header bar** — repository tabs, branch switcher, fetch/pull/push buttons, and Go to anything.
 - **Nav Pane** (left, collapsible) — a row of Workspace buttons at the top (Open Terminal, reveal in your file manager, Open in Editor, Undo, Reflog, Bisect, Import Patch; hover one for its name), then branches, stash, tags, remotes, worktrees, submodules (when the repository has any), and the current commit.
-- **Main area** — four tabs: **Working Copy**, **Branch Graph & History**, **Activity**, and **Changelog**. A repository opens on Working Copy.
+- **Main area** — the tabs **Changes** (with the count of changed files), **History**, **Pull requests** or **Merge requests** when host integration is on, **Activity**, and **Changelog**. A repository opens on Changes.
 - **Status bar** (bottom) — current branch, repository path (click it to copy the full path), and Git/app version.
 
-## Quick Switch
+## Go to anything
 
-Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Quick Switch — a searchable palette for jumping to branches, other open or recent repositories, files, commits, and settings, or running quick actions like fetch, pull, pull with rebase, push, [search in files](Search-in-Files), or opening a terminal.
+Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Go to anything — a palette for jumping to branches, other open or recent repositories, files, commits, and settings, or running actions like fetch, pull, pull with rebase, push, [search in files](Search-in-Files), or opening a terminal.

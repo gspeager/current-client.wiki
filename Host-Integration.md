@@ -25,7 +25,7 @@ If Git is configured with `http.sslVerify = false` for the API address, the host
 
 ## Open on host
 
-Whether integration is on or off, right-click a commit, a branch, a file in a commit or in Working Copy, or use a tag's button, and **Open on host** opens the same thing in your browser: the commit page, the file at that commit, the branch's merge request (or its tree), the tag. **Open repository on host** in Quick Switch opens the repository's home page. These are built from the remote's address and contact nothing.
+Whether integration is on or off, right-click a commit, a branch, a file in a commit or in Changes, or use a tag's button, and **Open on host** opens the same thing in your browser: the commit page, the file at that commit, the branch's merge request (or its tree), the tag. **Open repository on host** in Go to anything opens the repository's home page. These are built from the remote's address and contact nothing.
 
 ## Starting a merge request after a push
 
@@ -66,7 +66,7 @@ A branch whose upstream has a merge request / pull request shows a small square 
 
 ## Review threads
 
-When your checked-out branch has a merge request, its review threads come along with each refresh. Open a file in Working Copy, or a file's diff from History, and each thread appears under the line it was left on: who wrote it, when, and the comment. Resolved threads are collapsed to one line; click to expand. Threads whose code has changed since, or on lines the diff doesn't show, are listed under the diff with their original line. File lists show how many unresolved threads each file has, and the count in the sidebar's merge request section opens the first file that has one. Replying, resolving and approving stay on the host. On GitHub, the threads are the review comments on the code; GitHub's REST API doesn't say whether a thread was resolved, so all of them count as unresolved there, and CI combines check runs and commit statuses into one result.
+When your checked-out branch has a merge request, its review threads come along with each refresh. Open a file in Changes, or a file's diff from History, and each thread appears under the line it was left on: who wrote it, when, and the comment. Resolved threads are collapsed to one line; click to expand. Threads whose code has changed since, or on lines the diff doesn't show, are listed under the diff with their original line. File lists show how many unresolved threads each file has, and the count in the sidebar's merge request section opens the first file that has one. Replying, resolving and approving stay on the host. On GitHub, the threads are the review comments on the code; GitHub's REST API doesn't say whether a thread was resolved, so all of them count as unresolved there, and CI combines check runs and commit statuses into one result.
 
 ## CI results
 

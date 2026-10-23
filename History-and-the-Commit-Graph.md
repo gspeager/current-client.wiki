@@ -1,6 +1,6 @@
 # History & the Commit Graph
 
-The **Branch Graph & History** tab shows your commit history as a graph, with each branch drawn in its own lane color.
+The **History** tab shows your commit history as a graph, with each branch drawn in its own lane color.
 
 ## Browsing
 
@@ -37,4 +37,4 @@ Opening a commit shows its full detail: metadata, signature status, changed file
 
 ## Staying current
 
-New commits that arrive since you last looked briefly flash in the list. Quick Switch (**⌘K**/**Ctrl+K**) can jump straight to a commit you search for.
+New commits that arrive since you last looked briefly flash in the list. Go to anything (**⌘K**/**Ctrl+K**) can jump straight to a commit you search for.

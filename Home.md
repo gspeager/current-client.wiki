@@ -10,7 +10,7 @@ This wiki is a user manual — it explains what each part of the app does and ho
 
 ## Everyday work
 
-- **[Working Copy & Staging](Working-Copy-and-Staging)** — reviewing and staging changes
+- **[Changes & Staging](Changes-and-Staging)** — reviewing and staging changes
 - **[The Diff Viewer](The-Diff-Viewer)** — reading and acting on diffs
 - **[Committing Changes](Committing-Changes)** — writing and making commits
 - **[Branches](Branches)** — creating, switching, merging, and comparing branches

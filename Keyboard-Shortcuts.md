@@ -2,7 +2,7 @@
 
 | Shortcut | Action |
 |---|---|
-| **⌘K** / **Ctrl+K** | Open Quick Switch (branches, repos, files, commits, settings, quick actions) |
+| **⌘K** / **Ctrl+K** | Open Go to anything (branches, repos, files, commits, settings, actions) |
 | **⌘⇧F** / **Ctrl+Shift+F** | [Search in files](Search-in-Files) |
 | **⌘/Ctrl+Enter** | Commit (while focused in the commit message field) |
 | **Space** | Toggle stage/unstage for the selected working-tree file |
@@ -15,7 +15,7 @@
 
 ## Always-available quick actions
 
-Reachable from Quick Switch or the Nav Pane's icon rail (when collapsed):
+Reachable from Go to anything or the Nav Pane's icon rail (when collapsed):
 
 - Open Terminal
 - Reveal in Finder (macOS), Reveal in File Explorer (Windows) or Open in File Manager (Linux)

@@ -4,7 +4,7 @@ Two tools for tracking down *when* and *who* something changed.
 
 ## Blame
 
-Right-click any tracked file (in Working Copy) and choose **View blame** to see, line by line, who last touched it and when.
+Right-click any tracked file (in Changes) and choose **View blame** to see, line by line, who last touched it and when.
 
 - Lines are tinted by age — older lines are warmer-colored, so you can spot old vs. recent code at a glance.
 - Click any line to reveal its details: relative time, author (shown as "you" when it matches your own identity), and the commit's summary.

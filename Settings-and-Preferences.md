@@ -1,6 +1,6 @@
 # Settings & Preferences
 
-Open Settings from the gear icon in the header, or jump to it from Quick Switch (**⌘K**/**Ctrl+K**).
+Open Settings from the gear icon in the header, or jump to it from Go to anything (**⌘K**/**Ctrl+K**).
 
 ## Appearance
 
