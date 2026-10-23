@@ -8,30 +8,31 @@ The commit list is virtualized, so it stays fast even in large repositories, and
 
 ## Searching and filtering
 
-The toolbar lets you filter by:
+The toolbar has a free-text search (subject, author, or SHA) and a branch select: all branches (the default), the current branch, or a specific one. Your choice of branch is remembered next time; if that branch no longer exists, History shows all branches. Stashes are never part of the list, and the line under it says so.
 
-- Free-text search (subject, author, or SHA)
-- Branch: all branches (the default), the current branch, or a specific one. Your choice is remembered next time; if that branch no longer exists, History shows all branches.
-- Date range
-- Author
+**Filters** opens the rest, and shows how many are in effect:
+
+- Time (today, the past 7, 30 or 90 days)
 - Commit type (if you use Conventional Commits) — including a dedicated filter for breaking changes
-- A "hide merges" toggle
+- Author
+- Hide merges
 
 You can also copy the currently visible graph as ASCII text.
 
 ## Acting on a commit
 
-Right-click any commit, or use its **More actions** button, for:
+A commit has one list of actions, in the same order wherever you find it — the right-click menu, the row's **More actions** button, and the inspector:
 
-- Copy SHA
 - Check out — to look at an old version. You're then on a detached `HEAD`: the header and status bar show `HEAD` and the commit until you check out a branch again.
 - Branch here
-- Export as a patch
-- Reset to here (soft, mixed, or hard)
+- Cherry-pick
+- Revert
+- Reset to here… — opens a dialog that names the three ways (soft, mixed, hard), says what each does to the later commits and your changes, and shows the `git reset` it is the same as. Hard is marked as destructive, since it discards uncommitted changes and any commits after that point.
+- Export patch…
+- Copy SHA
+- Open on host, when the repository has one
 
-A hard reset always asks for explicit confirmation, since it discards uncommitted changes and any commits after that point.
-
-Opening a commit shows its full detail: metadata, signature status, changed files, and **Branch here** / **Cherry-pick** / **Revert** actions. Clicking a changed file opens its diff in a large window, with the commit's other files beside it.
+Selecting a commit opens the inspector, a fixed-width pane on the right: author, when it was committed, its parent, how many files changed, the branches it is on, its signature status, and the changed files. The first four actions are buttons there and the rest are under **More**. The author's badge colour is the control next to the name. Clicking a changed file opens its diff in a large window, with the commit's other files beside it.
 
 **Cherry-pick** and **Revert** also work on merge commits, using the changes the merge brought in — so a merged pull request can be backed out in one step.
 
