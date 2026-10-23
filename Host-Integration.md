@@ -52,7 +52,7 @@ When your checked-out branch has a merge request, its review threads come along 
 
 ## CI results
 
-With integration on, commits in History and branch tips in the sidebar show a small square in the pipeline's color: green passed, red failed, amber canceled, an outline while running or pending. Results for commits are fetched as they scroll into view, in batches and never twice for the same commit until the next refresh; branch tips and open merge requests get theirs on refresh. Click a square to see the pipeline's jobs with their stage, status and duration, and **Open on host** for the pipeline page.
+With integration on, commits in History and branch tips in the sidebar show a small square in the pipeline's color: green passed, red failed, amber canceled, an outline while running or pending. Results for commits are fetched as they scroll into view, in batches and never twice for the same commit until the next refresh; branch tips and open merge requests get theirs on refresh. Click a square to see the pipeline's jobs with their stage, status and duration, and **Open on host** for the pipeline page. Click a failed job to read the last 50 lines of its log right there, with the terminal colors removed; **Show full log** loads the rest (up to a cap), and **Open on host** opens the job.
 
 ## Hover cards
 
