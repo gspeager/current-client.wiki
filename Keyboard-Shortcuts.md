@@ -23,4 +23,4 @@ Reachable from Go to anything, the Nav Pane's Open in and Tools rows, or its ico
 - Undo last operation
 - Reflog
 - Bisect
-- Import patch
+- Apply patch

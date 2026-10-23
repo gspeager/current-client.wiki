@@ -50,7 +50,7 @@ Images in descriptions are shown as links and never loaded, so a description can
 
 ## Your branch's merge request
 
-When the branch you have checked out has a merge request / pull request, the top of the Branches sidebar shows it: number, title, state, target branch, the CI result with the failed jobs named, and unresolved threads, with **Details** to open it in the merge request tab and **Open on host**. It updates with each refresh and never contacts the host on its own.
+When the branch you have checked out has a merge request / pull request, the row under HEAD in the sidebar shows it: number, title, state, target branch, the CI result with the failed jobs named, and unresolved threads, with **Details** to open it in the merge request tab and **Open on host**. It updates with each refresh and never contacts the host on its own. Without one, the row reads **No pull request · Create…** when the branch is pushed, or **Push to create a pull request** when it isn't yet: that pushes the branch with an upstream and then opens the create form.
 
 ## What changed since the last refresh
 
