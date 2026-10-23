@@ -38,6 +38,10 @@ Images in descriptions are shown as links and never loaded, so a description can
 
 When the branch you have checked out has a merge request / pull request, the top of the Branches sidebar shows it: number, title, state, target branch, the CI result with the failed jobs named, and unresolved threads, with **Details** to open it in the merge request tab and **Open on host**. It updates with each refresh and never contacts the host on its own.
 
+## What changed since the last refresh
+
+After a refresh, fetch or pull, a single line above the views says what changed on your branch's merge request since the last one: new comments, a pipeline that started failing (with the job names), or the merge request being merged or closed. Click it to go there. Nothing appears when nothing changed, and nothing interrupts you.
+
 ## Conflict forecast
 
 Before you open a merge request, Current Client can tell you whether your branch would conflict with someone else's open one. On each refresh it fetches the heads of the open merge requests that target the same base as your branch (newest first, up to 20) and merges each with your branch in memory, without touching your working copy. The Branches sidebar then lists "Conflicts with !138 by Ada in app/x.go", or says none of the checked ones conflict, and the merge request tab shows the same from the other side when you select one. Nothing about your local work is sent to the host; fetching the heads is ordinary Git traffic to your remote.
