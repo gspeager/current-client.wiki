@@ -21,7 +21,7 @@ A dedicated card flags things worth knowing about:
 
 ## Maintenance
 
-Two actions live in the Nav Pane rather than the dashboard itself:
+Two actions live in the Nav Pane's **Tools** row, behind **Maintenance**, and in Go to anything, rather than the dashboard itself:
 
 - **Check integrity** — runs Git's own consistency check (`fsck`) and reports back either "healthy" or the specific issues found.
 - **Run cleanup** — runs garbage collection (`gc`) to tidy up the repository's storage.

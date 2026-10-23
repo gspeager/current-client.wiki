@@ -4,7 +4,7 @@ Current Client never contacts a remote on its own — only when you fetch, pull,
 
 ## Remotes panel
 
-Listed in the Nav Pane, each remote shows a friendly host label with per-remote **Fetch**, **Edit**, and **Remove** actions. A **Fetch all** button appears once you have two or more remotes.
+Listed in the Nav Pane, each remote shows its name and host (or, for a remote on disk, the end of its path) with per-remote **Fetch**, **Edit**, and **Remove** actions. A **Fetch all** button appears once you have two or more remotes.
 
 ## Fetch, pull, push
 

@@ -15,7 +15,7 @@
 
 ## Always-available quick actions
 
-Reachable from Go to anything or the Nav Pane's icon rail (when collapsed):
+Reachable from Go to anything, the Nav Pane's Open in and Tools rows, or its icon rail (when collapsed):
 
 - Open Terminal
 - Reveal in Finder (macOS), Reveal in File Explorer (Windows) or Open in File Manager (Linux)

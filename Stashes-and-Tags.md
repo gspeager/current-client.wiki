@@ -1,6 +1,6 @@
 # Stashes & Tags
 
-Both panels live in the Nav Pane.
+Both panels live in the Nav Pane. Each folds from its header, and starts closed while it has nothing in it; the **Stash** and **New tag** buttons stay on the header and open the section when used.
 
 ## Stashes
 
