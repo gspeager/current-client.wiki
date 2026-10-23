@@ -27,6 +27,8 @@ Force push uses `--force-with-lease`, not a raw force push — if someone else h
 
 Shift-click the header's Push button to force-push directly. It always goes to your branch's configured upstream, even when that branch has a different name from your local one or is on a remote whose name contains a `/`.
 
+With host integration on, a push or force-push to a branch the host protects is confirmed first, naming what the host forbids. See **[Host Integration](Host-Integration#protected-branches)**.
+
 ## Background fetching
 
 Off by default. Turn it on in Settings to have Current Client fetch automatically at an interval you choose (5, 15, 30, or 60 minutes).

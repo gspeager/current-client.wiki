@@ -74,6 +74,10 @@ With integration on, commits in History and branch tips in the sidebar show a sm
 
 Rest the pointer on a merge request marker, a CI square or a `#123` / `!45` reference in a commit message or branch name (or give it keyboard focus) and a card shows what Current Client already knows: the merge request's title, author, state, branches, CI and unresolved threads; the pipeline's state and failed jobs; the issue's title and state. Hovering never contacts the host. Issue titles are fetched when a page of history that mentions them loads, each once until the next refresh. With integration off, a card shows the number and the link and says the rest needs the host.
 
+## Protected branches
+
+When you push, force-push, push a branch for the first time or delete a branch on the remote, and the host protects that branch, the app asks first and says what the host forbids: direct pushes, pushes except by some roles, force-pushes, or deleting it. A wildcard rule such as `release/*` is named with the branch. You can still go ahead; the host has the last word, as it does today. The rules come from the last refresh, so nothing is asked at push time, and without them the push simply runs. On GitLab the rules are visible to Maintainers; with a lesser role there is no warning and no error.
+
 ## The host indicator
 
 While integration is on for the current repository, the status bar shows the API host actually contacted (`api.github.com`, not just `github.com`) and when it was last asked: "no requests yet", "last request 2m ago", or "request in flight". The promise can be watched, not just read. Clicking it opens Settings.
