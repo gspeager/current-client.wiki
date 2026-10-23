@@ -28,9 +28,13 @@ Open repositories appear as tabs across the top of the window. You can:
 
 Each tab remembers its own state — the active view, selected file or commit, and an in-progress commit message — so switching tabs and restarting the app don't lose your place.
 
+## Opening a repository
+
+The **Open repository** dialog (the **+** in the header, **Open another…** in the repository list, or the welcome screen) has three tabs. **Open** lists your recent repositories as cards, with a filter box, a **Browse…** button for any folder, and a badge on the ones already open in a tab. **Clone** takes a URL, a destination folder and a folder name. **New** turns a folder into an empty repository. The footer shows the folder these dialogs start in, which is the default location in Settings.
+
 ## The main layout
 
-- **Header bar** — repository tabs and the branch switcher, then **Fetch**, **Pull** and **Push**, each with a menu of its other forms, then Go to anything, Settings and your identity badge.
+- **Header bar** — repository tabs and the branch switcher, then **Fetch**, **Pull** and **Push**, each with a menu of its other forms, then Go to anything, Settings and your identity badge. Clicking the repository's name drops a list of recent repositories to switch to, with **Open another…** for the rest; clicking the branch drops the branch list.
 - **Nav Pane** (left, collapsible) — the HEAD commit on one line at the top (click it to open the commit), your branch's pull request when it has one, then Branches, Stash, Tags, Remotes, Worktrees and Submodules (when the repository has any). Every section folds from its header and keeps its count and add button while closed; an empty section starts closed, and what you open or close is remembered per repository. At the bottom, **Open in** (Terminal, your file manager, your editor, and the host when the repository has one) and **Tools** (Undo, Reflog, Bisect, Import patch, and Maintenance). Collapsed, the pane is a rail of the same actions and sections.
 - **Main area** — the tabs **Changes** (with the count of changed files), **History**, **Pull requests** or **Merge requests** when host integration is on, **Activity**, and **Changelog**. A repository opens on Changes.
 - **Status bar** (bottom) — current branch, when the repository was last fetched, the host line when integration is on, the repository's name (hover for its path, click to copy it), and Git/app version.
