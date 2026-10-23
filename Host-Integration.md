@@ -27,6 +27,10 @@ If Git is configured with `http.sslVerify = false` for the API address, the host
 
 Whether integration is on or off, right-click a commit, a branch, a file in a commit or in Working Copy, or use a tag's button, and **Open on host** opens the same thing in your browser: the commit page, the file at that commit, the branch's merge request (or its tree), the tag. **Open repository on host** in Quick Switch opens the repository's home page. These are built from the remote's address and contact nothing.
 
+## Starting a merge request after a push
+
+After you push a branch that has no merge request yet, a line above the views offers **Create merge request** (or pull request). It opens the host's own pre-filled form in your browser, using the link the host printed when it did. The same action is in the branch's menu and in the sidebar section for your branch. This works with integration off; nothing is sent to show it.
+
 ## The Merge requests / Pull requests tab
 
 While integration is on for a repository, a tab named **Merge requests** (GitLab) or **Pull requests** (GitHub) lists the open ones: number, title, author, branches, labels, CI result and when each was updated, with an **Authored by me** filter. The list comes from the last refresh; opening the tab the first time refreshes it, and so does **Refresh**, a fetch or a pull. Background fetch refreshes it too, so there is no separate setting.
