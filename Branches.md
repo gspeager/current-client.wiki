@@ -20,6 +20,8 @@ Checking out a remote branch from the Remote group or the branch dropdown (for e
 
 The new-branch widget also doubles as a **GitFlow** helper: choose "Start feature," "Start release," or "Start hotfix" instead of a plain branch, and it automatically prefixes the name (`feature/`, `release/`, `hotfix/`) and checks it out.
 
+With [host integration](Host-Integration) on, a plain branch can be named after an issue assigned to you. Choose **From an issue** under the name field to list your open issues, then pick one: the name becomes `123-short-title`, so the branch links to the issue and its hover card shows the title. The list is asked of the host the first time you open it and kept until the next refresh.
+
 ## Merging and rebasing
 
 - "Merge into current" merges the selected branch into whatever branch you're on. When it can, Git simply moves your branch forward (a fast-forward) rather than making a merge commit.
