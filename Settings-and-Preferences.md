@@ -1,6 +1,6 @@
 # Settings & Preferences
 
-Open Settings from the gear icon in the header, or jump to it from Go to anything (**⌘K**/**Ctrl+K**). The groups are listed down the left; click one to jump to it.
+Open Settings from the gear icon in the header, or jump to it from Go to anything (**⌘K**/**Ctrl+K**). The groups are listed down the left; click one to jump to it, and the list follows as you scroll.
 
 ## Appearance
 

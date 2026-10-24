@@ -4,7 +4,7 @@ Git rarely deletes anything right away, and Current Client gives you two ways to
 
 ## Undo last operation
 
-Found in the Nav Pane's **Tools** row at the bottom, and in Go to anything. This reverses whatever most recently moved your branch: a commit, amend, merge, pull, rebase, reset, cherry-pick, revert, or branch switch.
+Found under **Tools** in the Toolbox at the bottom of the Nav Pane, and in Go to anything. This reverses whatever most recently moved your branch: a commit, amend, merge, pull, rebase, reset, cherry-pick, revert, or branch switch.
 
 - The confirmation explains what will happen in plain language, plus the equivalent Git command (for example, "Same as `git reset --soft <sha>`").
 - If undoing would remove a commit that's already been pushed, the confirmation is styled as destructive to make that clear.
@@ -14,7 +14,7 @@ This only works for operations Current Client itself just performed, and only wh
 
 ## The Reflog panel
 
-For anything older, or from outside the app, **Reflog** (in the Nav Pane's Tools row) opens a sheet of your branch's last 200 HEAD movements, each with the commit it moved to. Any entry can be **Recovered**: pick a new branch name, and Current Client creates and checks out a branch at that exact point. Its **More actions** button offers everything a commit in History does — Check out, Branch here, Cherry-pick, Revert, Reset to here…, Export patch, Copy SHA. Unlike "Undo last operation," this works at any time — even after restarting the app.
+For anything older, or from outside the app, **Reflog** (under Tools in the Toolbox) opens a sheet of your branch's last 200 HEAD movements, each with the commit it moved to. Any entry can be **Recovered**: pick a new branch name, and Current Client creates and checks out a branch at that exact point. Its **More actions** button offers everything a commit in History does — Check out, Branch here, Cherry-pick, Revert, Reset to here…, Export patch, Copy SHA. Unlike "Undo last operation," this works at any time — even after restarting the app.
 
 ## Undoing a branch delete
 

@@ -52,7 +52,7 @@ Branches merged on a host with a squash or a rebase don't look merged to Git, so
 
 ## Conflict warnings
 
-A small warning triangle appears next to any local branch that would conflict with your current branch if merged — hover it to see which files would conflict. Remote-tracking branches that would conflict are also called out separately. A branch touching the same files that would still merge cleanly is *not* flagged.
+A **conflicts** badge appears on any local branch that would conflict with your current branch if merged — hover it to see which files would conflict. When remote branches would, the Remote group's header says how many. A branch touching the same files that would still merge cleanly is *not* flagged.
 
 > This prediction needs Git 2.38 or later. On older Git versions it's simply hidden — the rest of the app still works normally (its own minimum is Git 2.23).
 

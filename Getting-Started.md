@@ -28,7 +28,7 @@ Open repositories appear as tabs across the top of the window. You can:
 
 Each tab remembers its own state — the active view, selected file or commit, and an in-progress commit message — so switching tabs and restarting the app don't lose your place.
 
-## Opening a repository
+## The Open repository dialog
 
 The **Open repository** dialog (the **+** in the header, **Open another…** in the repository list, or the welcome screen) has three tabs. **Open** lists your recent repositories as cards, with a filter box, a **Browse…** button for any folder, and a badge on the ones already open in a tab. **Clone** takes a URL, a destination folder and a folder name. **New** turns a folder into an empty repository. The footer shows the folder these dialogs start in, which is the default location in Settings.
 

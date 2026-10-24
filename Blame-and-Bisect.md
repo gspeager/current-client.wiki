@@ -13,7 +13,7 @@ Right-click any tracked file (in Changes) and choose **View blame** to see, line
 
 Bisect helps you find the exact commit that introduced a bug, by testing a small number of commits instead of checking every one.
 
-Start it from the Nav Pane's **Bisect** entry:
+Start it from **Bisect** in the Toolbox at the bottom of the Nav Pane, or from Go to anything:
 
 1. **Setup** — tell it a commit you know is bad, and one you know is good.
 2. **Testing** — it checks out a candidate commit partway between them. Test your app, then mark it **Good**, **Bad**, or **Skip** (if it can't be tested). Repeat — you'll see an estimate of how many steps are left.

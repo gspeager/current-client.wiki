@@ -38,4 +38,5 @@ This wiki is a user manual — it explains what each part of the app does and ho
 ## Configuration
 
 - **[Settings & Preferences](Settings-and-Preferences)** — themes, identity, and app behavior
+- **[Host Integration](Host-Integration)** — merge requests, pull requests and CI from GitLab and GitHub, off until you turn it on
 - **[Keyboard Shortcuts](Keyboard-Shortcuts)** — quick reference
