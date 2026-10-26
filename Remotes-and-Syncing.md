@@ -17,7 +17,7 @@ Listed in the Nav Pane, each remote shows its name and host (or, for a remote on
 
 If a remote needs you to sign in, see [Signing In to Remotes](Signing-In-to-Remotes).
 
-The header's Pull and Push buttons show how many commits you're behind and ahead of your upstream.
+The header's Pull and Push buttons show how many commits you're behind and ahead of your upstream: **Pull** turns amber while there is something to pull, and **Push** green while there is something to push.
 
 If your branch and its upstream have both gained commits and `pull.rebase` isn't set, Git won't choose how to combine them. Current Client says the branch has diverged and offers **Pull (merge)** or **Pull (rebase)**.
 
