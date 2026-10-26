@@ -15,7 +15,7 @@ A stash shelves your current uncommitted changes so you can come back to a clean
 
 ## Tags
 
-Tags mark a specific commit, typically for a release.
+Tags mark a specific commit, typically for a release. They're listed newest first, by the date each tag was made, so the latest release is at the top and `v0.10.0` comes after `v0.9.0` rather than before `v0.2.0`.
 
 - Create a tag against any commit, with an optional message — leaving the message blank creates a lightweight tag instead of an annotated one.
 - Annotated tags can be expanded to show their full message.
