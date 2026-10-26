@@ -4,7 +4,7 @@ The **History** tab shows your commit history as a graph, with each branch drawn
 
 ## Browsing
 
-The commit list is virtualized, so it stays fast even in large repositories, and shows ref badges and author identity badges alongside each commit. Long branch and tag names are shortened to fit, with the full name on hover. Clicking a ref badge highlights that branch's ancestor chain and dims everything else.
+The commit list is virtualized, so it stays fast even in large repositories. Each commit is one line: the graph, its ref badges and subject, the author with their identity badge, the short hash, the CI result (with [host integration](Host-Integration) on) and how long ago it was made, each in its own column so they line up down the list. Rest the pointer on a row and **More actions** takes the time's place. Long branch and tag names are shortened to fit, with the full name on hover. A branch and its remote-tracking branch at the same commit share one badge with a small cloud; hover it to see both names. Clicking a ref badge highlights that branch's ancestor chain and dims everything else.
 
 ## Searching and filtering
 
