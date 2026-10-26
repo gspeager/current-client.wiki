@@ -62,7 +62,7 @@ Before you open a merge request, Current Client can tell you whether your branch
 
 ## Merge requests and pull requests on branches
 
-A branch whose upstream has a merge request / pull request shows a small square marker after its name in the Branches sidebar, and beside its remote-tracking ref in the History graph. With integration off, the marker shows the number alone, found through Git when you fetch (on GitLab the state can't be told that way, so it stays unknown). With integration on, a fetch or pull also refreshes the host's open merge requests, and the marker shows the state (draft, open, merged, closed) and the CI result as a colored dot. Hover it for the title; click it to open the merge request on the host.
+A branch whose upstream has a merge request / pull request shows a small square marker after its name in the Branches sidebar, and beside its remote-tracking ref in the History graph. With integration off, the marker shows the number alone, found through Git when you fetch (on GitLab the state can't be told that way, so it stays unknown). With integration on, a fetch or pull also refreshes the host's open merge requests, and the marker shows the state (draft, open, merged, closed) and the CI result as a small icon. Hover it for the title; click it to open the merge request on the host.
 
 ## Review threads
 
@@ -70,11 +70,11 @@ When your checked-out branch has a merge request, its review threads come along 
 
 ## CI results
 
-With integration on, commits in History and branch tips in the sidebar show a small square in the pipeline's color: green passed, red failed, amber canceled, an outline while running or pending. Results for commits are fetched as they scroll into view, in batches and never twice for the same commit until the next refresh; branch tips and open merge requests get theirs on refresh. Click a square to see the pipeline's jobs with their stage, status and duration, and **Open on host** for the pipeline page. Click a failed job to read the last 50 lines of its log right there, with the terminal colors removed; **Show full log** loads the rest (up to a cap), and **Open on host** opens the job.
+With integration on, commits in History and branch tips in the sidebar show the pipeline's result as an icon in its color: a green check for passed, a red cross for failed, an amber slash for canceled, and in grey a dashed circle while running, a clock while pending and a minus for skipped, so each result reads without its color. Results for commits are fetched as they scroll into view, in batches and never twice for the same commit until the next refresh; branch tips and open merge requests get theirs on refresh. Click the icon to see the pipeline's jobs with their stage, status and duration, and **Open on host** for the pipeline page. Click a failed job to read the last 50 lines of its log right there, with the terminal colors removed; **Show full log** loads the rest (up to a cap), and **Open on host** opens the job.
 
 ## Hover cards
 
-Rest the pointer on a merge request marker, a CI square or a `#123` / `!45` reference in a commit message or branch name (or give it keyboard focus) and a card shows what Current Client already knows: the merge request's title, author, state, branches, CI and unresolved threads; the pipeline's state and failed jobs; the issue's title and state. Hovering never contacts the host. Issue titles are fetched when a page of history that mentions them loads, each once until the next refresh. With integration off, a card shows the number and the link and says the rest needs the host.
+Rest the pointer on a merge request marker, a CI icon or a `#123` / `!45` reference in a commit message or branch name (or give it keyboard focus) and a card shows what Current Client already knows: the merge request's title, author, state, branches, CI and unresolved threads; the pipeline's state and failed jobs; the issue's title and state. Hovering never contacts the host. Issue titles are fetched when a page of history that mentions them loads, each once until the next refresh. With integration off, a card shows the number and the link and says the rest needs the host.
 
 ## Protected branches
 
