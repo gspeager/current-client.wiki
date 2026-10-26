@@ -1,6 +1,6 @@
 # Inbox
 
-**Inbox**, the tray icon at the right of the header beside Settings, lists what is waiting on you across every repository you have open, and each row jumps to it. While it is open it takes the place of the open repository's views and their tabs; click the icon again to go back, or take a row.
+**Inbox**, the tray icon at the right of the header beside Settings, lists what is waiting on you across every repository you have open, and each row jumps to it. Only the repository you are in starts expanded; the others fold to a header with their count and how many are new, and a click opens one. While it is open it takes the place of the open repository's views and their tabs; click the icon again to go back, or take a row.
 
 ## Local rows, in every repository
 
