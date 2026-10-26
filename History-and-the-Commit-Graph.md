@@ -10,6 +10,8 @@ The commit list is virtualized, so it stays fast even in large repositories. Eac
 
 The toolbar has a free-text search (subject, author, or SHA) and a branch select: all branches (the default), the current branch, or a specific one. Your choice of branch is remembered next time; if that branch no longer exists, History shows all branches. Stashes are never part of the list, and the line under it says so.
 
+**First parent only**, beside the branch select, follows only each merge's first parent, so a repository that merges everything reads as its main line of merges without every side branch's commits in between; the graph draws that line as one lane, and a merge's details still list every parent. It works with the branch select (with all branches, each branch contributes its own first-parent line) and with the filters, and is remembered like the branch choice.
+
 **Filters** opens the rest, and shows how many are in effect:
 
 - Time (today, the past 7, 30 or 90 days)
