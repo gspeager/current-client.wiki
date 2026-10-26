@@ -23,4 +23,4 @@ With [host integration](Host-Integration) on for a repository, the Inbox adds, f
 
 Each host row says how long ago the refresh that brought it ran, as other host data does. A host row the Inbox hasn't shown you yet is marked **new**, and after a refresh the Inbox icon in the header carries a count of them, so you know there is something to look at; opening the Inbox clears the count. Local rows aren't counted, since nothing fetches them. A refresh, fetch or pull updates them; the refresh now also reads the issues assigned to you, one request per repository, which is the same page **From an issue** shows.
 
-Opening the Inbox contacts nothing: the local rows are read from your repositories, the host rows from memory.
+Opening the Inbox contacts nothing: the local rows are read from your repositories, the host rows from memory. A repository whose host is on but hasn't been refreshed since the app started says so instead of looking empty, with a **Refresh** button that asks the host then and there; that click is the one request the Inbox makes.
