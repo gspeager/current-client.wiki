@@ -74,6 +74,14 @@ When your checked-out branch has a merge request, its review threads come along 
 
 With integration on, commits in History and branch tips in the sidebar show the pipeline's result as an icon in its color: a green check for passed, a red cross for failed, an amber slash for canceled, and in grey a dashed circle while running, a clock while pending and a minus for skipped, so each result reads without its color. Results for commits are fetched as they scroll into view, in batches and never twice for the same commit until the next refresh; branch tips and open merge requests get theirs on refresh. Click the icon to see the pipeline's jobs with their stage, status and duration, and **Open on host** for the pipeline page. Click a failed job to read the last 50 lines of its log right there, with the terminal colors removed; **Show full log** loads the rest (up to a cap), and **Open on host** opens the job.
 
+## Issues
+
+With integration on, clicking a `#123` reference in a commit message, a branch name or a merge request's description opens the issue in the app: its title, state, author, labels, milestone, description and comments, read-only, with **Open on host** for replying or closing. The issue and its comments are asked for the first time its panel opens and kept until the next refresh; with integration off, the click opens the issue's page in your browser as before.
+
+A branch named after an issue (`123-short-title`) shows that issue under HEAD in the sidebar while it is checked out, with its title, state, **Details** and **Open on host**, as the branch's merge request shows above it.
+
+When the create form opens for such a branch, the description ends with `Closes #123`, so the host links the two and closes the issue when the change merges. A merge request's details list the issues its description says it closes (`Closes`, `Fixes`, `Resolves`), each a link to the panel; the list is read from the description in the app, with no request.
+
 ## Hover cards
 
 Rest the pointer on a merge request marker, a CI icon or a `#123` / `!45` reference in a commit message or branch name (or give it keyboard focus) and a card shows what Current Client already knows: the merge request's title, author, state, branches, CI and unresolved threads; the pipeline's state and failed jobs; the issue's title and state. Hovering never contacts the host. Issue titles are fetched when a page of history that mentions them loads, each once until the next refresh. With integration off, a card shows the number and the link and says the rest needs the host.
