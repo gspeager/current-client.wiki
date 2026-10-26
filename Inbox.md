@@ -1,0 +1,26 @@
+# Inbox
+
+**Inbox**, beside the repository tabs in the header, lists what is waiting on you across every repository you have open, and each row jumps to it. Open it from the header and close it the same way, or by taking a row.
+
+## Local rows, in every repository
+
+These come from Git alone, so they work with host integration off and offline:
+
+- **Uncommitted changes**: the working tree has changed files. Opens Changes.
+- **A stopped merge, rebase, cherry-pick or revert**, with how many files are still conflicted. Opens Changes.
+- **Unpushed commits**: a branch ahead of its upstream. Opens the branch in History.
+- **Would conflict**: a local branch the conflict forecast flags against the checked-out branch, with the files (remote-tracking branches stay in the sidebar's forecast only). Opens the branch in History.
+- **Stale branches**: no commits in 30 days or more. Opens the branch in History.
+- **Merged branches**: local branches whose work is already on the default branch's upstream, squash and rebase merges included, the same list **Clean up merged branches** shows.
+
+## Host rows, from the last refresh
+
+With [host integration](Host-Integration) on for a repository, the Inbox adds, from what the last refresh brought and never by asking the host itself:
+
+- **Review requested**: open merge requests / pull requests waiting on your review. Opens the change's details.
+- **Changes requested** on your own open changes, naming who asked, and **CI failed** on them. Opens the change's details.
+- **Issues assigned to you**, with a note when a local branch named after the issue has a change that is failing CI or waiting on review. Opens the issue's panel.
+
+Each host row says how long ago the refresh that brought it ran, as other host data does. A refresh, fetch or pull updates them; the refresh now also reads the issues assigned to you, one request per repository, which is the same page **From an issue** shows.
+
+Opening the Inbox contacts nothing: the local rows are read from your repositories, the host rows from memory.

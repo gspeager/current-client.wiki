@@ -4,6 +4,7 @@
 - [Getting Started](Getting-Started)
 
 **Everyday work**
+- [Inbox](Inbox)
 - [Changes & Staging](Changes-and-Staging)
 - [The Diff Viewer](The-Diff-Viewer)
 - [Committing Changes](Committing-Changes)
