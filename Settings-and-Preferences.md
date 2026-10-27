@@ -29,11 +29,11 @@ Open Settings from the gear icon in the header, or jump to it from Go to anythin
 
 ## Integrations
 
-Per-host switches for GitLab and GitHub integration, off by default, with the provider type, API address, token and a connection test for each host. See [Host Integration](Host-Integration).
+Per-host switches for GitLab and GitHub integration, off by default, with the provider type, API address, token and a connection test for each host. Below them, **Issue trackers** holds a Jira site whose issue keys link from your commits and branches. See [Host Integration](Host-Integration#jira-issue-keys).
 
 ## Managed by your organization
 
-An administrator can fix the network switches for every user of a machine with a `policy.json` file: lock a host's integration off, force it on, or set background fetch. A setting the policy controls shows disabled with the label **Managed by your organization**, and the app won't contact a locked host whatever the switch said before. The file's place on each platform, and its shape, are in the [integrations guide](https://github.com/gspeager/current-client/blob/develop/docs/integrations.md#managed-policy). With no file, nothing changes.
+An administrator can fix the network switches for every user of a machine with a `policy.json` file: lock a host's integration off, force it on, set background fetch, or set the company's Jira site as every repository's default issue tracker. A setting the policy controls shows disabled with the label **Managed by your organization**, and the app won't contact a locked host whatever the switch said before. The file's place on each platform, and its shape, are in the [integrations guide](https://github.com/gspeager/current-client/blob/develop/docs/integrations.md#managed-policy). With no file, nothing changes.
 
 ## Identity colors
 

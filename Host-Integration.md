@@ -87,6 +87,12 @@ A branch named after an issue (`123-short-title`) shows that issue under HEAD in
 
 When the create form opens for such a branch, the description ends with `Closes #123`, so the host links the two and closes the issue when the change merges. A merge request's details list the issues its description says it closes (`Closes`, `Fixes`, `Resolves`), each a link to the panel; the list is read from the description in the app, with no request.
 
+## Jira issue keys
+
+If your team keeps its issues in Jira while the code is on GitLab or GitHub, add the Jira site under Settings → Integrations → **Issue trackers** with **Add issue tracker…**. Choose Jira Cloud or Jira Data Center, then enter the site address, such as `https://example.atlassian.net`. Optionally, list the project keys (`PROJ, OPS`). Without them, anything shaped like `ABC-123` links, including things like `UTF-8`. Then tick the repositories that use the tracker; a repository uses one at most. Its host's own `#123` issues keep working beside it.
+
+After that, `PROJ-123` in a commit message, a merge request title or a branch name (`PROJ-123-fix-login`, `feature/PROJ-123`) is a link that opens the issue in your browser. The address is built in the app from the site you entered; Current Client sends nothing to Jira or Atlassian. If your organization sets a tracker, it shows as **Set by your organization** and applies to every repository without one of its own. **Remove** forgets a tracker and its repositories' keys stop linking.
+
 ## Hover cards
 
 Rest the pointer on a merge request marker, a CI icon or a `#123` / `!45` reference in a commit message or branch name (or give it keyboard focus) and a card shows what Current Client already knows: the merge request's title, author, state, branches, CI and unresolved threads; the pipeline's state and failed jobs; the issue's title and state. Hovering never contacts the host. Issue titles are fetched when a page of history that mentions them loads, each once until the next refresh. With integration off, a card shows the number and the link and says the rest needs the host.
