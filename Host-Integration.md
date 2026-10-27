@@ -77,6 +77,17 @@ With integration on, commits in History and branch tips in the sidebar show the 
 
 With a token that has write access, a flaky job can run again without leaving the app. **Re-run job**, under a failed job's log, runs that job again, and **Re-run failed jobs**, under the list, runs every failed or canceled job of the pipeline again. Each is one request when you click it; the list then shows the jobs as the host has them, and the pipeline's icon reads running until it is asked again. On GitHub only GitHub Actions jobs can be re-run this way, so checks from other apps and commit statuses don't offer it. A token without write access gets a message naming the scope it needs (GitLab `api`, GitHub actions write).
 
+## Environments
+
+If your host records deployments (GitLab environments, GitHub deployments), a refresh brings where each environment was last deployed. Current Client then shows:
+
+- **In History,** a small square on the commit each environment runs, such as `staging` or `production`, with how the deployment went. Rest on it for when and by whom; click it to open the environment on the host.
+- **In the Branches sidebar,** the environments a branch's tip has already reached.
+- **In a commit's details and a merged merge request's details,** each environment as **Reached** or **Not yet**.
+- **In the Inbox,** your merge requests merged in the last month that aren't on production yet.
+
+"Reached" means the commit is in the history of the deployed commit, which Git checks on your machine. If you haven't fetched the deployed commit, or the commit itself, it says **Unknown** instead of guessing. Nothing here asks the host anything beyond the refresh.
+
 ## Issues
 
 With integration on, clicking a `#123` reference in a commit message, a branch name or a merge request's description opens the issue in the app: its title, state, author, labels, milestone, description and comments, with **Open on host**. The issue and its comments are asked for the first time its panel opens and kept until the next refresh; with integration off, the click opens the issue's page in your browser as before.
