@@ -41,4 +41,6 @@ Author badge colors are assigned automatically and consistently, but you can ove
 
 ## Support
 
+The **Version** row shows the version you're running and holds **Check for updates**. It contacts github.com only when you click it, never on its own, and reads the newest published release's version and date from the releases page: you're up to date, a newer version is available (with **Open releases page**; nothing is downloaded or installed for you), you're ahead of the latest release, or a development build can't be compared. It gives up after ten seconds and has a **Cancel** button meanwhile. Without network access it says why in plain words, and the releases address is always there to copy and open from another computer.
+
 A **Diagnostics** button copies your app and Git version, OS, which hosts integration is on for, and the last 20 errors shown to the clipboard, for sharing when troubleshooting. Repository paths, tokens and host answers are deliberately left out, **Leave out hostnames** replaces host names too, and nothing is ever sent anywhere automatically.
