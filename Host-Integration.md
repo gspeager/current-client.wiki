@@ -17,7 +17,7 @@ Every host found in the open repository's remotes is listed, with any you added 
 - **The switch.** Off by default. While it is on, the host's API may be contacted when you open merge requests or refresh. Turning it off clears everything fetched from the host.
 - **Provider.** GitHub or GitLab. github.com and gitlab.com are recognized; for your own server the type is guessed from its name and you can correct it. Links to the host follow this choice.
 - **API address.** Derived from the provider (`https://<host>/api/v4` for GitLab, `https://api.github.com` for github.com, `https://<host>/api/v3` for GitHub Enterprise Server) and editable for unusual installs, such as a custom port or GitLab served under a path.
-- **Credential.** With no token saved, Current Client asks Git's own credential helper for the host, so if Git Credential Manager already signs you in, there is nothing to set up. **Set token…** saves a personal access token with Git's credential helper (your keychain, Git Credential Manager, `store`…); Current Client never stores it itself. Read-only scope is enough: GitLab `read_api`, or GitHub read access to pull requests, checks, contents and issues. **Remove token** hands it back to the helper to delete.
+- **Credential.** With no token saved, Current Client asks Git's own credential helper for the host, so if Git Credential Manager already signs you in, there is nothing to set up. **Set token…** saves a personal access token with Git's credential helper (your keychain, Git Credential Manager, `store`…); Current Client never stores it itself. Read-only scope is enough for reading: GitLab `read_api`, or GitHub read access to pull requests, checks, contents and issues. Writing (creating, reviewing and merging changes, writing to issues) needs GitLab `api` or GitHub write access. **Remove token** hands it back to the helper to delete.
 - **Test connection.** Asks the host who the token belongs to, through the same rules as every other request. It is the only thing on this page that contacts the host, and only while the switch is on.
 - **Remove.** Forgets the host's settings and, if one was saved, its token.
 
@@ -33,7 +33,7 @@ After you push a branch that has no merge request yet, a line above the views of
 
 ## Creating a merge request in the app
 
-With integration on, **Create merge request** opens a form right in the app: the title and description are filled in from your branch's commits and your repository's merge request template, the target is the default branch, and there is a draft toggle. If the branch isn't pushed yet, it is pushed first. This is the one thing that needs a token with write access (GitLab `api` scope; GitHub write access to pull requests); with a read-only token the app tells you which scope is missing, and the host's own form is still one click away. The new merge request appears on the branch at once.
+With integration on, **Create merge request** opens a form right in the app: the title and description are filled in from your branch's commits and your repository's merge request template, the target is the default branch, and there is a draft toggle. If the branch isn't pushed yet, it is pushed first. It needs a token with write access, as merging, review writes and issue writes do (GitLab `api` scope; GitHub write access to pull requests); with a read-only token the app tells you which scope is missing, and the host's own form is still one click away. The new merge request appears on the branch at once.
 
 When the repository has a `CODEOWNERS` file, the form lists **Suggested reviewers**: the owners of the files the branch changes against the target branch, read locally with your host's rules. The form doesn't request their review on the host; add them there once the merge request exists.
 
@@ -77,7 +77,9 @@ With integration on, commits in History and branch tips in the sidebar show the 
 
 ## Issues
 
-With integration on, clicking a `#123` reference in a commit message, a branch name or a merge request's description opens the issue in the app: its title, state, author, labels, milestone, description and comments, read-only, with **Open on host** for replying or closing. The issue and its comments are asked for the first time its panel opens and kept until the next refresh; with integration off, the click opens the issue's page in your browser as before.
+With integration on, clicking a `#123` reference in a commit message, a branch name or a merge request's description opens the issue in the app: its title, state, author, labels, milestone, description and comments, with **Open on host**. The issue and its comments are asked for the first time its panel opens and kept until the next refresh; with integration off, the click opens the issue's page in your browser as before.
+
+On GitLab and GitHub, with a token that can write, the panel also takes a comment, and **Close issue** or **Reopen issue** changes its state. **New issue** creates one with a title, a description and labels separated by commas. It is in the issue panel, in the header of the merge request / pull request list, and on a diff line's right-click menu as **Create issue from line…**: the description then names the file and line and quotes it, and a `TODO`, `FIXME`, `XXX` or `HACK` comment's text becomes the title. Nothing is sent until you click the button, and a token without write scope gets a message naming the scope it needs (GitLab `api`, GitHub issues write). Jira issues are changed on Jira.
 
 A branch named after an issue (`123-short-title`) shows that issue under HEAD in the sidebar while it is checked out, with its title, state, **Details** and **Open on host**, as the branch's merge request shows above it.
 
