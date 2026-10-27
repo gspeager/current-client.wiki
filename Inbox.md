@@ -25,3 +25,12 @@ With [host integration](Host-Integration) on for a repository, the Inbox adds, f
 Each host row says how long ago the refresh that brought it ran, as other host data does. A host row the Inbox hasn't shown you yet is marked **new**, and after a refresh the Inbox icon in the header carries a count of them, so you know there is something to look at; opening the Inbox clears the count. Local rows aren't counted, since nothing fetches them. A refresh, fetch or pull updates them; the refresh also reads the issues assigned to you, one request per repository, which is the same page **From an issue** shows, and the host's to-do list, one request per host however many repositories are open. Only the to-dos about repositories open in the app are kept; nothing about other repositories stays in memory. GitHub's notifications can't be read with a fine-grained token: the Inbox says so once, and everything else keeps working.
 
 Opening the Inbox contacts nothing: the local rows are read from your repositories, the host rows from memory. A repository whose host is on but hasn't been refreshed since the app started says so instead of looking empty, with a **Refresh** button that asks the host then and there; that click is the one request the Inbox makes.
+
+## Standup
+
+**Standup…** in the Inbox's header writes what you did, ready to paste into a standup, for **Since yesterday** (from midnight) or **This week** (from Monday). For every open repository it lists:
+
+- **Commits**: yours on any branch, remote branch or tag, matched by that repository's `user.email`, merges left out.
+- With host integration on: **Merged** and **Open**, your merge requests / pull requests updated in that time, and **Reviewed**, the ones by others updated in that time on which your approval, request for changes or comment stands.
+
+Choose **Plain** or **Markdown**, then **Copy**. A repository with nothing in it is left out. The host rows come from the last refresh, so a repository whose host hasn't been refreshed yet is named under the text; merged ones come from the **Closed** list once you have opened it and from merges made in the app. Writing the summary asks no host anything.
