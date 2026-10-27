@@ -93,6 +93,16 @@ If your team keeps its issues in Jira while the code is on GitLab or GitHub, add
 
 After that, `PROJ-123` in a commit message, a merge request title or a branch name (`PROJ-123-fix-login`, `feature/PROJ-123`) is a link that opens the issue in your browser. The address is built in the app from the site you entered; Current Client sends nothing to Jira or Atlassian. If your organization sets a tracker, it shows as **Set by your organization** and applies to every repository without one of its own. **Remove** forgets a tracker and its repositories' keys stop linking.
 
+To read the issues in Current Client too, turn on the tracker's switch on its row; it starts off. **Set token…** saves a token with Git's credential helper. For Jira Cloud that's the account's email and an API token made at id.atlassian.com; for Jira Data Center, a personal access token from your profile. **Test connection** says whom the token signs in as. While it's on:
+
+- Resting on a key shows its title and state.
+- Clicking a key opens it in the issue panel with its description and comments, read-only. **Open on host** takes you to Jira to change it.
+- **From an issue** in the new-branch form lists the Jira issues assigned to you and names the branch after the key (`PROJ-123-fix-login`).
+- The Inbox lists those issues too.
+- The status bar names the Jira site and when it was last asked.
+
+Jira is asked only when you open an issue, when a page of history with keys loads, when you first open the picker, and on a refresh. What it answered is kept until the next refresh. Turn the switch off and nothing more is sent. Your organization can lock it off in `policy.json`, which shows as **Managed by your organization**.
+
 ## Hover cards
 
 Rest the pointer on a merge request marker, a CI icon or a `#123` / `!45` reference in a commit message or branch name (or give it keyboard focus) and a card shows what Current Client already knows: the merge request's title, author, state, branches, CI and unresolved threads; the pipeline's state and failed jobs; the issue's title and state. Hovering never contacts the host. Issue titles are fetched when a page of history that mentions them loads, each once until the next refresh. With integration off, a card shows the number and the link and says the rest needs the host.
@@ -107,4 +117,4 @@ While integration is on for the current repository, the status bar shows the API
 
 ## What is contacted, and when
 
-Only the host your remote already points at, only while its switch is on, and only on a refresh: opening a host panel, its refresh button, or a fetch or pull you start. Beyond that, a click asks for what the refresh didn't bring: the **Closed** filter, a merge request's **Checks**, **Threads**, **Files** or **Commits** tab, a CI mark, and CI results for commits as they scroll into view, each once until the next refresh. Switching branches or hovering never makes a request. The full list of endpoints, triggers and token scopes is in the repository's [integrations guide](https://github.com/gspeager/current-client/blob/main/docs/integrations.md).
+Only the host your remote already points at, and a Jira site you added, each only while its switch is on, and only on a refresh: opening a host panel, its refresh button, or a fetch or pull you start. Beyond that, a click asks for what the refresh didn't bring: the **Closed** filter, a merge request's **Checks**, **Threads**, **Files** or **Commits** tab, a CI mark, and CI results for commits as they scroll into view, each once until the next refresh. Switching branches or hovering never makes a request. The full list of endpoints, triggers and token scopes is in the repository's [integrations guide](https://github.com/gspeager/current-client/blob/main/docs/integrations.md).
