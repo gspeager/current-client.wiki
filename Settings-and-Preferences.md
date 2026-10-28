@@ -11,7 +11,7 @@ Open Settings from the gear icon in the header, or jump to it from Go to anythin
 
 - Your global name and email (a repository-specific identity, set when committing, overrides this).
 - Path to the Git executable — Current Client needs at least Git 2.23.
-- Toggle Conventional Commits on or off. Turning it off hides the commit-type picker and the Changelog tab; History still shows detected types either way.
+- Toggle Conventional Commits on or off. Turning it off hides the commit-type picker and the changelog in the Releases tab, which keeps Next release; History still shows detected types either way.
 
 ## Tools and folders
 

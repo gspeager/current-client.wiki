@@ -36,7 +36,7 @@ The **Open repository** dialog (the **+** in the header, **Open another…** in 
 
 - **Header bar** — repository tabs and the branch switcher, then **Fetch**, **Pull** and **Push**, each with a menu of its other forms, then Go to anything, Settings and your identity badge. Clicking the repository's name drops a list of recent repositories to switch to, with **Open another…** for the rest; clicking the branch drops the branch list.
 - **Nav Pane** (left, collapsible) — the HEAD commit as a card at the top (click it to open the commit), one row for your branch's pull request under it (its summary when it has one; otherwise **Create…** or **Push to create** on a branch with commits beyond the default branch), then Branches, Stash, Tags, Remotes, Worktrees and Submodules (when the repository has any). Every section folds from its header and keeps its count and add button while closed; an empty section starts closed, and what you open or close is remembered per repository. At the bottom, the **Toolbox** holds **Open in** (Terminal, your file manager, your editor, and the host when the repository has one) and **Tools** (Undo, Reflog, Bisect, Apply patch, and Maintenance); it starts open and folds like the other sections. Collapsed, the pane is a rail of the same sections and actions in the same order, with the Toolbox's at the bottom.
-- **Main area** — the tabs **Changes** (with the count of changed files), **History**, **Pull requests** or **Merge requests** when host integration is on, then a divider, then **Activity** and **Changelog**. A repository opens on Changes.
+- **Main area** — the tabs **Changes** (with the count of changed files), **History**, **Pull requests** or **Merge requests** when host integration is on, then a divider, then **Activity** and **Releases**. A repository opens on Changes.
 - **Status bar** (bottom) — current branch, when the repository was last fetched, the host line when integration is on, the repository's name (hover for its path, click to copy it), and Git/app version.
 
 Every row in the Nav Pane (branches, stashes, tags, remotes, worktrees, submodules) has a right-click menu with all of its actions, including the ones its buttons show when you rest on it.
@@ -45,9 +45,9 @@ Every row in the Nav Pane (branches, stashes, tags, remotes, worktrees, submodul
 
 Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Go to anything — a palette for jumping to branches, other open or recent repositories, files, commits and tags, and for every feature by name, in groups:
 
-- **Views** — Changes, History, Pull requests (or Merge requests), Activity, Changelog, Inbox
+- **Views** — Changes, History, Pull requests (or Merge requests), Issues, Activity, Releases, Inbox
 - **Create** — New branch…, New issue…, New pull request…, New tag…
-- **Release** — Release readiness, Publish release…
+- **Release** — Release readiness (opens the Releases tab), Publish release…
 - **Sync** — Fetch all remotes, Pull, Pull (merge), Pull (rebase), Push
 - **Tools** — Standup…, Clean up merged branches, [Search in files](Search-in-Files), and the Toolbox's actions (Open Terminal, Undo last operation, Reflog, Bisect, Apply patch…)
 - **Settings** — each Settings group by its name or what it holds, so `jira` finds Integrations and `theme` finds Appearance

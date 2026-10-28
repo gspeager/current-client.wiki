@@ -33,7 +33,7 @@ This wiki is a user manual — it explains what each part of the app does and ho
 ## Insights and output
 
 - **[Activity & Repository Health](Activity-and-Repository-Health)** — repository stats and maintenance
-- **[Changelog Generator](Changelog-Generator)** — turning commits into a changelog
+- **[Changelog Generator](Changelog-Generator)** — the Releases tab: the next release's checks and steps, and turning commits into a changelog
 
 ## Configuration
 
