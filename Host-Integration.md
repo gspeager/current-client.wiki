@@ -8,7 +8,7 @@ When you open a repository whose remote is on a supported host, Current Client a
 
 > Turn on GitLab integration? Turns on GitLab integration for gitlab.example.com. Current Client calls its API when you open merge requests or refresh, and at no other time. Nothing is sent until then.
 
-**Enable** turns it on. **Not now** is remembered for that host; you can turn it on later in Settings. Showing the prompt makes no request: the host is read from the remote's address.
+**Enable** turns it on. **Not now** is remembered for that host; you can turn it on later in Settings. Showing the prompt makes no request: the host is read from the remote's address. While it is off, the **Pull requests** (or **Merge requests**) and **Issues** tabs show dimmed, saying the host is off; clicking one opens Settings → Integrations. Nothing is asked of the host until you turn it on. A host your organization has locked off in `policy.json` shows no tabs at all.
 
 ## Settings → Integrations
 
@@ -102,14 +102,14 @@ When the create form opens for such a branch, the description ends with `Closes 
 
 ## Jira issue keys
 
-If your team keeps its issues in Jira while the code is on GitLab or GitHub, add the Jira site under Settings → Integrations → **Issue trackers** with **Add issue tracker…**. Choose Jira Cloud or Jira Data Center, then enter the site address, such as `https://example.atlassian.net`. Optionally, list the project keys (`PROJ, OPS`). Without them, anything shaped like `ABC-123` links, including things like `UTF-8`. Then tick the repositories that use the tracker; a repository uses one at most. Its host's own `#123` issues keep working beside it.
+If your team keeps its issues in Jira while the code is on GitLab or GitHub, add the Jira site under Settings → Integrations → **Issue trackers** with **Add issue tracker…**. Choose Jira Cloud or Jira Data Center, then enter the site address, such as `https://example.atlassian.net`. Optionally, list the project keys (`PROJ, OPS`). Without them, anything shaped like `ABC-123` links, including things like `UTF-8`. The repository you have open is ticked for it as it is added; tick any others that use the tracker; a repository uses one at most. A tracker no repository uses says **Not used by any repository** on its card, since it links and reads nothing until one does. Its host's own `#123` issues keep working beside it.
 
 After that, `PROJ-123` in a commit message, a merge request title or a branch name (`PROJ-123-fix-login`, `feature/PROJ-123`) is a link that opens the issue in your browser. The address is built in the app from the site you entered; Current Client sends nothing to Jira or Atlassian. If your organization sets a tracker, it shows as **Set by your organization** and applies to every repository without one of its own. **Remove** forgets a tracker and its repositories' keys stop linking.
 
 To read the issues in Current Client too, turn on the tracker's switch on its row; it starts off. **Set token…** saves a token with Git's credential helper. For Jira Cloud that's the account's email and an API token made at id.atlassian.com; for Jira Data Center, a personal access token from your profile. **Test connection** says whom the token signs in as. While it's on:
 
 - Resting on a key shows its title and state.
-- The Issues tab lists the Jira issues assigned to you beside the host's, and clicking a key opens it with its description and comments, read-only. **Open on host** takes you to Jira to change it.
+- The Issues tab lists the Jira issues assigned to you beside the host's, each with its Jira status such as **In Progress**, which hover cards show too, and clicking a key opens it with its description and comments, read-only. **Open on host** takes you to Jira to change it.
 - **From an issue** in the new-branch form lists the Jira issues assigned to you and names the branch after the key (`PROJ-123-fix-login`).
 - The Inbox lists those issues too.
 - The status bar names the Jira site; rest on it for when it was last asked.
