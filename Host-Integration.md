@@ -81,8 +81,8 @@ With a token that has write access, a flaky job can run again without leaving th
 
 If your host records deployments (GitLab environments, GitHub deployments), a refresh brings where each environment was last deployed. Current Client then shows:
 
-- **In History,** a small square on the commit each environment runs, such as `staging` or `production`, with how the deployment went. Rest on it for when and by whom; click it to open the environment on the host.
-- **In the Branches sidebar,** the environments a branch's tip has already reached.
+- **In History,** a rocket at the end of the subject of the commit an environment runs. Rest on it for each environment there, such as `staging` or `production`, how the deployment went, when and by whom; click it to open the environment on the host.
+- **In the Branches sidebar,** a branch's tooltip names the environments its tip has already reached.
 - **In a commit's details and a merged merge request's details,** each environment as **Reached** or **Not yet**.
 - **In the Inbox,** your merge requests merged in the last month that aren't on production yet.
 

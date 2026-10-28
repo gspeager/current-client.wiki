@@ -8,7 +8,7 @@ A file list sits on the left (switch between a flat list or a folder tree, and f
 
 Changes opens the first changed file straight away: a conflicted one if there is one, then unstaged, then staged. When the open file is staged, discarded or committed, the next file in its list opens.
 
-When the repository has a `CODEOWNERS` file (in `.github/`, `.gitlab/`, `docs/` or the root), each changed file shows its owners after the path, with the full list on hover. The file is read from your working tree with your host's matching rules: GitHub's, or GitLab's with its sections, optional sections and approval counts. Nothing is asked of the host.
+When the repository has a `CODEOWNERS` file (in `.github/`, `.gitlab/`, `docs/` or the root), each changed file with owners shows a people icon after the path that names them on hover, and the diff's header lists them in full. The file is read from your working tree with your host's matching rules: GitHub's, or GitLab's with its sections, optional sections and approval counts. Nothing is asked of the host.
 
 **Expand diff** hides the file list so the diff runs across to the sidebar — handy for long or wide changes. **Show file list** brings it back.
 
