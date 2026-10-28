@@ -90,9 +90,11 @@ If your host records deployments (GitLab environments, GitHub deployments), a re
 
 ## Issues
 
-With integration on, clicking a `#123` reference in a commit message, a branch name or a merge request's description opens the issue in the app: its title, state, author, labels, milestone, description and comments, with **Open on host**. The issue and its comments are asked for the first time its panel opens and kept until the next refresh; with integration off, the click opens the issue's page in your browser as before.
+With integration on, the **Issues** tab beside Merge requests / Pull requests lists the issues assigned to you on the host and on a Jira site you added, together, each with the service it is on and the local branch named after it, if any. The tab's count is how many there are. The selected issue is the pane beside the list: its title, state, author, labels, milestone, description and comments, with **New branch from issue** (or **Check out** the branch already named after it) and **Open on host**. The list is the last refresh's: the tab's first open refreshes once, and **Refresh** asks again.
 
-On GitLab and GitHub, with a token that can write, the panel also takes a comment, and **Close issue** or **Reopen issue** changes its state. **New issue** creates one with a title, a description and labels separated by commas. It is in the issue panel, in the header of the merge request / pull request list, and on a diff line's right-click menu as **Create issue from line…**: the description then names the file and line and quotes it, and a `TODO`, `FIXME`, `XXX` or `HACK` comment's text becomes the title. Nothing is sent until you click the button, and a token without write scope gets a message naming the scope it needs (GitLab `api`, GitHub issues write). Jira issues are changed on Jira.
+Clicking a `#123` reference in a commit message, a branch name or a merge request's description opens the same issue in a pane at the window's right, beside what you were reading; **Escape** or × closes it. The issue and its comments are asked for the first time it opens and kept until the next refresh; with integration off, the click opens the issue's page in your browser as before.
+
+On GitLab and GitHub, with a token that can write, the issue's pane also takes a comment, and **Close issue** or **Reopen issue** changes its state. **New issue** creates one with a title, a description and labels separated by commas. It is the Issues tab's main button, and on a diff line's right-click menu as **Create issue from line…**: the description then names the file and line and quotes it, and a `TODO`, `FIXME`, `XXX` or `HACK` comment's text becomes the title. Nothing is sent until you click the button, and a token without write scope gets a message naming the scope it needs (GitLab `api`, GitHub issues write). Jira issues are changed on Jira.
 
 A branch named after an issue (`123-short-title`) shows that issue under HEAD in the sidebar while it is checked out, with its title, state, **Details** and **Open on host**, as the branch's merge request shows above it.
 
@@ -107,7 +109,7 @@ After that, `PROJ-123` in a commit message, a merge request title or a branch na
 To read the issues in Current Client too, turn on the tracker's switch on its row; it starts off. **Set token…** saves a token with Git's credential helper. For Jira Cloud that's the account's email and an API token made at id.atlassian.com; for Jira Data Center, a personal access token from your profile. **Test connection** says whom the token signs in as. While it's on:
 
 - Resting on a key shows its title and state.
-- Clicking a key opens it in the issue panel with its description and comments, read-only. **Open on host** takes you to Jira to change it.
+- The Issues tab lists the Jira issues assigned to you beside the host's, and clicking a key opens it with its description and comments, read-only. **Open on host** takes you to Jira to change it.
 - **From an issue** in the new-branch form lists the Jira issues assigned to you and names the branch after the key (`PROJ-123-fix-login`).
 - The Inbox lists those issues too.
 - The status bar names the Jira site; rest on it for when it was last asked.
