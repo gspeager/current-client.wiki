@@ -25,3 +25,12 @@ Two actions live in the Toolbox at the bottom of the Nav Pane, behind **Maintena
 
 - **Check integrity** — runs Git's own consistency check (`fsck`) and reports back either "healthy" or the specific issues found.
 - **Run cleanup** — runs garbage collection (`gc`) to tidy up the repository's storage.
+
+## Standup
+
+**Standup…** at the top of the Activity tab, or in Go to anything, writes what you did, ready to paste into a standup, for **Since yesterday** (from midnight) or **This week** (from Monday). For every open repository it lists:
+
+- **Commits**: yours on any branch, remote branch or tag, matched by that repository's `user.email`, merges left out.
+- With host integration on: **Merged** and **Open**, your merge requests / pull requests updated in that time, and **Reviewed**, the ones by others updated in that time on which your approval, request for changes or comment stands.
+
+Choose **Plain** or **Markdown**, then **Copy**. A repository with nothing in it is left out. The Inbox is about what waits on you; Standup is about what you did, so it lives here. The host rows come from the last refresh, so a repository whose host hasn't been refreshed yet is named under the text; merged ones come from the **Closed** list once you have opened it and from merges made in the app. Writing the summary asks no host anything.
