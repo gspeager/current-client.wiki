@@ -110,7 +110,7 @@ To read the issues in Current Client too, turn on the tracker's switch on its ro
 - Clicking a key opens it in the issue panel with its description and comments, read-only. **Open on host** takes you to Jira to change it.
 - **From an issue** in the new-branch form lists the Jira issues assigned to you and names the branch after the key (`PROJ-123-fix-login`).
 - The Inbox lists those issues too.
-- The status bar names the Jira site and when it was last asked.
+- The status bar names the Jira site; rest on it for when it was last asked.
 
 Jira is asked only when you open an issue, when a page of history with keys loads, when you first open the picker, and on a refresh. What it answered is kept until the next refresh. Turn the switch off and nothing more is sent. Your organization can lock it off in `policy.json`, which shows as **Managed by your organization**.
 
@@ -124,7 +124,7 @@ When you push, force-push, push a branch for the first time or delete a branch o
 
 ## The host indicator
 
-While integration is on for the current repository, the status bar shows the API host actually contacted (`api.github.com`, not just `github.com`), the request budget it last reported ("42 of 60 requests left", with the reset time once it is spent), and when it was last asked: "no requests yet", "last request 2m ago", or "request in flight". The promise can be watched, not just read. Clicking it opens Settings.
+While integration is on for the current repository, the status bar names the API host actually contacted (`api.github.com`, not just `github.com`) with a dot that fills while a request is in flight. Rest on it for when it is contacted, the request budget it last reported ("42 of 60 requests left", with the reset time once it is spent), and when it was last asked: "no requests yet" or "last request 2m ago". The promise can be watched, not just read. Clicking it opens Settings.
 
 ## What is contacted, and when
 
