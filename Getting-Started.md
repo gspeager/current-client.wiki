@@ -41,4 +41,13 @@ The **Open repository** dialog (the **+** in the header, **Open another…** in 
 
 ## Go to anything
 
-Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Go to anything — a palette for jumping to branches, other open or recent repositories, files, commits, and settings, or running actions like fetch, pull, pull with rebase, push, [search in files](Search-in-Files), or any of the Toolbox's actions (Open Terminal, Undo last operation, Reflog, Bisect, Apply patch…) by name.
+Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Go to anything — a palette for jumping to branches, other open or recent repositories, files, commits and tags, and for every feature by name, in groups:
+
+- **Views** — Changes, History, Pull requests (or Merge requests), Activity, Changelog, Inbox
+- **Create** — New branch…, New issue…, New pull request…, New tag…
+- **Release** — Release readiness, Publish release…
+- **Sync** — Fetch all remotes, Pull, Pull (merge), Pull (rebase), Push
+- **Tools** — Standup…, Clean up merged branches, [Search in files](Search-in-Files), and the Toolbox's actions (Open Terminal, Undo last operation, Reflog, Bisect, Apply patch…)
+- **Settings** — each Settings group by its name or what it holds, so `jira` finds Integrations and `theme` finds Appearance
+
+Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the release entries. Entries that need a host integration appear only while one is on. When nothing matches, the palette offers Open Settings instead of a dead end.

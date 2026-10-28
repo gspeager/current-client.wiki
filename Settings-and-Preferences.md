@@ -1,6 +1,6 @@
 # Settings & Preferences
 
-Open Settings from the gear icon in the header, or jump to it from Go to anything (**⌘K**/**Ctrl+K**). The groups are listed down the left; click one to jump to it, and the list follows as you scroll.
+Open Settings from the gear icon in the header, or jump to it from Go to anything (**⌘K**/**Ctrl+K**), where typing a group's name or something in it (`theme`, `jira`, `editor`) opens Settings on that group. The groups are listed down the left; click one to jump to it, and the list follows as you scroll.
 
 ## Appearance
 

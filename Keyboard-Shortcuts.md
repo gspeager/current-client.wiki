@@ -2,7 +2,7 @@
 
 | Shortcut | Action |
 |---|---|
-| **⌘K** / **Ctrl+K** | Open Go to anything (branches, repos, files, commits, settings, actions) |
+| **⌘K** / **Ctrl+K** | Open Go to anything (branches, repos, files, commits, tags, every view and action, Settings groups) |
 | **⌘⇧F** / **Ctrl+Shift+F** | [Search in files](Search-in-Files) |
 | **⌘/Ctrl+Enter** | Commit (while focused in the commit message field) |
 | **Space** | Toggle stage/unstage for the selected working-tree file |
