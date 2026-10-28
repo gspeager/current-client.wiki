@@ -39,6 +39,8 @@ The **Open repository** dialog (the **+** in the header, **Open another…** in 
 - **Main area** — the tabs **Changes** (with the count of changed files), **History**, **Pull requests** or **Merge requests** when host integration is on, then a divider, then **Activity** and **Changelog**. A repository opens on Changes.
 - **Status bar** (bottom) — current branch, when the repository was last fetched, the host line when integration is on, the repository's name (hover for its path, click to copy it), and Git/app version.
 
+Every row in the Nav Pane (branches, stashes, tags, remotes, worktrees, submodules) has a right-click menu with all of its actions, including the ones its buttons show when you rest on it.
+
 ## Go to anything
 
 Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Go to anything — a palette for jumping to branches, other open or recent repositories, files, commits and tags, and for every feature by name, in groups:

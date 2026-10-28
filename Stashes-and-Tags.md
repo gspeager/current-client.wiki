@@ -1,6 +1,6 @@
 # Stashes & Tags
 
-Both panels live in the Nav Pane. Each folds from its header, and starts closed while it has nothing in it; the **Stash** and **New tag** buttons stay on the header and open the section when used.
+Both panels live in the Nav Pane. Each folds from its header, and starts closed while it has nothing in it; the **Stash** and **New tag** buttons stay on the header and open the section when used. A stash or tag row's buttons appear when you rest on it, and right-clicking the row opens a menu with the same actions: for a stash, Show changes, Apply, Pop and Drop; for a tag, Open on host, Publish release…, Push tag, Copy name, Delete on remote… and Delete….
 
 ## Stashes
 
