@@ -8,7 +8,7 @@ When you open a repository whose remote is on a supported host, Current Client a
 
 > Turn on GitLab integration? Turns on GitLab integration for gitlab.example.com. Current Client calls its API when you open merge requests or refresh, and at no other time. Nothing is sent until then.
 
-**Enable** turns it on. **Not now** is remembered for that host; you can turn it on later in Settings. Showing the prompt makes no request: the host is read from the remote's address. While it is off, the **Pull requests** (or **Merge requests**) and **Issues** tabs show dimmed, saying the host is off; clicking one opens Settings → Integrations. Nothing is asked of the host until you turn it on. A host your organization has locked off in `policy.json` shows no tabs at all.
+**Enable** turns it on. **Not now** is remembered for that host; you can turn it on later in Settings. Showing the prompt makes no request: the host is read from the remote's address. While it is off, the **Pull requests** (or **Merge requests**) and **Issues** tabs show dimmed with **off** after the name, and hovering one names the host; clicking one opens Settings → Integrations. Nothing is asked of the host until you turn it on. A host your organization has locked off in `policy.json` shows no tabs at all.
 
 ## Settings → Integrations
 
