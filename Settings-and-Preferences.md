@@ -12,6 +12,7 @@ Open Settings from the gear icon in the header, or jump to it from Go to anythin
 - Your global name and email (a repository-specific identity, set when committing, overrides this).
 - Path to the Git executable — Current Client needs at least Git 2.23.
 - Toggle Conventional Commits on or off. Turning it off hides the commit-type picker and the changelog in the Releases tab, which keeps Next release; History still shows detected types either way.
+- **Settings in effect**, with a repository open: the Git settings it uses and which file each comes from, so you can work out why Git is behaving unexpectedly. It flags an author name or email that's missing or overridden, `core.autocrlf`, commit signing with no program or key to be found, no credential helper, and a global ignore file. It changes nothing, signs nothing and hides credentials. Signing is only checked by finding its program and key, so a key that exists but fails isn't flagged. It needs Git 2.26 or newer.
 
 ## Tools and folders
 
