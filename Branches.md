@@ -60,3 +60,7 @@ A **conflicts** badge appears on any local branch that would conflict with your 
 ## Merge requests and pull requests
 
 With [host integration](Host-Integration), a branch whose upstream has a merge request / pull request shows a square marker with its number after the branch name, and its state and CI result once the host is on. Click it to open the merge request on the host.
+
+## Switching back puts you where you were
+
+Each branch keeps its own place in Changes: the selected file, how far its diff was scrolled, and your draft commit message. Switch away for a moment and come back, even from a terminal, and they return. A branch you haven't been on yet starts with what you had, so a draft follows you to a new branch made to commit it on, and stays on the branch you wrote it on too. This lasts until the app closes or the branch is deleted, and nothing is written to the repository.
