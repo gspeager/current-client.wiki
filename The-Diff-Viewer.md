@@ -31,3 +31,11 @@ Click the line number of a changed line to select it; Shift-click another to sel
 ## Opening elsewhere
 
 Any diff can be opened in your configured external diff tool instead, if you prefer it for a particular comparison.
+
+## Dependency changes
+
+A lockfile diff can run to thousands of lines. For `package.json`, `package-lock.json`, `npm-shrinkwrap.json`, `go.mod`, `go.sum`, `Cargo.toml`, `Cargo.lock`, `pyproject.toml` and `requirements*.txt`, the diff opens on a **Summary** of the packages bumped, added and removed, with their versions. **Raw diff** shows the lines as usual, including to stage them by hunk. A file that can't be read as its format just shows the raw diff.
+
+A pull request's **Files** tab shows the same summary under the file once the change's head is on your computer, from **Check out locally** or a refresh's conflict forecast. Current Client doesn't fetch it just for this.
+
+The summary compares the file's two versions from Git. Nothing is looked up online, so it says what changed, not whether a package is safe: it isn't a vulnerability check.
