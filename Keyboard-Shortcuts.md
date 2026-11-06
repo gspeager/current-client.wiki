@@ -4,6 +4,15 @@
 |---|---|
 | **⌘K** / **Ctrl+K** | Open Go to anything (branches, repos, files, commits, tags, every view and action, Settings groups) |
 | **⌘⇧F** / **Ctrl+Shift+F** | [Search in files](Search-in-Files) |
+| **?** | List every keyboard shortcut (also **Shortcuts** in the status bar) |
+| **⌘1**–**⌘7** / **Ctrl+1**–**Ctrl+7** | Switch between Changes, History and the other views, in tab order |
+| **F6** / **Shift+F6** | Move to the next or previous pane |
+| **⌘B** / **Ctrl+B** | Collapse or expand the sidebar |
+| **⌘⇧T** / **Ctrl+Shift+T** | Fetch |
+| **⌘⇧L** / **Ctrl+Shift+L** | Pull |
+| **⌘⇧K** / **Ctrl+Shift+K** | Push |
+| **↑** / **↓**, **Home** / **End** (any list) | Move between rows. In History and Changes the row opens as you reach it |
+| **←** / **→** (any list) | Reach the buttons in a row |
 | **⌘/Ctrl+Enter** | Commit (while focused in the commit message field) |
 | **Space** | Toggle stage/unstage for the selected working-tree file |
 | **Alt+↑** / **Alt+↓** | Jump to the previous/next diff hunk |

@@ -6,11 +6,11 @@ The **Activity** tab is a dashboard for a repository — useful for getting your
 
 - A stats strip summarizing the repository at a glance.
 - A commit-activity heatmap (calendar style, similar to GitHub's contribution graph).
-- A contributors chart and a commit-velocity chart.
-- A file-churn list (which files change the most).
+- Contributors with each one's share, and commits per week.
+- The most-changed files.
 - A language breakdown.
 
-## Repository health
+## Repository state
 
 A dedicated card flags things worth knowing about:
 
