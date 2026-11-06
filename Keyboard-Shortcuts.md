@@ -11,6 +11,7 @@
 | **⌘⇧T** / **Ctrl+Shift+T** | Fetch |
 | **⌘⇧L** / **Ctrl+Shift+L** | Pull |
 | **⌘⇧K** / **Ctrl+Shift+K** | Push |
+| **⌘⇧Z** / **Ctrl+Shift+Z** | Undo last operation |
 | **↑** / **↓**, **Home** / **End** (any list) | Move between rows. In History and Changes the row opens as you reach it |
 | **←** / **→** (any list) | Reach the buttons in a row |
 | **⌘/Ctrl+Enter** | Commit (while focused in the commit message field) |
