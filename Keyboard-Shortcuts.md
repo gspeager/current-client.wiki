@@ -15,7 +15,7 @@
 | **↑** / **↓**, **Home** / **End** (any list) | Move between rows. In History and Changes the row opens as you reach it |
 | **←** / **→** (any list) | Reach the buttons in a row |
 | **⌘/Ctrl+Enter** | Commit (while focused in the commit message field) |
-| **Space** | Toggle stage/unstage for the selected working-tree file |
+| **Space** | Toggle stage/unstage for the selected working-tree file, unless a button, menu or other control has focus |
 | **Alt+↑** / **Alt+↓** | Jump to the previous/next diff hunk |
 | **S**, **U**, **D** (focus in the diff) | Stage, unstage or discard the current hunk. Discard asks first |
 | **Shift-click** (Push button) | Force-push instead of a normal push |
