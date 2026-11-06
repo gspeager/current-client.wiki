@@ -1,6 +1,6 @@
 # Settings & Preferences
 
-Settings shows one section at a time; pick one from the list on its left. Open Settings from the gear icon in the header, or jump to it from Go to anything (**⌘K**/**Ctrl+K**), where typing a group's name or something in it (`theme`, `jira`, `editor`) opens Settings on that group. The groups are listed down the left; click one to jump to it, and the list follows as you scroll.
+**Density** under Appearance makes History, the file list and the sidebar tighter. Settings shows one section at a time; pick one from the list on its left. Open Settings from the gear icon in the header, or jump to it from Go to anything (**⌘K**/**Ctrl+K**), where typing a group's name or something in it (`theme`, `jira`, `editor`) opens Settings on that group. The groups are listed down the left; click one to jump to it, and the list follows as you scroll.
 
 ## Appearance
 
