@@ -47,3 +47,9 @@ Issue and merge request references in a commit's subject or body are links: `#12
 ## Staying current
 
 New commits that arrive since you last looked briefly flash in the list. Go to anything (**⌘K**/**Ctrl+K**) can jump straight to a commit you search for.
+
+## Private notes
+
+Keep a note on a commit, branch, tag or changed file: why something was left that way, or what to check next time. Choose **Add note…** from its context menu. A small note mark appears beside it, showing the text on hover and opening it on a click.
+
+**Go to anything** searches your notes, and **Notes** there lists every note in the repository. If what a note was on is gone, such as a commit a rebase replaced or a deleted branch, the note stays and is marked **Gone** in that list. Notes are plain text and stay on this computer, in the app's own file, so they're never pushed or shared. Removing a repository from the recent list keeps them.
