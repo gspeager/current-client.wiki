@@ -17,6 +17,7 @@
 | **⌘/Ctrl+Enter** | Commit (while focused in the commit message field) |
 | **Space** | Toggle stage/unstage for the selected working-tree file |
 | **Alt+↑** / **Alt+↓** | Jump to the previous/next diff hunk |
+| **S**, **U**, **D** (focus in the diff) | Stage, unstage or discard the current hunk. Discard asks first |
 | **Shift-click** (Push button) | Force-push instead of a normal push |
 | **Shift-click** (Pull button) | Pull with rebase |
 | **Shift+F10** / **Menu key** (branch, file or commit row) | Open the row's actions menu, the same one right-click opens. **↑**/**↓**, **Home** and **End** move through it; **Esc** closes it. |
