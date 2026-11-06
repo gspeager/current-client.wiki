@@ -84,6 +84,6 @@ Work as a chain of branches, each built on the one below. In a branch's menu, **
 
 If a layer conflicts, it stops with the usual banner. Finish or abort it, then **Restack** again for the layers above. **Undo restack** puts every branch back, unless one has changed since. The ordinary **Undo** doesn't cover a restack.
 
-**Push all** pushes each layer with `--force-with-lease`. If someone else has pushed to a layer since your last fetch, the push stops, and on servers that allow it none of the layers are pushed.
+**Push all** pushes each layer that isn't merged with `--force-with-lease`. If someone else has pushed to a layer since your last fetch, the push stops, and on servers that allow it none of the layers are pushed.
 
 Stacks are remembered by the app on this computer. Nothing about them is stored in the repository or sent anywhere.
