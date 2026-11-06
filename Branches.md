@@ -70,3 +70,15 @@ Each branch keeps its own place in Changes: the selected file, how far its diff 
 **Branch review**, from the table button in the Branches sidebar or Go to anything, lists every local branch in one grid: how far it's ahead and behind its upstream and the default branch, whether it's merged (including squash merges), its last commit and author, and its pull request when a host is on. Click a column to sort by it, and filter to **Merged**, **Stale** (no commit in 30 days) or **Unpushed**.
 
 Tick branches and **Delete** them together. The current branch, the default branch and a branch in a worktree can't be ticked. An unmerged branch asks first, and **Undo** in the sidebar puts them all back.
+
+## Rebasing onto another branch
+
+Right-click a branch and choose **Rebase current onto…** to see what will happen before anything moves:
+
+- The commits that will move, oldest first.
+- Any commit predicted to stop on a conflict, with its files. This needs Git 2.40 or newer.
+- Commits that will drop because they're already applied there, and merge commits that won't be kept.
+- Whether pushing afterwards needs a force push, which always uses `--force-with-lease`.
+- The equivalent Git command.
+
+**Rebase** runs it, or **Cancel** changes nothing. A rebase that stops on a conflict shows the conflict banner with **Continue** and **Abort**, and **Undo** takes a finished rebase back.
