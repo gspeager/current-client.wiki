@@ -5,7 +5,7 @@
 | **⌘K** / **Ctrl+K** | Open Go to anything (branches, repos, files, commits, tags, every view and action, Settings groups) |
 | **⌘⇧F** / **Ctrl+Shift+F** | [Search in files](Search-in-Files) |
 | **?** | List every keyboard shortcut (also **Shortcuts** in the status bar) |
-| **⌘1**–**⌘7** / **Ctrl+1**–**Ctrl+7** | Switch between Changes, History and the other views, in tab order |
+| **⌘1**–**⌘6** / **Ctrl+1**–**Ctrl+6** | Switch between Changes, History and the other views, in tab order |
 | **F6** / **Shift+F6** | Move to the next or previous pane |
 | **⌘B** / **Ctrl+B** | Collapse or expand the sidebar |
 | **⌘⇧T** / **Ctrl+Shift+T** | Fetch |
