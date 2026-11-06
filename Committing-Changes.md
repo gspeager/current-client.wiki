@@ -31,3 +31,15 @@ The Commit button is disabled (not silently ignored) when the message is empty o
 ## Looking at a commit afterward
 
 Opening a commit (from History or elsewhere) shows its signature status, parent commit(s), co-authors, and its changed files with an inline diff, along with **Branch here**, **Cherry-pick**, and **Revert** actions.
+
+## Staged changes report
+
+Above the commit message, Changes lists anything worth a second look in what's staged:
+
+- **Secret-looking strings:** API keys and tokens, matched on this computer with [gitleaks](https://github.com/gitleaks/gitleaks)'s rules. The value is never shown in full. Test data folders are left out.
+- **Conflict markers** left in.
+- **Files over 10 MB.**
+- **A lockfile changed without its manifest,** or packages changed in a manifest without its lockfile.
+- **Sweeping changes to generated files:** 20 or more in folders like `dist/` and `vendor/`.
+
+Click a finding to open its file, on its line where it has one. Findings only warn: they never stop a commit. Each rule can be turned off in **Settings → Git → Staged changes report**.
