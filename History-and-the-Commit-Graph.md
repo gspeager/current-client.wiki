@@ -53,3 +53,9 @@ New commits that arrive since you last looked briefly flash in the list. Go to a
 Keep a note on a commit, branch, tag or changed file: why something was left that way, or what to check next time. Choose **Add note…** from its context menu. A small note mark appears beside it, showing the text on hover and opening it on a click.
 
 **Go to anything** searches your notes, and **Notes** there lists every note in the repository. If what a note was on is gone, such as a commit a rebase replaced or a deleted branch, the note stays and is marked **Gone** in that list. Notes are plain text and stay on this computer, in the app's own file, so they're never pushed or shared. Removing a repository from the recent list keeps them.
+
+## Overview strip
+
+The band above the graph shows when work happened: commits per day across everything the graph lists, following its branch filter and **First parent only**. Ticks mark `HEAD` (in cyan), branches in their lane colors, tags, stashes and search matches, and a highlighted window shows the part on screen.
+
+Click a point to jump to the nearest commit on that date, even far past what has loaded.
