@@ -75,3 +75,15 @@ What you type and what appears stays in memory. It's never logged, written to di
 Nothing from a repository runs on its own. The first time, the command and folder are shown for you to approve, and again whenever the file it comes from changes.
 
 Tick **Commit** or **Push** on a command to run it alongside each commit or push. The commit or push goes ahead either way, a failure shows a warning, and no Git hooks are installed.
+
+## Stacked branches
+
+Work as a chain of branches, each built on the one below. In a branch's menu, **New stacked branch…** starts one on top of it, and **Stack current on this** adds the checked-out branch. The **Stacks** section lists each chain, and marks a layer **Behind** when the one below it has changed, **Merged** when its work is in its parent, or **Gone** if the branch was deleted.
+
+**Restack** shows what each layer would do and rebases the ones that need it, moving their own commits only. It works after amending the bottom branch or merging it, by squash too, once the base branch is pulled. A merged layer leaves the stack.
+
+If a layer conflicts, it stops with the usual banner. Finish or abort it, then **Restack** again for the layers above. **Undo restack** puts every branch back, unless one has changed since. The ordinary **Undo** doesn't cover a restack.
+
+**Push all** pushes each layer with `--force-with-lease`. If someone else has pushed to a layer since your last fetch, the push stops, and on servers that allow it none of the layers are pushed.
+
+Stacks are remembered by the app on this computer. Nothing about them is stored in the repository or sent anywhere.
