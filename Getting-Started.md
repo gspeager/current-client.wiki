@@ -67,3 +67,11 @@ Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the rel
 Each repository tab has its own shells, and **+** adds another. A shell keeps running while its tab is in the background, with a mark on the tab. Closing a tab or quitting with a process still running asks first, and nothing is left running afterwards. A branch, commit or stash you make there shows up in the app. **Open Terminal** in the Toolbox still opens a separate window.
 
 What you type and what appears stays in memory. It's never logged, written to disk or included in Diagnostics.
+
+## Running the project's commands
+
+**Tasks**, in the terminal panel or Go to anything, lists the commands it finds in a Taskfile, Makefile, npm scripts and `go test`, plus any you add. **Run** one, or choose **Run …** in Go to anything, to see its output, exit status and how long it took, with **Stop** while it runs. Output stays in memory until the app closes.
+
+Nothing from a repository runs on its own. The first time, the command and folder are shown for you to approve, and again whenever the file it comes from changes.
+
+Tick **Commit** or **Push** on a command to run it alongside each commit or push. The commit or push goes ahead either way, a failure shows a warning, and no Git hooks are installed.
