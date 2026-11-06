@@ -59,3 +59,11 @@ Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the rel
 - **From a terminal:** run the app with a repository's path. If it's already running, that window opens the repository in a tab, or focuses the tab that has it.
 - **From a link:** `current-client://open?path=/path/to/repo` does the same for a repository Current Client already knows. For any other, it shows the full path and asks first, because a repository's settings can run programs once Git reads it. A link never clones, runs anything or contacts anything, and network paths are refused.
 - **From the file manager:** on Windows, right-click a folder and choose **Open in Current Client**. On Linux, use **Open With Other Application**. On macOS, drop a folder on the app's icon.
+
+## The terminal panel
+
+**Ctrl+\`**, or **Terminal panel** in Go to anything, opens a shell docked under the current repository, started in its folder with Git on the `PATH`. On macOS and Linux it's your own shell. On Windows it's PowerShell, and **Settings → Tools and folders → Terminal shell** can choose Git Bash or Command Prompt.
+
+Each repository tab has its own shells, and **+** adds another. A shell keeps running while its tab is in the background, with a mark on the tab. Closing a tab or quitting with a process still running asks first, and nothing is left running afterwards. A branch, commit or stash you make there shows up in the app. **Open Terminal** in the Toolbox still opens a separate window.
+
+What you type and what appears stays in memory. It's never logged, written to disk or included in Diagnostics.

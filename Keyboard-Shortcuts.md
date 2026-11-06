@@ -24,3 +24,7 @@ Reachable from Go to anything, the Toolbox at the bottom of the Nav Pane, or its
 - Reflog
 - Bisect
 - Apply patch
+
+## Terminal
+
+**Ctrl+\`** opens the terminal panel and puts the focus in it. Pressed inside the panel, it hides the panel and returns you to where you were. While the terminal has the focus, every other key goes to the shell.
