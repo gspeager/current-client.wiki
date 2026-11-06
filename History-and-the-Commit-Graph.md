@@ -59,3 +59,16 @@ Keep a note on a commit, branch, tag or changed file: why something was left tha
 The band above the graph shows when work happened: commits per day across everything the graph lists, following its branch filter and **First parent only**. Ticks mark `HEAD` (in cyan), branches in their lane colors, tags, stashes and search matches, and a highlighted window shows the part on screen.
 
 Click a point to jump to the nearest commit on that date, even far past what has loaded.
+
+## Tidy up history
+
+Tidy a branch before sharing it, with no terminal or editor. Open **Tidy up history…** from the current branch's menu or Go to anything. The list shows the branch's commits, oldest first: since its upstream if it has unpushed work, otherwise since the default branch.
+
+- **Drag a commit** to reorder it, or focus its handle and use the arrow keys, or the move buttons.
+- **Set each commit** to **Keep**, **Reword** (edit the message in place), **Squash** (fold into the commit above, joining messages), **Fixup** (fold in, keeping the message above) or **Drop**.
+
+The preview shows the commits this will make, any conflict the new order predicts (Git 2.40 or newer), and whether pushing will need a force push, which always uses `--force-with-lease`.
+
+A conflict stops it with the usual banner, **Continue** and **Abort**. **Undo** takes the whole thing back. Commit or stash your changes first. A range with a merge commit can't be tidied.
+
+**Fixup into this commit**, in a commit's menu in History, commits what's staged as a fixup of that commit. It then starts in the list beside that commit, set to **Fixup**.
