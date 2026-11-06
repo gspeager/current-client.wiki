@@ -19,3 +19,13 @@ For anything older, or from outside the app, **Reflog** (under Tools in the Tool
 ## Undoing a branch delete
 
 Deleting a branch shows its own inline **Undo** right next to the delete action, which recreates the branch at its previous tip. This one is session-only — it won't survive an app restart, so use the Reflog panel instead if you need to recover a deleted branch later.
+
+## Recover discarded work
+
+Undo takes back Git operations. **Recover**, in the Toolbox or Go to anything, takes back uncommitted work.
+
+Before a discard, checkout, stash, hard reset or undo that Current Client runs, it saves your tracked and untracked changes as a snapshot. Ignored files aren't included, and untracked files of 10 MB or more are left out, which the list says. Each snapshot shows its time, branch and the action that took it, with **Restore** for all of it or **Restore one file**. Restoring first saves what it overwrites, so it can be taken back too.
+
+Force-pushing, or deleting a branch whose commits nothing else reaches, keeps those commits too. Recover has **Create branch** to get them back.
+
+Snapshots stay on this computer. They're never pushed or shown as branches. **Settings → Git → Snapshots kept** sets how many each repository keeps, and they're deleted when you remove the repository from the recent list. Work done in a terminal outside the app isn't covered.
