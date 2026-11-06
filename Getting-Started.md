@@ -53,3 +53,9 @@ Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open
 - **Settings** — each Settings group by its name or what it holds, so `jira` finds Integrations and `theme` finds Appearance
 
 Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the release entries. Entries that need a host integration appear only while one is on. When nothing matches, the palette offers Open Settings instead of a dead end.
+
+## Opening from outside the app
+
+- **From a terminal:** run the app with a repository's path. If it's already running, that window opens the repository in a tab, or focuses the tab that has it.
+- **From a link:** `current-client://open?path=/path/to/repo` does the same for a repository Current Client already knows. For any other, it shows the full path and asks first, because a repository's settings can run programs once Git reads it. A link never clones, runs anything or contacts anything, and network paths are refused.
+- **From the file manager:** on Windows, right-click a folder and choose **Open in Current Client**. On Linux, use **Open With Other Application**. On macOS, drop a folder on the app's icon.
