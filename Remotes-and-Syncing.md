@@ -6,6 +6,8 @@ Current Client never contacts a remote on its own — only when you fetch, pull,
 
 Listed in the Nav Pane, each remote shows its name and host (or, for a remote on disk, the end of its path) with per-remote **Fetch**, **Edit**, and **Remove** actions. A **Fetch all** button appears once you have two or more remotes.
 
+If a remote's URL has a password or token in it, the panel hides it: the row shows the host alone, and its tooltip and **Edit** show `<token>` instead. Fetch, pull and push still use it. To change that URL in **Edit**, replace `<token>` with the sign-in, or remove it to sign in through Git's credential helper (see [Signing In to Remotes](Signing-In-to-Remotes)).
+
 ## Fetch, pull, push
 
 - **Fetch** downloads new commits without touching your working copy or current branch. The header's **Fetch** button fetches `origin` (or your first remote); its menu has **Fetch and prune**, which also forgets remote branches that were deleted on the remote, and **Fetch all remotes**. Hover the button for when the repository was last fetched; the status bar says so too. To prune on every fetch, turn on **Prune on fetch** in Settings → Network.
