@@ -6,7 +6,7 @@ The Nav Pane's list is in three groups: **Checked out** (the current branch, wit
 
 ## Basics
 
-- **Click** a branch to check it out.
+- **Double-click** a branch, or press **Enter** on it, to check it out.
 - **Right-click**, or use the row's **More actions** button, for: Checkout, Merge into current, Merge into current (no fast-forward), Squash into current, Rebase current onto, Compare with current, Set upstream…, Unset upstream, Rename, and Delete — plus, for a branch with an upstream, Delete *upstream* on remote…
 - Each branch shows ahead/behind counts against its upstream; hover a row for when it was last committed to.
 - A branch named after an issue, such as `123-fix-login`, shows its number as a link to that issue on your Git host, built from the remote's URL (see [History](History-and-the-Commit-Graph#links-to-issues-and-merge-requests)). Clicking the number opens the issue without checking out the branch.
