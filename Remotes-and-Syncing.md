@@ -39,3 +39,7 @@ Off by default. Turn it on in Settings to have Current Client fetch automaticall
 
 - Pushing with changes you don't have locally is translated into a plain "Pull first" message rather than a raw Git error.
 - Pulling over uncommitted changes that would be overwritten says **Uncommitted changes would be overwritten. Commit or stash them first.**
+
+## After a sync
+
+The status bar says how the last action went, such as "Pushed main to origin/main" or "Fetched", in place of **Ready**. After a commit or pull, it also offers **Undo**. The message stays until the next action or a repository switch. A failure appears above the view with Git's message.
