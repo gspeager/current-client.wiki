@@ -28,7 +28,7 @@
 
 Reachable from Go to anything, the Toolbox at the bottom of the Nav Pane, or its icon rail when the pane is collapsed:
 
-- Open Terminal
+- Terminal panel
 - Reveal in Finder (macOS), Reveal in File Explorer (Windows) or Open in File Manager (Linux)
 - Open in editor
 - Undo last operation

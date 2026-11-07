@@ -49,7 +49,7 @@ Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open
 - **Create** — New branch…, New issue…, New pull request…, New tag…
 - **Release** — Release readiness (opens the Releases tab), Publish release…
 - **Sync** — Fetch all remotes, Pull, Pull (merge), Pull (rebase), Push
-- **Tools** — Standup…, Clean up merged branches, [Search in files](Search-in-Files), and the Toolbox's actions (Open Terminal, Undo last operation, Reflog, Bisect, Apply patch…)
+- **Tools** — Standup…, Clean up merged branches, [Search in files](Search-in-Files), and the Toolbox's actions (Terminal panel, Undo last operation, Reflog, Bisect, Apply patch…)
 - **Settings** — each Settings group by its name or what it holds, so `jira` finds Integrations and `theme` finds Appearance
 
 Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the release entries. Entries that need a host integration appear only while one is on. When nothing matches, the palette offers Open Settings instead of a dead end.
@@ -62,7 +62,7 @@ Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the rel
 
 ## The terminal panel
 
-**Ctrl+\`**, or **Terminal panel** in Go to anything, opens a shell docked under the current repository, started in its folder with Git on the `PATH`. On macOS and Linux it's your own shell. On Windows it's PowerShell, and **Settings → Tools and folders → Terminal shell** can choose Git Bash or Command Prompt.
+**Ctrl+\`**, **Terminal** in the Toolbox, or **Terminal panel** in Go to anything, opens a shell docked under the current repository, started in its folder with Git on the `PATH`. On macOS and Linux it's your own shell. On Windows it's PowerShell, and **Settings → Tools and folders → Terminal shell** can choose Git Bash or Command Prompt.
 
 Each repository tab has its own shells, and **+** adds another. A shell keeps running while its tab is in the background, with a mark on the tab. Closing a tab or quitting with a process still running asks first, and nothing is left running afterwards. A branch, commit or stash you make there shows up in the app. **Open Terminal** in the Toolbox still opens a separate window.
 
