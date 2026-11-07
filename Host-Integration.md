@@ -131,3 +131,5 @@ While integration is on for the current repository, the status bar names the API
 ## What is contacted, and when
 
 Only the host your remote already points at, and a Jira site you added, each only while its switch is on, and only on a refresh: opening a host panel, its refresh button, or a fetch or pull you start. Beyond that, a click asks for what the refresh didn't bring: the **Closed** filter, a merge request's **Checks**, **Threads**, **Files** or **Commits** tab, a CI mark, and CI results for commits as they scroll into view, each once until the next refresh. Switching branches or hovering never makes a request. The full list of endpoints, triggers and token scopes is in the repository's [integrations guide](https://github.com/gspeager/current-client/blob/main/docs/integrations.md).
+
+A pull request says whether it can merge above its checks, and its Overview lists reviewers with their state. The sidebar's card for the current branch shows CI and unresolved threads; **Details** opens the pull request, which has **Open on host**.

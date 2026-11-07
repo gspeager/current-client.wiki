@@ -34,3 +34,5 @@ Two actions live in the Toolbox at the bottom of the Nav Pane, behind **Maintena
 - With host integration on: **Merged** and **Open**, your merge requests / pull requests updated in that time, and **Reviewed**, the ones by others updated in that time on which your approval, request for changes or comment stands.
 
 Choose **Plain**, **Markdown** or **Rendered**, then **Copy**. Rendered shows the Markdown formatted, and copying from it keeps the headings, bold and bullets when pasted into chat or email. A repository with nothing in it is left out. The Inbox is about what waits on you; Standup is about what you did, so it lives here. The host rows come from the last refresh, so a repository whose host hasn't been refreshed yet is named under the text; merged ones come from the **Closed** list once you have opened it and from merges made in the app. Writing the summary asks no host anything.
+
+Focus the commit heatmap and use the arrow keys to read each day: up and down move through a week, left and right move across weeks.

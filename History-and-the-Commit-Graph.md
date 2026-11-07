@@ -72,3 +72,5 @@ The preview shows the commits this will make, any conflict the new order predict
 A conflict stops it with the usual banner, **Continue** and **Abort**. **Undo** takes the whole thing back. Commit or stash your changes first. A range with a merge commit can't be tidied.
 
 **Fixup into this commit**, in a commit's menu in History, commits what's staged as a fixup of that commit. It then starts in the list beside that commit, set to **Fixup**.
+
+Commit detail keeps **Check out** and **Branch here** in view; the other actions are under **More**, in the same order as the right-click menu.
