@@ -3,6 +3,7 @@
 | Shortcut | Action |
 |---|---|
 | **⌘K** / **Ctrl+K** | Open Go to anything (branches, repos, files, commits, tags, every view and action, Settings groups) |
+| **⌘P**, **⇧⌘P** / **Ctrl+P**, **Ctrl+Shift+P** | Also open Go to anything, matching editors. Each of these keys and **⌘K** / **Ctrl+K** closes it again |
 | **⌘⇧F** / **Ctrl+Shift+F** | [Search in files](Search-in-Files) |
 | **?** | List every keyboard shortcut (also **Shortcuts** in the status bar) |
 | **⌘1**–**⌘6** / **Ctrl+1**–**Ctrl+6** | Switch between Changes, History and the other views, in tab order |
@@ -17,6 +18,7 @@
 | **⌘/Ctrl+Enter** | Commit (while focused in the commit message field) |
 | **Space** | Toggle stage/unstage for the selected working-tree file, unless a button, menu or other control has focus |
 | **Alt+↑** / **Alt+↓** | Jump to the previous/next diff hunk |
+| **F7** / **Shift+F7** | Jump to the next/previous diff hunk |
 | **S**, **U**, **D** (focus in the diff) | Stage, unstage or discard the current hunk. Discard asks first |
 | **Shift-click** (Push button) | Force-push instead of a normal push |
 | **Shift-click** (Pull button) | Pull with rebase |
