@@ -56,7 +56,7 @@ Keep a note on a commit, branch, tag or changed file: why something was left tha
 
 ## Overview strip
 
-The band above the graph shows when work happened: a line of commits per day across everything the graph lists, following its branch filter and **First parent only**. Short ticks under the line mark branches in their lane colors, tags and stashes. Full-height lines mark `HEAD` (in cyan) and search matches, and a violet band shows the part on screen.
+The band above the graph shows when work happened: a green line of commits per day across everything the graph lists, following its branch filter and **First parent only**. Short ticks under the line mark branches in their lane colors, tags in violet and stashes in amber. Full-height lines mark `HEAD` (in cyan) and search matches (in amber), and a violet band shows the part on screen.
 
 Click a point to jump to the nearest commit on that date, even far past what has loaded.
 
