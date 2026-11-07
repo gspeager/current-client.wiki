@@ -104,7 +104,7 @@ When the create form opens for such a branch, the description ends with `Closes 
 
 If your team keeps its issues in Jira while the code is on GitLab or GitHub, add the Jira site under Settings → Integrations → **Issue trackers** with **Add issue tracker…**. Choose Jira Cloud or Jira Data Center, then enter the site address, such as `https://example.atlassian.net`. Optionally, list the project keys (`PROJ, OPS`). Without them, anything shaped like `ABC-123` links, including things like `UTF-8`. The repository you have open is ticked for it as it is added; tick any others that use the tracker; a repository uses one at most. A tracker no repository uses says **Not used by any repository** on its card, since it links and reads nothing until one does. Its host's own `#123` issues keep working beside it.
 
-After that, `PROJ-123` in a commit message, a merge request title or a branch name (`PROJ-123-fix-login`, `feature/PROJ-123`) is a link that opens the issue in your browser. The address is built in the app from the site you entered; Current Client sends nothing to Jira or Atlassian. If your organization sets a tracker, it shows as **Set by your organization** and applies to every repository without one of its own. **Remove** forgets a tracker and its repositories' keys stop linking.
+After that, `PROJ-123` in a commit message, a merge request title or a branch name (`PROJ-123-fix-login`, `feature/PROJ-123`) is a link that opens the issue in your browser. The address is built in the app from the site you entered; Current Client sends nothing to Jira or Atlassian. If your organization sets a tracker, it shows as **Set by organization policy** and applies to every repository without one of its own. **Remove** forgets a tracker and its repositories' keys stop linking.
 
 To read the issues in Current Client too, turn on the tracker's switch on its row; it starts off. **Set token…** saves a token with Git's credential helper. For Jira Cloud that's the account's email and an API token made at id.atlassian.com; for Jira Data Center, a personal access token from your profile. **Test connection** says whom the token signs in as. While it's on:
 
@@ -114,7 +114,7 @@ To read the issues in Current Client too, turn on the tracker's switch on its ro
 - The Inbox lists those issues too.
 - The status bar names the Jira site; rest on it for when it was last asked.
 
-Jira is asked only when you open an issue, when a page of history with keys loads, when you first open the picker, and on a refresh. What it answered is kept until the next refresh. Turn the switch off and nothing more is sent. Your organization can lock it off in `policy.json`, which shows as **Managed by your organization**.
+Jira is asked only when you open an issue, when a page of history with keys loads, when you first open the picker, and on a refresh. What it answered is kept until the next refresh. Turn the switch off and nothing more is sent. Your organization can lock it off in `policy.json`, which shows as **Managed by organization policy**.
 
 ## Hover cards
 

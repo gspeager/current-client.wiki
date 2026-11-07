@@ -34,7 +34,7 @@ Per-host switches for GitLab and GitHub integration, off by default, with the pr
 
 ## Managed by your organization
 
-An administrator can fix the network switches for every user of a machine with a `policy.json` file: lock a host's integration off, force it on, set background fetch, or set the company's Jira site as every repository's default issue tracker. A setting the policy controls shows disabled with the label **Managed by your organization**, and the app won't contact a locked host whatever the switch said before. The file's place on each platform, and its shape, are in the [integrations guide](https://github.com/gspeager/current-client/blob/develop/docs/integrations.md#managed-policy). With no file, nothing changes.
+An administrator can fix the network switches for every user of a machine with a `policy.json` file: lock a host's integration off, force it on, set background fetch, or set the company's Jira site as every repository's default issue tracker. A setting the policy controls shows disabled with the label **Managed by organization policy**, and the app won't contact a locked host whatever the switch said before. The file's place on each platform, and its shape, are in the [integrations guide](https://github.com/gspeager/current-client/blob/develop/docs/integrations.md#managed-policy). With no file, nothing changes.
 
 ## Identity colors
 
