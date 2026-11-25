@@ -25,9 +25,15 @@ Below the totals, facts about the whole change, each with why it's there: the sa
 
 ## Ticking files as read
 
-Tick a file once you've read it, in the list or above its diff. The top of the screen shows how far through you are, and **Next unread** goes to the next file. A file that changes again loses its tick. After a rebase or an amend, a file that's the same as when you read it keeps it.
+Tick a file once you've read it, in the list or above its diff. The top of the screen shows how far through you are, and **Next unread** goes to the next file. **Mark all as read** ticks every file. A file that changes again loses its tick and is marked **again**.
 
 Ticks are kept per branch, or per worktree when no branch is checked out in it. They follow a renamed branch and go when the branch or worktree is deleted. They're kept as a ref of the app's own in your repository, so what you read survives a rebase; it isn't a branch and an ordinary push doesn't send it.
+
+## Since last read
+
+Once something is read, **Since last read** above the list shows only what's new: files not read yet, and files that changed again with the lines that changed since, uncommitted ones included. Above such a file's diff, **Show the whole change** and **Show what changed since** go between the two. A change you read that has since been undone is listed as well.
+
+A rebase, an amend or a merge of the target doesn't make a file new. What you read is first brought onto the new base, so the base's own changes aren't among what's shown. Where the two conflict, the file says so and the base's changes show too.
 
 ## Notes to yourself
 
