@@ -23,7 +23,7 @@ The toolbar has a free-text search (subject, author, or SHA) and a branch select
 
 You can also copy the currently visible graph as ASCII text.
 
-**Save as image** in the toolbar saves the graph as a PNG or an SVG, in the theme it's shown in, headed with the repository's name, what the list is filtered to and the date. Save the rows on screen, or up to 500 from the top of the list. Clear **People's names and initials** to leave them out. The SVG holds its fonts, so it looks the same on a computer without Current Client. The file goes where you choose and nowhere else.
+**Save as image** in the toolbar saves the graph as a PNG or an SVG, in the theme it's shown in, headed with the repository's name, what the list is filtered to and the date. Save the rows on screen, or up to 500 from the top of the list. Clear **People's names and initials** to leave them out, along with an author filter or a search in the heading. The SVG holds its fonts, so it looks the same on a computer without Current Client. The file goes where you choose and nowhere else.
 
 ## Acting on a commit
 
