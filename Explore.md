@@ -21,6 +21,20 @@
 
 Each tile has a letter: **A** added, **M** modified, **R** renamed with a line inside, **D** deleted as an outline.
 
+## Structure
+
+**Structure** shows the code as cards to go into, from the whole repository down to a file. A line goes from a card to what it uses. What uses the folder is on the left, and what it uses outside is on the right.
+
+- **Click a card** to go into it. The path at the top goes back up. A folder that holds only one folder isn't a step.
+- **Point at a card** to fade what it doesn't touch.
+- **A busy folder** shows its 14 most connected cards and lists the rest, and draws its 20 main links. **All links** draws every one. What most cards share is said in words.
+- **A file** ends at its latest commits, with **History** and **Blame**, and **Diff** when it's changed.
+- **Compare** with uncommitted changes, a branch's base, a release or any other point: each card says how many of its files changed, new and removed folders and files are marked, and a link that's new has a **+** and one that's gone a **−** and dashes.
+
+Links are read from imports in Go, TypeScript and JavaScript (`tsconfig` paths and workspace packages included) and Python, and from type names in C# and Swift, where a few links are missed or wrong. The line at the bottom says which languages were read. Tests, generated files and lockfiles are left out. In a partial clone only uncommitted changes can be compared, since another point's files would be fetched.
+
+By keyboard: Tab to the cards, move with the arrow keys, Enter to go in, and Escape or Backspace to go up.
+
 ## Save as image
 
 **Save as image**, at the end of the toolbar, saves the map as it's shown, with its legend, as a PNG or an SVG. It's headed with the repository's name, what colors the map or what's compared, and the date.
