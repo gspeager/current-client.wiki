@@ -31,7 +31,7 @@ Each tile has a letter: **A** added, **M** modified, **R** renamed with a line i
 - **A file** ends at its latest commits, with **History** and **Blame**, and **Diff** when it's changed.
 - **Compare** with uncommitted changes, a branch's base, a release or any other point: each card says how many of its files changed, new and removed folders and files are marked, and a link that's new has a **+** and one that's gone a **−** and dashes.
 
-Links are read from imports in Go, TypeScript and JavaScript (`tsconfig` paths and workspace packages included) and Python, and from type names in C# and Swift, where a few links are missed or wrong. The line at the bottom says which languages were read. Tests, generated files and lockfiles are left out. In a partial clone only uncommitted changes can be compared, since another point's files would be fetched.
+Links are read from imports in Go, TypeScript and JavaScript (`tsconfig` paths and workspace packages included) and Python, and from type names in C# and Swift, where a few links are missed or wrong. The line at the bottom says which languages were read. Tests, generated files and lockfiles are left out. In a partial clone only uncommitted changes can be compared, since another point's files would be fetched, and a sparse partial clone can't be read at all.
 
 By keyboard: Tab to the cards, move with the arrow keys, Enter to go in, and Escape or Backspace to go up.
 
