@@ -75,6 +75,18 @@ Each branch keeps its own place in Changes: the selected file, how far its diff 
 
 Tick branches and **Delete** them together. The current branch, the default branch and a branch in a worktree can't be ticked. An unmerged branch asks first, and **Undo** in the sidebar puts them all back.
 
+## Conflict grid
+
+**Conflict grid**, from Branch review or Go to anything, shows which branches would conflict with each other. Every local branch that isn't merged is merged with every other in memory, so nothing in your files, your branches or the repository changes.
+
+- A number is how many files would conflict, **·** is none, and **?** isn't checked yet. Open a pair for its files, and open a file or choose **Compare** to see the two branches side by side.
+- **Only branches with a conflict** hides the rest.
+- Branches come newest first, up to 40. Older ones, and ones that share no history with the others such as `gh-pages`, are left out and named below the grid.
+- Branches years apart take long to merge, so it stops after a few seconds. **Check more** goes on.
+- Only committed work counts. It needs Git 2.38 or newer, and covers 12 branches on Git 2.38 and 2.39.
+
+Tab to the grid, move with the arrow keys, and press Enter to open a pair.
+
 ## Rebasing onto another branch
 
 Right-click a branch and choose **Rebase current onto…** to see what will happen before anything moves:
