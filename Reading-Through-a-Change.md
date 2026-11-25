@@ -19,6 +19,16 @@ Where the branch is checked out, here or in a worktree, **Uncommitted changes** 
 
 Totals by status, file type and kind (tests, generated files, lockfiles), and your notes. The list groups files by folder, with a test after the code it's for.
 
+## Structure
+
+Below the totals, **Structure** shows what the change does to the code's structure before any lines:
+
+- **The folders it touches,** with new ones and gone ones marked, drawn with the links between folders it adds (**+**) or removes (**−**, dashed). Links come from the same languages as Explore's Structure.
+- **Read first:** the change's folders that its other folders use, and files much of the code uses.
+- **Skim:** lockfiles, generated files, renames with nothing else changed, and folders with a few lines.
+
+A folder opens its files alone in the list, with **Show all** to go back. A large restructure, more than 20 links or 14 folders, is listed rather than drawn. In a partial clone, and in languages Structure doesn't read, it shows folders only.
+
 ## Worth a second look
 
 Below the totals, facts about the whole change, each with why it's there: the same checks as [what's staged](Committing-Changes) when you commit. Click one to open its file, on its line where it has one, in the old version for something removed. A secret added in one commit and removed in a later one is listed too, since it's still in what you push; past 500 commits only the total change is read. They're facts, not a score, and nothing is blocked. Turn any off in **Settings → Git → Worth a second look**.
