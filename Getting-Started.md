@@ -72,7 +72,7 @@ What you type and what appears stays in memory. It's never logged, written to di
 
 **Tasks**, in the terminal panel or Go to anything, lists the commands it finds in a Taskfile, Makefile, npm scripts and `go test`, plus any you add. **Run** one, or choose **Run …** in Go to anything, to see its output, exit status and how long it took, with **Stop** while it runs. Output stays in memory until the app closes.
 
-A result belongs to the code it ran on. When a file changes, it says **out of date**, and when the edit is undone it's current again. If files changed while it ran, it says so and names them: run it again, or have Git ignore what the task writes. Ignored files, such as installed dependencies, aren't counted, nor is uncommitted work inside submodules or an untracked file over 10 MB. Results last until the app closes.
+A result belongs to the code it ran on. When a file changes, it says **out of date**, and when the edit is undone it's current again. If files changed while it ran, it says so and names them: run it again, or have Git ignore what the task writes. An edit made and undone while it runs isn't noticed. Ignored files, such as installed dependencies, aren't counted, nor is uncommitted work inside submodules or an untracked file over 10 MB. Results last until the app closes.
 
 A command you add is there in every worktree of the repository. Each worktree asks once before a command's first run there, since what it runs can differ between branches.
 
