@@ -21,6 +21,10 @@
 
 Each tile has a letter: **A** added, **M** modified, **R** renamed with a line inside, **D** deleted as an outline.
 
+## Save as image
+
+**Save as image**, at the end of the toolbar, saves the map as it's shown, with its legend, as a PNG or an SVG. It's headed with the repository's name, what colors the map or what's compared, and the date.
+
 ## By keyboard
 
 Tab to the map. The arrow keys go to the next file that way, and Page Up and Page Down through all of them in turn. Enter opens the file, Shift+Enter its folder, and Backspace goes back out.
