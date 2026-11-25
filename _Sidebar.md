@@ -9,6 +9,7 @@
 - [The Diff Viewer](The-Diff-Viewer)
 - [Committing Changes](Committing-Changes)
 - [Branches](Branches)
+- [Reading Through a Change](Reading-Through-a-Change)
 - [Remotes & Syncing](Remotes-and-Syncing)
 - [Signing In to Remotes](Signing-In-to-Remotes)
 - [Worktrees & Submodules](Worktrees-and-Submodules)

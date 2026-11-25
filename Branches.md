@@ -65,6 +65,10 @@ With [host integration](Host-Integration), a branch whose upstream has a merge r
 
 Each branch keeps its own place in Changes: the selected file, how far its diff was scrolled, and your draft commit message. Switch away for a moment and come back, even from a terminal, and they return. A branch you haven't been on yet starts with what you had, so a draft follows you to a new branch made to commit it on, and stays on the branch you wrote it on too. This lasts until the app closes or the branch is deleted, and nothing is written to the repository.
 
+## Read through
+
+**Read through**, in a branch's menu, opens every file the branch changes against its target, to read before it goes anywhere. See [Reading Through a Change](Reading-Through-a-Change).
+
 ## Branch review
 
 **Branch review**, from the table button in the Branches sidebar or Go to anything, lists every local branch in one grid: how far it's ahead and behind its upstream and the default branch, whether it's merged (including squash merges), its last commit and author, and its pull request when a host is on. Click a column to sort by it, and filter to **Merged**, **Stale** (no commit in 30 days) or **Unpushed**.
