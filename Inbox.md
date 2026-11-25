@@ -11,7 +11,7 @@ These come from Git alone, so they work with host integration off and offline:
 - **Unpushed commits**: a branch ahead of its upstream. Opens the branch in History.
 - **Would conflict**: a local branch the conflict forecast flags against the checked-out branch, with the files (remote-tracking branches stay in the sidebar's forecast only). Opens the branch in History.
 - **Stale branches**: no commits in 30 days or more. Opens the branch in History.
-- **Merged branches**: local branches whose work is already on the default branch's upstream, squash and rebase merges included, the same list **Clean up merged branches** shows.
+- **Merged branches**: local branches whose work is already on the default branch's upstream, squash and rebase merges included, the same list **Clean up merged branches** shows. In a partial clone, only branches whose commits are all in the default branch.
 
 ## Host rows, from the last refresh
 
