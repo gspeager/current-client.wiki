@@ -19,6 +19,10 @@ Where the branch is checked out, here or in a worktree, **Uncommitted changes** 
 
 Totals by status, file type and kind (tests, generated files, lockfiles), and your notes. The list groups files by folder, with a test after the code it's for.
 
+## Worth a second look
+
+Below the totals, facts about the whole change, each with why it's there: the same checks as [what's staged](Committing-Changes) when you commit. Click one to open its file, on its line where it has one, in the old version for something removed. A secret added in one commit and removed in a later one is listed too, since it's still in what you push; past 500 commits only the total change is read. They're facts, not a score, and nothing is blocked. Turn any off in **Settings → Git → Worth a second look**.
+
 ## Ticking files as read
 
 Tick a file once you've read it, in the list or above its diff. The top of the screen shows how far through you are, and **Next unread** goes to the next file. A file that changes again loses its tick. After a rebase or an amend, a file that's the same as when you read it keeps it.

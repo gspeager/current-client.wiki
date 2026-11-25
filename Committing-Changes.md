@@ -41,5 +41,10 @@ Above the commit message, Changes lists anything worth a second look in what's s
 - **Files over 10 MB.**
 - **A lockfile changed without its manifest,** or packages changed in a manifest without its lockfile.
 - **Sweeping changes to generated files:** 20 or more in folders like `dist/` and `vendor/`.
+- **Fewer tests** than before, or **tests skipped**. Moving or renaming a test doesn't count.
+- **A checker silenced,** such as `eslint-disable`, `@ts-ignore`, `nolint` or `noqa`.
+- **CI files** and **agent instructions** changed, such as `.github/workflows/` or `AGENTS.md`.
+- **Database migrations** added, changed or deleted.
+- **What a package exports:** names added or removed, for Go and for a JavaScript or TypeScript package's index.
 
-Click a finding to open its file, on its line where it has one. Findings only warn: they never stop a commit. Each rule can be turned off in **Settings → Git → Staged changes report**.
+Click a finding to open its file, on its line where it has one. Findings only warn: they never stop a commit. Hover over one to see why it's listed. Past 100, some of each kind are listed, with how many more there are. Each rule can be turned off in **Settings → Git → Worth a second look**.
