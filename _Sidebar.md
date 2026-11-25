@@ -25,6 +25,7 @@
 - [Undo & Recovering Work](Undo-and-Recovering-Work)
 
 **Insights**
+- [Explore](Explore)
 - [Activity & Repository Health](Activity-and-Repository-Health)
 - [Changelog Generator](Changelog-Generator)
 

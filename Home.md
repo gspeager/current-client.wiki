@@ -32,6 +32,7 @@ This wiki is a user manual — it explains what each part of the app does and ho
 
 ## Insights and output
 
+- **[Explore](Explore)** — a map of the code, and of a change
 - **[Activity & Repository Health](Activity-and-Repository-Health)** — repository stats and maintenance
 - **[Changelog Generator](Changelog-Generator)** — the Releases tab: the next release's checks and steps, and turning commits into a changelog
 
