@@ -83,7 +83,7 @@ Tick branches and **Delete** them together. The current branch, the default bran
 - **Only branches with a conflict** hides the rest.
 - Branches come newest first, up to 40. Older ones, and ones that share no history with the others such as `gh-pages`, are left out and named below the grid.
 - Branches years apart take long to merge, so it stops after a few seconds. **Check more** goes on.
-- Only committed work counts. It needs Git 2.38 or newer, and covers 12 branches on Git 2.38 and 2.39.
+- Only committed work counts. It needs Git 2.38 or newer, and covers 12 branches on Git 2.38 and 2.39. It isn't available in a partial clone, where merging would fetch.
 
 Tab to the grid, move with the arrow keys, and press Enter to open a pair.
 
