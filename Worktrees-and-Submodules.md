@@ -22,6 +22,8 @@ A branch checked out in one worktree can't be checked out in another. The branch
 - **What collides.** A file marked with a warning would conflict with another worktree, uncommitted work included; point at the mark for which. Below the columns, a grid has every pair, with **·** for none and a number for how many files. Open a pair for its files.
 - **Open**, **Terminal** and **Read through** go to that worktree, and **New worktree** adds one.
 
+Tick **Board** beside a task in **Tasks** to show its last result in each column: whether it passed, when, and whether that's on the code as it is now. Run or stop it from the column.
+
 It updates every few seconds while it's open, less often in a very large repository. Up to 20 worktrees are shown. Untracked files over 10 MB aren't counted, and the column says so. Collisions need Git 2.38 or newer, and aren't predicted in a partial clone, where merging would fetch. Reading the board takes no lock in a worktree and changes nothing.
 
 ## Submodules
