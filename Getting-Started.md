@@ -52,6 +52,8 @@ Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open
 - **Tools** — Standup…, Clean up merged branches, [Search in files](Search-in-Files), and the Toolbox's actions (Terminal panel, Undo last operation, Reflog, Bisect, Apply patch…, Git hooks)
 - **Settings** — each Settings group by its name or what it holds, so `jira` finds Integrations and `theme` finds Appearance
 
+**This repository** and **Open repositories**, at the top when more than one repository is open, choose where it looks for files, branches, commits and notes. With **Open repositories**, results from each other tab appear under **In** and its name as each one is searched, one after another. Choosing one switches to that repository's tab and opens it there: a file's history, a commit, a note, or a branch, which is checked out there first. Only files Git tracks are listed, commits come from each repository's current branch, and nothing is fetched.
+
 Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the release entries. Entries that need a host integration appear only while one is on. When nothing matches, the palette offers Open Settings instead of a dead end.
 
 ## Opening from outside the app
