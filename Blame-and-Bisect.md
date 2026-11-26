@@ -4,10 +4,12 @@ Two tools for tracking down *when* and *who* something changed.
 
 ## Blame
 
-Right-click any tracked file (in Changes) and choose **View blame** to see, line by line, who last touched it and when.
+Right-click any tracked file (in Changes) and choose **View blame** to see, line by line, who last touched it and when. In Go to anything, a file result offers **Blame** too: its button, or **⌘↵** (**Ctrl+Enter**) on the selected file. Typing `blame` and a file name also works.
 
 - Lines are tinted by age — older lines are warmer-colored, so you can spot old vs. recent code at a glance.
-- Click any line to reveal its details: relative time, author (shown as "you" when it matches your own identity), and the commit's summary.
+- Click any line to reveal its details: the commit's short hash, relative time, author (shown as "you" when it matches your own identity), and the commit's summary.
+- **Open in History** closes Blame and selects that commit, with its full message and the rest of its change. **Copy hash** copies the full hash.
+- **Blame before this commit** shows the file as it was just before that line's commit, under the name it had then, for when the newest change to a line was only a reformat or a move. Keep stepping back line by line; **Back** returns one step and **Latest** to today's. The commit that added the file has nothing before it, and says so.
 
 ## Bisect
 
