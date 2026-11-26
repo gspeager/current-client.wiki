@@ -19,9 +19,20 @@ Where the branch is checked out, here or in a worktree, **Uncommitted changes** 
 
 Totals by status, file type and kind (tests, generated files, lockfiles), and your notes. The list groups files by folder, with a test after the code it's for.
 
+## Rewritten along the way
+
+Below the totals, **Rewritten along the way** shows where the change redid its own work: lines one commit wrote and a later commit in the same change changed or removed. When an agent writes something and rewrites it two commits later, that's where to read most carefully.
+
+- **Rewritten** in the totals gives the lines and their share of everything written.
+- **By commit** has a bar for each commit, its height the lines that commit redid. Point at one for its subject.
+- **By file** ranks files by rewritten lines, with a bar of what was kept and what was rewritten, and a square for each commit that touched it. Click one to open it.
+- In the file list, a file with rework shows **↺** and its count.
+
+A line deleted and added back unchanged in the same commit, apart from indentation, was moved, and doesn't count. Neither do blank lines, or lines written before the change began. Only commits are read, so uncommitted changes aren't counted, and a change of more than 300 commits counts its newest 300. Nothing shows when nothing was rewritten.
+
 ## Structure
 
-Below the totals, **Structure** shows what the change does to the code's structure before any lines:
+Below that, **Structure** shows what the change does to the code's structure before any lines:
 
 - **The folders it touches,** with new ones and gone ones marked, drawn with the links between folders it adds (**+**) or removes (**−**, dashed). Links come from the same languages as Explore's Structure.
 - **Read first:** the change's folders that its other folders use, and files much of the code uses.
