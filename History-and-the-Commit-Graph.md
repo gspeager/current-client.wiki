@@ -19,7 +19,19 @@ The toolbar has a free-text search (subject, author, or SHA) and a branch select
 - Time (today, the past 7, 30 or 90 days)
 - Commit type (if you use Conventional Commits) — including a dedicated filter for breaking changes
 - Author
+- Until a date
 - Hide merges
+
+The same filters can be typed in the search box, beside the words you search for:
+
+| Typed | Filters to |
+|---|---|
+| `author:maya`, `author:"Maya Lin"` | commits by that author (quote a name with spaces) |
+| `type:fix`, `type:breaking` | that Conventional Commits type, or breaking changes |
+| `since:2026-01-15`, `since:today`, `since:30d` | commits from that day, today or the past 30 days |
+| `until:2026-03-31` | commits up to the end of that day |
+
+`since:` and `until:` also take anything Git understands, such as `since:"2 weeks ago"`. Filters you type show in the Filters menu and its count, and what you choose in the menu appears in the box, so the two always agree. Any other word is searched in subjects, authors and hashes, a word with an unknown key such as `path:src` included.
 
 You can also copy the currently visible graph as ASCII text.
 
