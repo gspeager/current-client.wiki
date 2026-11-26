@@ -35,6 +35,17 @@ Links are read from imports in Go, TypeScript and JavaScript (`tsconfig` paths a
 
 By keyboard: Tab to the cards, move with the arrow keys, Enter to go in, and Escape or Backspace to go up.
 
+## Timeline
+
+**Timeline** shows when and where the code changed, folder by folder: what agents did this afternoon, or a branch since it began.
+
+- **A lane is a folder** the range changed, in the same color as on the map. The first ten have a lane each, and the rest share **Other folders**. A folder's name opens it, so its own folders become the lanes.
+- **A bubble is one commit's lines in one folder**, larger with more lines. A very large commit is drawn at the largest size, so the rest stay visible. The row above counts the commits, and your tags are marked along the top.
+- **The range** is **Today**, **This week** (from Monday), a branch since its base, since a release, since another point, or uncommitted changes alone. Today and This week are only in Timeline, and choosing one doesn't change what the other modes compare.
+- **Uncommitted changes** are dashed circles at the **now** line, when the range reaches the code you have checked out.
+- **Point at a bubble**, or move with the arrow keys (left and right by commit, up and down by folder), for its subject, hash, time, lines and folders. Click it, or press Enter, to open the commit in History. An uncommitted bubble opens its largest file in Changes.
+- A merge on your branch counts what it brought in. At most the latest 5,000 commits are drawn.
+
 ## Save as image
 
 **Save as image**, at the end of the toolbar, saves the map as it's shown, with its legend, as a PNG or an SVG. It's headed with the repository's name, what colors the map or what's compared, and the date.
