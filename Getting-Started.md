@@ -35,7 +35,7 @@ The **Open repository** dialog (the **+** in the header, **Open another…** in 
 ## The main layout
 
 - **Header bar** — repository tabs and the branch switcher, then **Fetch**, **Pull** and **Push**, each with a menu of its other forms, then Go to anything, Settings and your identity badge. Clicking the repository's name drops a list of recent repositories to switch to, with **Open another…** for the rest; clicking the branch drops the branch list.
-- **Nav Pane** (left, collapsible) — the HEAD commit as a card at the top (click it to open the commit), one row for your branch's pull request under it (its summary when it has one; otherwise **Create…** or **Push to create** on a branch with commits beyond the default branch), then Branches, Stash, Tags, Remotes, Worktrees and Submodules (when the repository has any). Every section folds from its header and keeps its count and add button while closed; an empty section starts closed, and what you open or close is remembered per repository. At the bottom, the **Toolbox** holds **Open in** (Terminal, your file manager, your editor, and the host when the repository has one) and **Tools** (Undo, Reflog, Bisect, Apply patch, and Maintenance); it starts open and folds like the other sections. Collapsed, the pane is a rail of the same sections and actions in the same order, with the Toolbox's at the bottom.
+- **Nav Pane** (left, collapsible) — the HEAD commit as a card at the top (click it to open the commit), one row for your branch's pull request under it (its summary when it has one; otherwise **Create…** or **Push to create** on a branch with commits beyond the default branch), then Branches, Stash, Tags, Remotes, Worktrees and Submodules (when the repository has any). Every section folds from its header and keeps its count and add button while closed; an empty section starts closed, and what you open or close is remembered per repository. At the bottom, the **Toolbox** holds **Open in** (Terminal, your file manager, your editor, and the host when the repository has one) and **Tools** (Undo, Reflog, Bisect, Apply patch, Hooks, and Maintenance); it starts open and folds like the other sections. Collapsed, the pane is a rail of the same sections and actions in the same order, with the Toolbox's at the bottom.
 - **Main area** — the tabs **Changes** (with the count of changed files), **History**, **Pull requests** or **Merge requests** when host integration is on, then a divider, then **Activity** and **Releases**. A repository opens on Changes.
 - **Status bar** (bottom) — current branch, when the repository was last fetched, the host line when integration is on, the repository's name (hover for its path, click to copy it), and Git/app version.
 
@@ -49,7 +49,7 @@ Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open
 - **Create** — New branch…, New issue…, New pull request…, New tag…
 - **Release** — Release readiness (opens the Releases tab), Publish release…
 - **Sync** — Fetch all remotes, Pull, Pull (merge), Pull (rebase), Push
-- **Tools** — Standup…, Clean up merged branches, [Search in files](Search-in-Files), and the Toolbox's actions (Terminal panel, Undo last operation, Reflog, Bisect, Apply patch…)
+- **Tools** — Standup…, Clean up merged branches, [Search in files](Search-in-Files), and the Toolbox's actions (Terminal panel, Undo last operation, Reflog, Bisect, Apply patch…, Git hooks)
 - **Settings** — each Settings group by its name or what it holds, so `jira` finds Integrations and `theme` finds Appearance
 
 Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the release entries. Entries that need a host integration appear only while one is on. When nothing matches, the palette offers Open Settings instead of a dead end.
@@ -59,6 +59,16 @@ Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the rel
 - **From a terminal:** run `current-client` with a repository's path, such as `current-client .` for the folder you're in. If it's already running, that window opens the repository in a tab, or focuses the tab that has it. The `.deb` and `.rpm` install the command. Elsewhere, **Settings → Tools and folders → Terminal command → Install** adds it, after showing where: `~/.local/bin` on macOS and Linux (if that folder isn't on your `PATH`, Settings shows the line to add to your shell), and on Windows a folder of the app's own that it adds to your `PATH`, for new terminals. The command returns straight away. **Remove** takes it out.
 - **From a link:** `current-client://open?path=/path/to/repo` does the same for a repository Current Client already knows. For any other, it shows the full path and asks first, because a repository's settings can run programs once Git reads it. A link never clones, runs anything or contacts anything, and network paths are refused.
 - **From the file manager:** on Windows, right-click a folder and choose **Open in Current Client**. On Linux, use **Open With Other Application**. On macOS, drop a folder on the app's icon.
+
+## Git hooks
+
+**Hooks** in the Toolbox, or **Git hooks** in Go to anything, lists the hooks Git runs in this repository: the files in its hooks folder (where `core.hooksPath` points, if it's set), and with Git 2.54 or newer, hooks set in Git config, with the config they come from. Its switch turns a hook off without deleting it, and on again. On macOS and Linux that's the file's executable bit; on Windows the file is renamed with `.off`; a hook set in config gets `hook.<name>.enabled` in this repository's config.
+
+- A folder set by a global `core.hooksPath` applies to every repository, and worktrees share their repository's hooks; the window says so.
+- When the hooks folder is tracked in the repository (`.githooks`, say), switching a hook is a change to commit, and it asks first.
+- A hook written by Husky, pre-commit or Lefthook says so, without a switch: turn it off in that tool, or the tool would write it back.
+
+Current Client never runs a hook from this window.
 
 ## The terminal panel
 
