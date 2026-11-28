@@ -6,13 +6,20 @@ The **History** tab shows your commit history as a graph, with each branch drawn
 
 While your working tree has changes, a row above HEAD shows a dashed node in HEAD's lane, joined to HEAD, with how many files are changed and your name as the author: that's where your next commit will go. Click it to open Changes. The row appears when HEAD is in the list (all branches, or the current branch) and no date, author or type filter is on.
 
-The commit list is virtualized, so it stays fast even in large repositories. Each commit is one line: the graph, its ref badges (a tag starts with a tag icon) and subject, the author with their identity badge, the short hash, the CI result (with [host integration](Host-Integration) on) and how long ago it was made, each in its own column so they line up down the list. Rest the pointer on a row and **More actions** takes the time's place. Long branch and tag names are shortened to fit, with the full name on hover. A branch and its remote-tracking branch at the same commit share one badge with a small cloud; hover it to see both names. Clicking a ref badge highlights that branch's ancestor chain and dims everything else. Clicking a commit's initials badge, or choosing **Highlight author's commits** from its right-click menu, keeps that author's commits at full strength and dims the rest, with the graph unchanged, so you can see which commits on which branches are theirs; click the badge again or press Escape to clear it. One highlight applies at a time: choosing a lane clears an author, and the other way round.
+Each commit is one line, in columns that line up down the list: the graph, its ref badges (a tag starts with a tag icon) and subject, the author with their identity badge, the short hash, the CI result (with [host integration](Host-Integration) on) and how long ago it was made. Only the rows on screen are drawn, however long the history is.
+
+- **More actions** takes the time's place while the pointer rests on a row.
+- **Ref badges:** long branch and tag names are shortened to fit, with the full name on hover. A branch and its remote-tracking branch at the same commit share one badge with a small cloud. Hover it for both names.
+- **Highlight a branch:** click a ref badge to highlight that branch's ancestor chain and dim everything else.
+- **Highlight an author:** click a commit's initials badge, or choose **Highlight author's commits** from its right-click menu. That author's commits stay at full strength and the rest dim, with the graph unchanged. Click the badge again or press Escape to clear it.
+
+One highlight applies at a time: choosing a lane clears an author, and the other way round.
 
 ## Searching and filtering
 
 The toolbar has a free-text search (subject, author, or SHA) and a branch select: all branches (the default), the current branch, or a specific one. Your choice of branch is remembered next time; if that branch no longer exists, History shows all branches. Stashes are never part of the list, and the line under it says so.
 
-**First parent only**, beside the branch select, follows only each merge's first parent, so a repository that merges everything reads as its main line of merges without every side branch's commits in between; the graph draws that line as one lane, and a merge's details still list every parent. It works with the branch select (with all branches, each branch contributes its own first-parent line) and with the filters, and is remembered like the branch choice.
+**First parent only**, beside the branch select, follows only each merge's first parent. A repository that merges everything then reads as its main line of merges, without every side branch's commits in between. The graph draws that line as one lane, and a merge's details still list every parent. It works with the branch select (with all branches, each branch adds its own first-parent line) and with the filters, and is remembered like the branch choice.
 
 **Filters** opens the rest, and shows how many are in effect:
 
@@ -31,7 +38,7 @@ The same filters can be typed in the search box, beside the words you search for
 | `since:2026-01-15`, `since:today`, `since:30d` | commits from that day, today or the past 30 days |
 | `until:2026-03-31` | commits up to the end of that day |
 
-`since:` and `until:` also take anything Git understands, such as `since:"2 weeks ago"`. Filters you type show in the Filters menu and its count, and what you choose in the menu appears in the box, so the two always agree. Any other word is searched in subjects, authors and hashes, a word with an unknown key such as `path:src` included. When nothing matches, the list says so, with **Clear** to empty the box, and the toolbar stays so the filters can be changed.
+`since:` and `until:` also take anything Git understands, such as `since:"2 weeks ago"`. Filters you type show in the Filters menu and its count, and what you choose in the menu appears in the box, so the two agree. Any other word is searched in subjects, authors and hashes, a word with an unknown key such as `path:src` included. When nothing matches, the list says so, with **Clear** to empty the box, and the toolbar stays so the filters can be changed.
 
 The visible graph can also be copied as ASCII text.
 
@@ -50,17 +57,17 @@ A commit has one list of actions, in the same order wherever you find it: the ri
 - Copy SHA
 - Open on host, when the repository has one
 
-Selecting a commit opens the inspector, a fixed-width pane on the right: author, when it was committed, its parent, how many files changed, the branches it is on, its signature status, and the changed files. The first four actions are buttons there and the rest are under **More**. The author's badge colour is the control next to the name. Clicking a changed file shows its diff in place of the graph, with **History** at the top left to go back; the inspector stays, so you can move between the commit's files there.
+Selecting a commit opens the inspector, a fixed-width pane on the right: author, when it was committed, its parent, how many files changed, the branches it is on, its signature status, and the changed files. **Check out** and **Branch here** are buttons there and the rest are under **More**, in the same order as the right-click menu. The author's badge color is the control next to the name. Clicking a changed file shows its diff in place of the graph, with **History** at the top left to go back; the inspector stays, so you can move between the commit's files there.
 
 **Cherry-pick** and **Revert** also work on merge commits, using the changes the merge brought in, so a merged pull request can be backed out in one step.
 
 ## Links to issues and pull requests
 
-Issue, pull request and merge request references in a commit's subject or body are links: `#123`, `!45` on GitLab hosts, and `group/project#12`. Clicking one opens the page on your Git host in your browser. The links are built from the remote's URL alone, so they work without signing in to anything and make no request until you click. github.com and gitlab.com are recognised by name; a self-hosted server gets GitLab-style links when its name contains "gitlab" or the project is in a nested group, and GitHub-style links otherwise.
+Issue, pull request and merge request references in a commit's subject or body are links: `#123`, `!45` on GitLab hosts, and `group/project#12`. Clicking one opens the page on your Git host in your browser. The links are built from the remote's URL alone, so they work without signing in to anything and make no request until you click. github.com and gitlab.com are recognized by name; a self-hosted server gets GitLab-style links when its name contains "gitlab" or the project is in a nested group, and GitHub-style links otherwise.
 
 ## Staying current
 
-New commits that arrive since you last looked briefly flash in the list. Go to anything (**⌘K**/**Ctrl+K**) can jump straight to a commit you search for.
+Commits that arrived since you last looked flash briefly in the list. Go to anything (**⌘K**/**Ctrl+K**) finds a commit and opens it.
 
 ## Private notes
 
@@ -86,5 +93,3 @@ The preview shows the commits this will make, any conflict the new order predict
 A conflict stops it with the usual banner, **Continue** and **Abort**. **Undo** takes the whole thing back. Commit or stash your changes first. A range with a merge commit can't be tidied.
 
 **Fixup into this commit**, in a commit's menu in History, commits what's staged as a fixup of that commit. It then starts in the list beside that commit, set to **Fixup**.
-
-Commit detail keeps **Check out** and **Branch here** in view; the other actions are under **More**, in the same order as the right-click menu.

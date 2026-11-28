@@ -7,7 +7,7 @@ The sidebar's list is in three groups: **Checked out** (the current branch, with
 ## Basics
 
 - **Double-click** a branch, or press **Enter** on it, to check it out.
-- **Right-click**, or use the row's **More actions** button, for: Checkout, Merge into current, Merge into current (no fast-forward), Squash into current, Rebase current onto, Compare with current, Set upstream…, Unset upstream, Rename, and Delete. A branch with an upstream also has Delete *upstream* on remote…
+- **Right-click**, or use the row's **More actions** button, for every action: **Check out**, **Merge into current**, **Merge into current (no fast-forward)**, **Squash into current**, **Rebase current onto…**, **Read through**, **Compare with current**, **New stacked branch…**, **Stack current on this**, **Add note…**, **Rename…**, **Set upstream…**, **Unset upstream** and **Delete**. When the repository has a host there is **Open on host** too, and a branch with an upstream has **Delete *upstream* on remote…**
 - Each branch shows ahead/behind counts against its upstream; hover a row for when it was last committed to.
 - A branch named after an issue, such as `123-fix-login`, shows its number as a link to that issue on your Git host, built from the remote's URL (see [History](History-and-the-Commit-Graph#links-to-issues-and-pull-requests)). Clicking the number opens the issue without checking out the branch.
 - A branch checked out in another worktree is marked as such. See [Worktrees & Submodules](Worktrees-and-Submodules).
@@ -19,18 +19,18 @@ Checking out a remote branch from the Remote group or the branch dropdown (for e
 
 ## Creating a branch
 
-The new-branch form is also a **GitFlow** helper: choose "Start feature," "Start release," or "Start hotfix" instead of a plain branch, and it prefixes the name (`feature/`, `release/`, `hotfix/`) and checks it out.
+The new-branch form is also a **GitFlow** helper: choose **Start feature**, **Start release** or **Start hotfix** instead of a plain branch, and it prefixes the name (`feature/`, `release/`, `hotfix/`) and checks it out.
 
 With [host integration](Host-Integration) on, a plain branch can be named after an issue assigned to you. Choose **From an issue** under the name field to list your open issues, then pick one: the name becomes `123-short-title`, so the branch links to the issue and its hover card shows the title. The list is asked of the host the first time you open it and kept until the next refresh.
 
 ## Merging and rebasing
 
-- "Merge into current" merges the selected branch into whatever branch you're on. When it can, Git moves your branch forward (a fast-forward) rather than making a merge commit.
-- "Merge into current (no fast-forward)" always makes a merge commit, so the history shows where the branch was merged even when a fast-forward was possible.
-- "Squash into current" stages all of the branch's changes as one change, without committing. Commit them yourself; the commit message starts out listing the squashed commits.
-- If the branch is already merged, you'll see **Already up to date. Nothing to merge.**
-- A shortcut merges your default branch (e.g. `main`) into the current branch directly.
-- If the branch you're merging is itself behind its own upstream, you'll be warned before proceeding, with the option to pull first or merge anyway.
+- **Merge into current** merges the selected branch into the branch you're on. When it can, Git moves your branch forward (a fast-forward) rather than making a merge commit.
+- **Merge into current (no fast-forward)** always makes a merge commit, so the history shows where the branch was merged even when a fast-forward was possible.
+- **Squash into current** stages all of the branch's changes as one change, without committing. Commit them yourself; the commit message starts out listing the squashed commits.
+- If the branch is already merged, the app says **Already up to date. Nothing to merge.**
+- A shortcut merges the default branch, such as `main`, into the current branch.
+- If the branch being merged is behind its own upstream, the app warns first, and offers to pull it or merge anyway.
 - Rebase moves the current branch onto another branch's tip.
 
 ## Upstreams
@@ -39,21 +39,29 @@ With [host integration](Host-Integration) on, a plain branch can be named after 
 
 ## Deleting a branch
 
-Deleting a branch with unmerged commits is blocked by default; you'll be asked to confirm a force delete. Either way, an inline **Undo** appears right after deletion to recreate the branch at its previous tip. This undo lasts only for your current session. For a permanent recovery option (including after restarting the app), see **[Undo & Recovering Work](Undo-and-Recovering-Work)**.
+Deleting a branch with unmerged commits asks you to confirm a force delete. Either way, **Undo** appears right after, and recreates the branch at its old tip. This undo lasts until the app closes. To recover a branch later, see [Undo & Recovering Work](Undo-and-Recovering-Work).
 
-To remove a branch from its remote, right-click it and choose **Delete *upstream* on remote…** (for example **Delete origin/feature/login on remote…**), or right-click a remote branch in the branch dropdown and choose **Delete on remote…**. It always asks for confirmation first.
+To remove a branch from its remote, right-click it and choose **Delete *upstream* on remote…** (for example **Delete origin/feature/login on remote…**), or right-click a remote branch in the branch dropdown and choose **Delete on remote…**. It always asks first.
 
 ## Cleaning up merged branches
 
-Branches merged on a host with a squash or a rebase don't look merged to Git, so they pile up locally. The broom icon in the Branches header, **Clean up merged branches**, lists the local branches whose work is already on the default branch, squash and rebase merges included, each with why: **Merged into origin/main**, or, with host integration on, the pull request or merge request it was merged as. Branches with an upstream are considered; a branch with commits newer than what was merged is marked **Newer commits** and starts unselected. Pick the ones to delete and choose **Delete N branches**. If the branch you have checked out is among them, the default branch is checked out and pulled first. The same **Undo** as for a single deletion recreates all of them at their old tips. In a partial clone, squash and rebase merges aren't found, since that takes files the clone leaves out, and only a branch whose commits are all in the default branch is listed. Building the list never contacts the host; what it knows about merged changes comes from the last refresh.
+Branches merged on a host with a squash or a rebase don't look merged to Git, so they pile up locally. The broom icon in the Branches header, **Clean up merged branches**, lists the local branches whose work is already on the default branch, squash and rebase merges included.
+
+- **Why each is listed:** **Merged into origin/main**, or, with host integration on, the pull request or merge request it was merged as.
+- **Which branches are checked:** those with an upstream. A branch with commits newer than what was merged is marked **Newer commits** and starts unselected.
+- **Deleting:** pick the ones to delete and choose **Delete N branches**. If the checked-out branch is among them, the default branch is checked out and pulled first.
+- **Undo:** the same **Undo** as for a single deletion recreates all of them at their old tips.
+- **In a partial clone,** squash and rebase merges aren't found, since that takes files the clone leaves out. Only a branch whose commits are all in the default branch is listed.
+
+Building the list never contacts the host. What it knows about merged changes comes from the last refresh.
 
 ## Comparing branches
 
-"Compare with current" opens a two-branch comparison: pick any two refs and see the changed files with a full diff for each, without checking anything out.
+**Compare with current** opens a comparison of two branches: pick any two refs to see the changed files and each one's diff, without checking anything out.
 
 ## Conflict warnings
 
-A **conflicts** badge appears on any local branch that would conflict with your current branch if merged. Hover it to see which files would conflict. When remote branches would, the Remote group's header says how many. A remote branch last committed to more than 90 days before the repository's newest branch isn't checked; every local branch is. A branch touching the same files that would still merge cleanly is *not* flagged. In a partial clone no branch is checked, since merging would fetch the files the clone leaves out.
+A **conflicts** badge appears on any local branch that would conflict with your current branch if merged. Hover it to see which files would conflict. When remote branches would, the Remote group's header says how many. A remote branch last committed to more than 90 days before the repository's newest branch isn't checked; every local branch is. A branch that touches the same files but would still merge cleanly isn't flagged. In a partial clone no branch is checked, since merging would fetch the files the clone leaves out.
 
 > This prediction needs Git 2.38 or later. On older Git versions it's hidden, and the rest of the app works as usual (its own minimum is Git 2.23).
 
@@ -77,7 +85,7 @@ Tick branches and **Delete** them together. The current branch, the default bran
 
 ## Conflict grid
 
-The **Conflict grid**, from Branch review or Go to anything, shows which branches would conflict with each other. It has its own page: [Conflict Grid](Conflict-Grid).
+The **Conflict grid**, from **Conflict grid** in Branch review or from Go to anything, shows which branches would conflict with each other. It has its own page: [Conflict Grid](Conflict-Grid).
 
 ## Rebasing onto another branch
 
@@ -86,7 +94,7 @@ Right-click a branch and choose **Rebase current onto…** to see what will happ
 - The commits that will move, oldest first.
 - Any commit predicted to stop on a conflict, with its files. This needs Git 2.40 or newer.
 - Commits that will drop because they're already applied there, and merge commits that won't be kept.
-- Whether pushing afterwards needs a force push, which always uses `--force-with-lease`.
+- Whether pushing afterward needs a force push, which always uses `--force-with-lease`.
 - The equivalent Git command.
 
 **Rebase** runs it, or **Cancel** changes nothing. A rebase that stops on a conflict shows the conflict banner with **Continue** and **Abort**, and **Undo** takes a finished rebase back.

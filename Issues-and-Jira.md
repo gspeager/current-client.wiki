@@ -4,11 +4,30 @@ With [host integration](Host-Integration) on, the **Issues** tab lists the issue
 
 ## Issues
 
-With integration on, the **Issues** tab beside Pull requests lists the issues assigned to you on the host and on a Jira site you added, together, each with the service it is on, shown with its logo, and the local branch named after it, if any. The tab's count is how many there are. The selected issue is the pane beside the list: its title, state, author, labels, milestone, description and comments, with **New branch from issue** (or **Check out** the branch already named after it) and **Open on host**. The list is the last refresh's: the tab's first open refreshes once, and **Refresh** asks again. **All** and **Closed** list the project's open or closed issues instead, from the host and from Jira's project keys (a Jira site without project keys lists none here), asked the first time each is chosen and kept until the next refresh.
+With integration on, the **Issues** tab beside Pull requests lists the issues assigned to you, on the host and on a Jira site you added, together.
 
-References to issues and pull requests in commit messages and descriptions are colored links with a small logo of where they lead, GitHub, GitLab or Jira, in the same color; inside a branch name they're colored but have no logo. Clicking a `#123` reference in a commit message, a branch name or a pull request's description opens the same issue in a pane at the window's right, beside what you were reading; **Escape** or × closes it. The issue and its comments are asked for the first time it opens and kept until the next refresh; with integration off, the click opens the issue's page in your browser as before.
+- **Each row** has the service the issue is on, shown with its logo, and the local branch named after it, if any. The tab's count is how many there are.
+- **The selected issue** opens in the pane beside the list: its title, state, author, labels, milestone, description and comments, with **New branch from issue** (or **Check out** the branch already named after it) and **Open on host**.
+- **Refreshing:** the list is the last refresh's. The tab's first open refreshes once, and **Refresh** asks again.
+- **All** and **Closed** list the project's open or closed issues instead, from the host and from Jira's project keys. A Jira site without project keys lists none here. Each is asked for the first time it is chosen and kept until the next refresh.
 
-On GitLab and GitHub, with a token that can write, the issue's pane also takes a comment, and **Close issue** or **Reopen issue** changes its state. **New issue** creates one with a title, a description and labels separated by commas. It is the Issues tab's main button, and on a diff line's right-click menu as **Create issue from line…**: the description then names the file and line and quotes it, and a `TODO`, `FIXME`, `XXX` or `HACK` comment's text becomes the title. Nothing is sent until you click the button, and a token without write scope gets a message naming the scope it needs (GitLab `api`, GitHub issues write). Jira issues are changed on Jira.
+### Issue links
+
+References to issues and pull requests in commit messages and descriptions are colored links with a small logo of where they lead, GitHub, GitLab or Jira, in the same color. Inside a branch name they're colored but have no logo.
+
+Clicking a `#123` reference in a commit message, a branch name or a pull request's description opens that issue in a pane at the window's right, beside what you were reading. **Escape** or × closes it. The issue and its comments are asked for the first time it opens and kept until the next refresh. With integration off, the click opens the issue's page in your browser.
+
+### Commenting, closing and creating
+
+On GitLab and GitHub, with a token that can write:
+
+- The issue's pane takes a comment, and **Close issue** or **Reopen issue** changes its state.
+- **New issue**, the Issues tab's main button, creates one with a title, a description and labels separated by commas.
+- **Create issue from line…**, on a diff line's right-click menu, opens the same form. The description names the file and line and quotes it, and a `TODO`, `FIXME`, `XXX` or `HACK` comment's text becomes the title.
+
+Nothing is sent until you click the button. A token without write scope gets a message naming the scope it needs (GitLab `api`, GitHub issues write). Jira issues are changed on Jira.
+
+### A branch named after an issue
 
 A branch named after an issue (`123-short-title`) shows that issue under HEAD in the sidebar while it is checked out, with its title, state, **Details** and **Open on host**, as the branch's pull request shows above it.
 
@@ -16,7 +35,14 @@ When the create form opens for such a branch, the description ends with `Closes 
 
 ## Jira issue keys
 
-If your team keeps its issues in Jira while the code is on GitLab or GitHub, add the Jira site under Settings → Integrations → **Issue trackers** with **Add issue tracker…**. Choose Jira Cloud or Jira Data Center, then enter the site address, such as `https://example.atlassian.net`. Optionally, list the project keys (`PROJ, OPS`). Without them, anything shaped like `ABC-123` links, including things like `UTF-8`. The repository you have open is ticked for it as it is added; tick any others that use the tracker; a repository uses one at most. A tracker no repository uses says **Not used by any repository** on its card, since it links and reads nothing until one does. Its host's own `#123` issues keep working beside it.
+If your team keeps its issues in Jira while the code is on GitLab or GitHub, add the Jira site under Settings → Integrations → **Issue trackers** with **Add issue tracker…**:
+
+1. Choose Jira Cloud or Jira Data Center.
+2. Enter the site address, such as `https://example.atlassian.net`.
+3. Optionally, list the project keys (`PROJ, OPS`). Without them, anything shaped like `ABC-123` links, including things like `UTF-8`.
+4. Tick the repositories that use the tracker. The open repository is ticked already, and a repository uses one tracker at most.
+
+A tracker no repository uses says **Not used by any repository** on its card, since it links and reads nothing until one does. The host's own `#123` issues keep working beside it.
 
 After that, `PROJ-123` in a commit message, a pull request title or a branch name (`PROJ-123-fix-login`, `feature/PROJ-123`) is a link that opens the issue in your browser. The address is built in the app from the site you entered; Current Client sends nothing to Jira or Atlassian. If your organization sets a tracker, it shows as **Set by organization policy** and applies to every repository without one of its own. **Remove** forgets a tracker and its repositories' keys stop linking.
 

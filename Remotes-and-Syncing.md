@@ -15,7 +15,7 @@ If a remote's URL has a password or token in it, the panel hides it: the row sho
 - **Pull with rebase** replays your local commits on top of the upstream instead of merging: Shift-click the header's Pull button, or choose **Pull (rebase)** from the menu beside it or in Go to anything.
 - **Pull (merge)**, in the same menu and in Go to anything, merges the upstream into your branch whatever your `pull.rebase` setting says.
 - **Push** uploads your commits. If no upstream is set yet, you'll be asked to confirm and it's set for you automatically. The Push menu has **Push tags**, **Set upstream…** and **Force-push (with lease)…**, which asks first and never overwrites commits someone else pushed since your last fetch; shift-clicking Push does the same.
-- All of these can be cancelled mid-operation. Their progress and any error show in the tab of the repository they're for, and keep running if you switch to another tab.
+- All of these can be canceled mid-operation. Their progress and any error show in the tab of the repository they're for, and keep running if you switch to another tab.
 
 If a remote needs you to sign in, see [Signing In to Remotes](Signing-In-to-Remotes).
 
@@ -42,4 +42,11 @@ Off by default. Turn it on in Settings to have Current Client fetch automaticall
 
 ## After a sync
 
-The status bar says how the last action went, such as "Pushed main to origin/main" or "Fetched", in place of **Ready**. After a commit or pull, it also offers **Undo**. The message stays until the next action or a repository switch. A failure appears above the view with Git's message. **Show Git output** under it opens the command that ran, its exit code and everything Git said, with **Copy** to paste it into a search or a bug report. Passwords in a remote's address, `http.extraheader` values and token-shaped text are masked first. The same is under a failure in a dialog or in the Toolbox. A failed fetch from the header says **Fetch failed** beside the buttons; click it for Git's message and output, and click elsewhere or press Escape to close it.
+The status bar says how the last action went, such as "Pushed main to origin/main" or "Fetched", in place of **Ready**. After a commit or pull, it also offers **Undo**. The message stays until the next action or a repository switch.
+
+A failure appears above the view with Git's message:
+
+- **Show Git output** under it opens the command that ran, its exit code and everything Git said, with **Copy** to paste it into a search or a bug report.
+- Passwords in a remote's address, `http.extraheader` values and token-shaped text are masked first.
+- The same is under a failure in a dialog or in the Toolbox.
+- A failed fetch from the header says **Fetch failed** beside the buttons. Click it for Git's message and output, and click elsewhere or press Escape to close it.

@@ -16,7 +16,13 @@ When the repository has a `CODEOWNERS` file, the form lists **Suggested reviewer
 
 ## The Pull requests tab
 
-While integration is on for a repository, a tab named **Pull requests** (**Merge requests** for a GitLab repository) lists the open ones as cards: number, CI result, where its reviews stand (changes requested, how many approved, **Review requested** when it waits on your review, or **Waiting on** whoever it waits on), title, branches and when each was updated. The header names the host and when the list was last refreshed, filters it to **Open**, **Mine**, **To review** (the open ones asking for your review) or **Closed**, and holds **Refresh** and **New pull request**, which opens the in-app form for the branch you have checked out (disabled, saying why, when that branch already has one). The list comes from the last refresh; opening the tab the first time refreshes it, and so does **Refresh**, a fetch or a pull. Background fetch refreshes it too, so there is no separate setting. **Closed** asks the host for its most recent merged and closed ones the first time you choose it, then remembers them until the next refresh.
+While integration is on for a repository, a tab named **Pull requests** (**Merge requests** for a GitLab repository) lists the open ones as cards.
+
+- **Each card** has its number, CI result, title, branches, when it was updated, and where its reviews stand: changes requested, how many approved, **Review requested** when it waits on your review, or **Waiting on** whoever it waits on.
+- **The header** names the host and when the list was last refreshed, and filters the list to **Open**, **Mine**, **To review** (the open ones asking for your review) or **Closed**.
+- **New pull request** opens the in-app form for the checked-out branch. It is disabled, saying why, when that branch already has one.
+- **Refreshing:** the list comes from the last refresh. Opening the tab the first time refreshes it, and so does **Refresh**, a fetch or a pull. Background fetch refreshes it too, so there is no separate setting.
+- **Closed** asks the host for its most recent merged and closed ones the first time you choose it, then remembers them until the next refresh.
 
 ### Details and actions
 
@@ -34,7 +40,7 @@ Select one to see its author, branches, each reviewer by state, checks, conflict
 
     Anything the app doesn't know is said to be unknown rather than guessed. A GitHub pull request's conflicts, for instance, aren't in the list the refresh reads.
   - **Which button is highlighted.** It follows from the facts: **Review…** when your review is asked for, **Merge…** once nothing stands in the way, and none otherwise.
-  - **What the dialog does.** It asks the host once how it merges, and offers the methods it allows (merge commit, squash, rebase) and, on GitLab, whether to delete the source branch. It merges with the commit the refresh saw, so a pull request that gained commits since is refused rather than merged blind. If the host refuses, you see its reason in plain words. Afterwards the pull request leaves the list, and when one of your local branches tracks it, **Clean up merged branches** opens with that branch.
+  - **What the dialog does.** It asks the host once how it merges, and offers the methods it allows (merge commit, squash, rebase) and, on GitLab, whether to delete the source branch. It merges with the commit the refresh saw, so a pull request that gained commits since is refused rather than merged blind. If the host refuses, you see its reason in plain words. Afterward the pull request leaves the list, and when one of your local branches tracks it, **Clean up merged branches** opens with that branch.
 - **Open on gitlab.com** (or whichever host) opens it in your browser.
 
 ### Overview, Checks, Threads, Files and Commits
@@ -47,7 +53,13 @@ A pull request says whether it can merge above its checks, and its Overview list
 
 ## Your branch's pull request
 
-When the branch you have checked out has a pull request, the row under HEAD in the sidebar shows it: number, title, state, target branch, the CI result with the failed jobs named, and unresolved threads, with **Details** to open it in the pull request tab and **Open on host**. It updates with each refresh and never contacts the host on its own. Without one, the row reads **No pull request · Create…** when the branch is pushed, or **Push to create a pull request** when it isn't yet: that pushes the branch with an upstream and then opens the create form. On the default branch, or a branch with no commits beyond it, there is nothing to propose and the row is left out; **New** in the Pull requests tab still works from any branch.
+When the checked-out branch has a pull request, the row under HEAD in the sidebar shows it: number, title, state, target branch, the CI result with the failed jobs named, and unresolved threads. **Details** opens it in the pull request tab, and **Open on host** in your browser. The row updates with each refresh and never contacts the host on its own.
+
+Without a pull request:
+
+- **No pull request · Create…** when the branch is pushed.
+- **Push to create a pull request** when it isn't yet. That pushes the branch with an upstream, then opens the create form.
+- No row on the default branch, or on a branch with no commits beyond it, since there is nothing to propose. **New** in the Pull requests tab still works from any branch.
 
 ### What changed since the last refresh
 
@@ -59,13 +71,22 @@ A branch whose upstream has a pull request shows a small square marker after its
 
 ## Conflict forecast
 
-Before you open a pull request, Current Client can tell you whether your branch would conflict with someone else's open one. On each refresh it fetches the heads of the open pull requests that target the same base as your branch (newest first, up to 20) and merges each with your branch in memory, without touching your working copy. The Branches sidebar then lists "Conflicts with #138 by Ada in app/x.go", or says none of the checked ones conflict, and the pull request tab shows the same from the other side when you select one. Nothing about your local work is sent to the host; fetching the heads is ordinary Git traffic to your remote.
+Before you open a pull request, Current Client says whether your branch would conflict with someone else's open one.
+
+On each refresh it fetches the heads of the open pull requests that target the same base as your branch, newest first, up to 20. It merges each with your branch in memory, without touching your working copy. The Branches sidebar then lists "Conflicts with #138 by Ada in app/x.go", or says none of the checked ones conflict. The pull request tab shows the same from the other side when you select one.
+
+Nothing about your local work is sent to the host. Fetching the heads is ordinary Git traffic to your remote.
 
 ## Review threads
 
 When your checked-out branch has a pull request, its review threads come along with each refresh.
 
-Open a file in Changes, or a file's diff from History, and each thread appears under the line it was left on, to read while you work: who wrote it, when, and the comment. History shows a file's threads only at commits where the file is the same as at the pull request's latest commit, since that's where the lines match. Resolved threads are collapsed to one line; click to expand. Threads whose code has changed since, or on lines the diff doesn't show, are listed under the diff with their original line. File lists show how many unresolved threads each file has, and the count in the sidebar's pull request section opens the first file that has one.
+Open a file in Changes, or a file's diff from History, and each thread appears under the line it was left on: who wrote it, when, and the comment.
+
+- **In History,** a file's threads show only at commits where the file is the same as at the pull request's latest commit, since that's where the lines match.
+- **Resolved threads** are collapsed to one line. Click one to expand it.
+- **Outdated threads,** whose code has changed since or whose lines the diff doesn't show, are listed under the diff with their original line.
+- **Counts:** file lists show how many unresolved threads each file has, and the count in the sidebar's pull request section opens the first file that has one.
 
 ### Writing a review
 
@@ -79,9 +100,37 @@ On GitHub, the threads are the review comments on the code; GitHub's REST API do
 
 ## CI results
 
-With integration on, commits in History and branch tips in the sidebar show the pipeline's result as an icon in its color: a green check for passed, a red cross for failed, an amber slash for canceled, and in grey a dashed circle while running, a clock while pending and a minus for skipped, so each result reads without its color. Results for commits are fetched as they scroll into view, in batches and never twice for the same commit until the next refresh; branch tips and open pull requests get theirs on refresh, so a fetch or pull brings a finished pipeline's result to the sidebar. A result that was running or pending is the one exception to "never twice": once it is two minutes old, the next read that fetches asks for it again, so a mark doesn't stay at running after the pipeline ended. Click the icon for the pipeline's jobs at a glance: each job's status, provider and duration, with **Re-run failed jobs** and **Open on host** under the list. Click a failed job in History and the commit's details open on its **Checks**, the same list as a pull request's Checks tab, where the job's log opens under its row and **Re-run job** and **Open on host** sit on the row itself; elsewhere, such as a branch in the sidebar, a failed job opens on the host. A commit's Checks section is folded until you open it, since opening it asks the host for the jobs.
+With integration on, commits in History and branch tips in the sidebar show the pipeline's result as an icon. Each has its own shape, so a result reads without its color:
 
-With a token that has write access, a flaky job can run again without leaving the app. **Re-run job**, on a failed job's row in Checks, runs that job again, and **Re-run failed jobs**, under the list, runs every failed or canceled job of the pipeline again. Each is one request when you click it; the list then shows the jobs as the host has them, and the pipeline's icon reads running until it is asked again. On GitHub only GitHub Actions jobs can be re-run this way, so checks from other apps and commit statuses don't offer it. A token without write access gets a message naming the scope it needs (GitLab `api`, GitHub actions write).
+| Result | Icon |
+|---|---|
+| Passed | a green check |
+| Failed | a red cross |
+| Canceled | an amber slash |
+| Running | a gray dashed circle |
+| Pending | a gray clock |
+| Skipped | a gray minus |
+
+### When results are fetched
+
+- **Commits:** as they scroll into view, in batches, and never twice for the same commit until the next refresh.
+- **Branch tips and open pull requests:** on refresh, so a fetch or pull brings a finished pipeline's result to the sidebar.
+- **Running or pending results** are the one exception to "never twice". Once one is two minutes old, the next read that fetches asks for it again, so a mark doesn't stay at running after the pipeline ended.
+
+### A pipeline's jobs
+
+Click the icon for the pipeline's jobs: each job's status, provider and duration, with **Re-run failed jobs** and **Open on host** under the list.
+
+Click a failed job in History and the commit's details open on its **Checks**, the same list as a pull request's Checks tab. There the job's log opens under its row, and **Re-run job** and **Open on host** are on the row itself. Elsewhere, such as on a branch in the sidebar, a failed job opens on the host. A commit's Checks section is folded until you open it, since opening it asks the host for the jobs.
+
+### Running a job again
+
+With a token that has write access, a flaky job can run again without leaving the app.
+
+- **Re-run job**, on a failed job's row in Checks, runs that job again.
+- **Re-run failed jobs**, under the list, runs every failed or canceled job of the pipeline again.
+
+Each is one request when you click it. The list then shows the jobs as the host has them, and the pipeline's icon reads running until it is asked again. On GitHub only GitHub Actions jobs can be re-run this way, so checks from other apps and commit statuses don't offer it. A token without write access gets a message naming the scope it needs (GitLab `api`, GitHub actions write).
 
 ## Environments
 

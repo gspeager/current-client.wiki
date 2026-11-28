@@ -13,12 +13,12 @@ Current Client uses the Git already installed on your computer, version 2.23 or 
 The **Open repository** dialog (the **+** in the header, **Open another…** in the repository list, or the welcome screen) has three tabs:
 
 - **Open** lists your recent repositories as cards, with a filter box, a **Browse…** button for any folder, and a badge on the ones already open in a tab.
-- **Clone** takes a URL, a destination folder and a folder name. Cloning can be cancelled mid-download. A private repository may ask you to sign in: see [Signing In to Remotes](Signing-In-to-Remotes).
+- **Clone** takes a URL, a destination folder and a folder name. Cloning can be canceled mid-download. A private repository may ask you to sign in: see [Signing In to Remotes](Signing-In-to-Remotes).
 - **New** turns a folder, empty or not, into a repository.
 
 The footer shows the folder these dialogs start in, which is the default location in Settings.
 
-A recent repository's card has its name, path, current branch, ahead and behind counts, a mark for uncommitted changes and a small sparkline of commit activity. If a recent repository can't be found on disk anymore, its card is disabled and marked "Not found." Removing a card from the list deletes nothing on disk.
+A recent repository's card has its name, path, current branch, ahead and behind counts, a mark for uncommitted changes and a small sparkline of commit activity. If a recent repository can't be found on disk anymore, its card is disabled and marked **Not found**. Removing a card from the list deletes nothing on disk.
 
 ### Several repositories at once
 
@@ -45,7 +45,9 @@ Each tab remembers its own state: the active view, the selected file or commit, 
   - At the bottom, the **Toolbox** holds **Open in** (Terminal, your file manager, your editor, and the host when the repository has one) and **Tools** (Undo, Reflog, Bisect, Apply patch, Hooks, and Maintenance). It starts open and folds like the other sections.
   - Collapsed, the sidebar is a rail of the same sections and actions in the same order, with the Toolbox's at the bottom.
 - **Main area**: one tab for each view.
-  - **Changes** (with the count of changed files), **History**, **Pull requests** or **Merge requests** when host integration is on, then a divider, then **Activity** and **Releases**.
+  - **Changes** (with the count of changed files) and **History** come first.
+  - **Pull requests** (**Merge requests** on GitLab) and **Issues** follow while [host integration](Host-Integration) is on.
+  - After a divider: **Activity**, **Releases** and **Explore**.
   - A repository opens on Changes.
 - **Status bar** (bottom): where the repository stands.
   - The current branch, when the repository was last fetched, and the host line when integration is on.
@@ -57,11 +59,11 @@ Every row in the sidebar (branches, stashes, tags, remotes, worktrees, submodule
 
 Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Go to anything, a palette for jumping to branches, other open or recent repositories, files, commits and tags, and for every feature by name, in groups:
 
-- **Views**: Changes, History, Pull requests (or Merge requests), Issues, Activity, Releases, Inbox
-- **Create**: New branch…, New issue…, New pull request…, New tag…
+- **Views**: Keyboard shortcuts, Changes, History, Pull requests (or Merge requests), Issues, Activity, Explore, Releases, Inbox
+- **Create**: New branch…, New issue…, New pull request…, Stash changes, Add worktree, Add remote, New tag…
 - **Release**: Release readiness (opens the Releases tab), Publish release…
 - **Sync**: Fetch all remotes, Pull, Pull (merge), Pull (rebase), Push
-- **Tools**: Standup…, Clean up merged branches, [Search in files](Search-in-Files), and the Toolbox's actions (Terminal panel, Undo last operation, Reflog, Bisect, Apply patch…, Git hooks)
+- **Tools**: Read through for the current branch, Worktree board, Conflict grid, Branch review, Tasks and **Run** for each task, Standup…, Notes, Tidy up history, Restack current stack, Clean up merged branches, [Search in files](Search-in-Files), and the Toolbox's actions (Terminal panel, Undo last operation, Reflog, Bisect, Apply patch…, Git hooks)
 - **Settings**: each Settings group by its name or what it holds, so `jira` finds Integrations and `theme` finds Appearance
 
 **This repository** and **Open repositories**, at the top when more than one repository is open, choose where it looks for files, branches, commits and notes. With **Open repositories**, results from each other tab appear under **In** and its name as each one is searched, one after another. Choosing one switches to that repository's tab and opens it there: a file's history, a commit, a note, or a branch, which is checked out there first. Only files Git tracks are listed, commits come from each repository's current branch, and nothing is fetched. An action whose name starts with what you typed is listed above commits.
@@ -70,7 +72,7 @@ Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the rel
 
 ## Where next
 
-- [Understanding Your Agents](Understanding-Your-Agents), to follow what coding agents do to a repository.
+- [Understanding Your Agents](Understanding-Your-Agents), to follow what coding agents do to a repository, and [Explore](Explore) for a map of the code.
 - [Changes & Staging](Changes-and-Staging) and [Committing Changes](Committing-Changes) for the first commit.
 - [Worktree Board & Tasks](Worktree-Board-and-Tasks) for the terminal panel and running the project's commands.
 - [Branches](Branches#stacked-branches) for stacked branches.

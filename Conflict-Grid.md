@@ -4,7 +4,7 @@ The Conflict grid shows which local branches would conflict with each other, bef
 
 Every local branch that isn't merged is merged with every other in memory, so nothing in your files, your branches or the repository changes.
 
-Open it from [Branch review](Branches#branch-review) or Go to anything.
+Open it with **Conflict grid** in [Branch review](Branches#branch-review), which the table button in the Branches sidebar opens, or from Go to anything.
 
 ## Reading the grid
 

@@ -27,7 +27,7 @@ Each tile has its status as a letter on a small square: **A** added, **M** modif
 
 **Structure** shows the code as cards to go into, from the whole repository down to a file. A line goes from a card to what it uses. What uses the folder is on the left, and what it uses outside is on the right.
 
-**Reading it**
+### Reading Structure
 
 - **Click a card** to go into it. The path at the top goes back up. A folder that holds only one folder isn't a step.
 - **Point at a card** to dim what it doesn't touch.
@@ -35,7 +35,7 @@ Each tile has its status as a letter on a small square: **A** added, **M** modif
 - **Compare** with uncommitted changes, a branch's base, a release or any other point: each card says how many of its files changed, new and removed folders and files are marked, and a link that's new has a **+** and one that's gone a **−** and dashes.
 - **By keyboard:** Tab to the cards, move with the arrow keys, Enter to go in, and Escape or Backspace to go up.
 
-**Limits**
+### Structure's limits
 
 - **A busy folder** shows its 14 most connected cards and lists the rest, and draws its 20 main links. Cards with no line to them are under **Not linked**. **All links** draws every one. What most cards share is said in words.
 - **Links** are read from imports in Go, TypeScript and JavaScript (`tsconfig` paths and workspace packages included) and Python, and from type names in C# and Swift, where a few links are missed or wrong. The line at the bottom says which languages were read.
@@ -46,7 +46,7 @@ Each tile has its status as a letter on a small square: **A** added, **M** modif
 
 **Timeline** shows when and where the code changed, folder by folder: what agents did this afternoon, or a branch since it began.
 
-**Reading it**
+### Reading Timeline
 
 - **A lane is a folder** the range changed, in the same color as on the map. A folder's name opens it, so its own folders become the lanes.
 - **A bubble is one commit's lines in one folder**, larger with more lines. The row above counts the commits, and your tags are marked along the top.
@@ -54,11 +54,11 @@ Each tile has its status as a letter on a small square: **A** added, **M** modif
 - **Uncommitted changes** are dashed circles at the **now** line, when the range reaches the code you have checked out. With nothing committed in the range, the axis is the day up to now.
 - **Point at a bubble**, or move with the arrow keys (left and right by commit, up and down by folder), for its subject, hash, time, lines and folders. Click it, or press Enter, to open the commit in History. An uncommitted bubble opens its largest file in Changes.
 
-**Limits**
+### Timeline's limits
 
-- **Ten lanes.** The first ten folders have a lane each, and the rest share **Other folders**. **More below** says when there are more lanes than fit.
+- **Ten folder lanes.** The first ten folders have a lane each, and the rest share **Other folders**, an eleventh lane. **More below** says when there are more lanes than fit.
 - **A very large commit** is drawn at the largest size, so the rest stay visible.
-- **A long stretch without commits** is left out of the axis and labelled, such as **12 days without commits**, so the rest has room. The dates stay in view.
+- **A long stretch without commits** is left out of the axis and labeled, such as **12 days without commits**, so the rest has room. The dates stay in view.
 - **A merge** on your branch counts what it brought in.
 - At most the latest 5,000 commits are drawn.
 

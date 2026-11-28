@@ -1,10 +1,10 @@
 # Changes & Staging
 
-The **Changes** tab is where you review and stage changes before committing.
+The **Changes** tab lists what has changed, to review and stage before committing.
 
 ## Layout
 
-A file list sits on the left (switch between a flat list or a folder tree, and filter by typing), with the diff for the selected file on the right. Files are grouped into **Staged** and **Unstaged** sections; during a merge or rebase, a **Conflicted** section appears too. A file can appear in both Staged and Unstaged at once if you've staged part of it and kept editing.
+The file list is on the left, as a flat list or a folder tree, with a filter box. The selected file's diff is on the right. Files are grouped into **Staged** and **Unstaged**, with **Conflicted** during a merge or rebase. A file is in both Staged and Unstaged when part of it is staged, or it was edited after staging.
 
 Changes opens the first changed file straight away: a conflicted one if there is one, then unstaged, then staged. When the open file is staged, discarded or committed, the next file in its list opens.
 
@@ -15,7 +15,7 @@ When the repository has a `CODEOWNERS` file (in `.github/`, `.gitlab/`, `docs/` 
 ## Staging and unstaging
 
 - Click a file's checkbox to stage or unstage it.
-- **Stage all** / **Unstage all** act on an entire section. This button is intentionally not offered for conflicted files: conflicts need to be resolved, not staged in bulk.
+- **Stage all** and **Unstage all** act on a whole section. Conflicted files have no **Stage all**: resolve them one at a time.
 - Select multiple files with Shift-click (everything between two clicks) or Ctrl/Cmd-click (one file at a time), then right-click for a group action: stage, unstage, stash, export as a patch, copy paths, or discard.
 - A selection can span both Staged and Unstaged. Then the group actions are stash, export as a patch, and copy paths; staging, unstaging, and discarding need a selection within one section.
 - With a file open, press **Space** to stage or unstage it.
@@ -43,12 +43,12 @@ Right-click a file, or a selection of files across Staged and Unstaged, and choo
 
 ## Discarding changes
 
-Discard behaves differently depending on the file's state, to avoid surprises:
+What Discard does depends on the file:
 
 - **Untracked files** are removed entirely (`git clean`).
 - **Tracked files** only drop the unstaged edit. Anything already staged is kept.
 
-Discarding is destructive and always asks for confirmation first.
+Discard always asks first.
 
 ## Exporting patches
 
@@ -56,6 +56,6 @@ Discarding is destructive and always asks for confirmation first.
 
 ## Staying in sync
 
-The file list refreshes automatically when files change on disk, and there's a manual refresh button if you'd rather control it yourself.
+The file list refreshes when files change on disk. The refresh button above it reloads it by hand.
 
 For how the diff itself works, see **[The Diff Viewer](The-Diff-Viewer)**.

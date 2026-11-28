@@ -44,7 +44,7 @@ Then read file by file. Tick each file once you've read it, and **Next unread** 
 
 ## 5. Before merging several at once
 
-- The [Conflict grid](Conflict-Grid), from Branch review or Go to anything, merges every pair of branches in memory and counts the files each pair would conflict in, listing the pairs that would conflict beside the grid. Nothing in your files or branches changes. Merge the branches that conflict with nothing first, then the rest one at a time.
+- The [Conflict grid](Conflict-Grid), from [Branch review](Branches#branch-review) (the table button in the Branches sidebar) or Go to anything, merges every pair of branches in memory and counts the files each pair would conflict in, listing the pairs that would conflict beside the grid. Nothing in your files or branches changes. Merge the branches that conflict with nothing first, then the rest one at a time.
 - **Explore → Changes** for a branch since its base gives files predicted to conflict a red border. A tile opens that file in Read through.
 
 ## 6. After it's merged

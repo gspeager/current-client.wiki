@@ -5,8 +5,8 @@ Write a commit message, choose its type, and commit or commit and push, from the
 ## Writing a commit
 
 - A subject line (with a 72-character counter) and an optional body.
-- If your team uses [Conventional Commits](https://www.conventionalcommits.org), a type and scope picker appears. It's hidden if that setting is off. History will still detect and show commit types either way.
-- Add co-authors from a picker of recently used authors; this adds proper `Co-authored-by:` trailers.
+- If your team uses [Conventional Commits](https://www.conventionalcommits.org), a type and scope picker appears. With that setting off the picker is hidden. History shows commit types either way.
+- Add co-authors from a picker of recently used authors: this adds `Co-authored-by:` trailers.
 - **Amend** prefills the previous commit's message, to edit and replace it.
 - After **Squash into current** (see [Branches](Branches#merging-and-rebasing)), the message starts out listing the squashed commits, ready to edit.
 - **Allow empty** lets you commit with nothing staged (for marker commits).
@@ -16,21 +16,21 @@ Press **⌘/Ctrl+Enter** to commit from the message field.
 
 ## Commit and push
 
-The Commit button is a split button: the dropdown next to it offers **Commit and push** as a single step, plus **Undo last commit**.
+The Commit button is a split button. Its dropdown has **Commit and push**, as one step, and **Undo last commit**.
 
-If the commit you're undoing has already been pushed, the confirmation is explicit that this rewrites published history.
+If the commit being undone is already pushed, the confirmation says that this rewrites published history.
 
 ## If your identity isn't set
 
-If your name or email aren't configured, an inline prompt appears to set them before committing, for this repository only or globally. See **[Settings & Preferences](Settings-and-Preferences)**.
+If your name or email isn't set, a prompt in the composer sets them before committing, for this repository only or globally. See **[Settings & Preferences](Settings-and-Preferences)**.
 
 ## Validation
 
-The Commit button is disabled (not silently ignored) when the message is empty or nothing is staged. Amending is the exception, since it needs no new staged changes.
+The Commit button is disabled when the message is empty or nothing is staged. Amending is the exception: it needs no new staged changes.
 
 ## Looking at a commit afterward
 
-Opening a commit (from History or elsewhere) shows its signature status, parent commit(s), co-authors, and its changed files with an inline diff, along with **Branch here**, **Cherry-pick**, and **Revert** actions.
+Opening a commit, from History or anywhere else, shows its signature status, parents, co-authors and changed files, each with its diff, and the commit's actions, such as **Branch here**, **Cherry-pick** and **Revert**.
 
 ## Staged changes report
 
