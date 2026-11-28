@@ -8,6 +8,12 @@ This wiki is a user manual — it explains what each part of the app does and ho
 
 - **[Getting Started](Getting-Started)** — opening, cloning, and initializing repositories
 
+## Understanding your agents
+
+- **[Understanding Your Agents](Understanding-Your-Agents)** — following what coding agents do, from the worktree each starts in to the change you merge
+- **[Reading Through a Change](Reading-Through-a-Change)** — reading a branch or worktree file by file before it's merged
+- **[Explore](Explore)** — a map of the code, and of a change
+
 ## Everyday work
 
 - **[Changes & Staging](Changes-and-Staging)** — reviewing and staging changes
@@ -32,7 +38,6 @@ This wiki is a user manual — it explains what each part of the app does and ho
 
 ## Insights and output
 
-- **[Explore](Explore)** — a map of the code, and of a change
 - **[Activity & Repository Health](Activity-and-Repository-Health)** — repository stats and maintenance
 - **[Changelog Generator](Changelog-Generator)** — the Releases tab: the next release's checks and steps, and turning commits into a changelog
 
