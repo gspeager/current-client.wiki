@@ -9,7 +9,7 @@ Each section folds from its header, and starts closed while it has nothing in it
 - The **Stash** button is disabled when your working tree is already clean, with nothing to stash.
 - Add an optional message, and choose whether to include untracked files.
 - **Keep staged changes** stashes only what isn't staged, leaving your staged changes in place.
-- To stash just some files, select them in Changes, across Staged and Unstaged if you like, and choose **Stash** from the right-click menu. Only those files go into the stash; anything else you've staged stays staged.
+- To stash only some files, select them in Changes, across Staged and Unstaged if you like, and choose **Stash** from the right-click menu. Only those files go into the stash; anything else you've staged stays staged.
 - **Show changes** on a stash opens a full-height sheet listing the files it changed, with the first one's diff already open, untracked files it saved included.
 - Each stash entry can be **Applied** (kept in the stash list), **Popped** (applied and removed), or **Dropped** (removed without applying, which asks for confirmation first).
 

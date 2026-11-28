@@ -1,6 +1,6 @@
 # Explore
 
-Explore draws the repository from its own data in four modes: Code, a map of every file; Changes, what differs; Structure, what uses what; Timeline, when and where it changed. Nothing leaves this computer.
+Explore draws the repository from its own data in four modes: Code, a map of every file; Changes, what differs; Structure, what uses what; Timeline, when and where it changed. Nothing leaves this computer. It works on any repository; the [agents guide](Understanding-Your-Agents) uses it to see where work went.
 
 ## Code
 
@@ -27,27 +27,40 @@ Each tile has its status as a letter on a small square: **A** added, **M** modif
 
 **Structure** shows the code as cards to go into, from the whole repository down to a file. A line goes from a card to what it uses. What uses the folder is on the left, and what it uses outside is on the right.
 
+**Reading it**
+
 - **Click a card** to go into it. The path at the top goes back up. A folder that holds only one folder isn't a step.
 - **Point at a card** to dim what it doesn't touch.
-- **A busy folder** shows its 14 most connected cards and lists the rest, and draws its 20 main links. Cards with no line to them are under **Not linked**. **All links** draws every one. What most cards share is said in words.
 - **A file** ends at its latest commits, with **History** and **Blame**, and **Diff** when it's changed.
 - **Compare** with uncommitted changes, a branch's base, a release or any other point: each card says how many of its files changed, new and removed folders and files are marked, and a link that's new has a **+** and one that's gone a **−** and dashes.
+- **By keyboard:** Tab to the cards, move with the arrow keys, Enter to go in, and Escape or Backspace to go up.
 
-Links are read from imports in Go, TypeScript and JavaScript (`tsconfig` paths and workspace packages included) and Python, and from type names in C# and Swift, where a few links are missed or wrong. The line at the bottom says which languages were read. Tests, generated files and lockfiles are left out. In a partial clone only uncommitted changes can be compared, since another point's files would be fetched, and a sparse partial clone can't be read at all.
+**Limits**
 
-By keyboard: Tab to the cards, move with the arrow keys, Enter to go in, and Escape or Backspace to go up.
+- **A busy folder** shows its 14 most connected cards and lists the rest, and draws its 20 main links. Cards with no line to them are under **Not linked**. **All links** draws every one. What most cards share is said in words.
+- **Links** are read from imports in Go, TypeScript and JavaScript (`tsconfig` paths and workspace packages included) and Python, and from type names in C# and Swift, where a few links are missed or wrong. The line at the bottom says which languages were read.
+- Tests, generated files and lockfiles are left out.
+- In a partial clone only uncommitted changes can be compared, since another point's files would be fetched. A sparse partial clone can't be read at all.
 
 ## Timeline
 
 **Timeline** shows when and where the code changed, folder by folder: what agents did this afternoon, or a branch since it began.
 
-- **A lane is a folder** the range changed, in the same color as on the map. The first ten have a lane each, and the rest share **Other folders**. A folder's name opens it, so its own folders become the lanes.
-- **A bubble is one commit's lines in one folder**, larger with more lines. A very large commit is drawn at the largest size, so the rest stay visible. The row above counts the commits, and your tags are marked along the top.
+**Reading it**
+
+- **A lane is a folder** the range changed, in the same color as on the map. A folder's name opens it, so its own folders become the lanes.
+- **A bubble is one commit's lines in one folder**, larger with more lines. The row above counts the commits, and your tags are marked along the top.
 - **The range** is **Today**, **This week** (from Monday), a branch since its base, since a release, since another point, or uncommitted changes alone. Today and This week are only in Timeline, and choosing one doesn't change what the other modes compare.
 - **Uncommitted changes** are dashed circles at the **now** line, when the range reaches the code you have checked out. With nothing committed in the range, the axis is the day up to now.
-- **A long stretch without commits** is left out of the axis and labelled, such as **12 days without commits**, so the rest has room. The dates stay in view, and **More below** says when there are more lanes than fit.
 - **Point at a bubble**, or move with the arrow keys (left and right by commit, up and down by folder), for its subject, hash, time, lines and folders. Click it, or press Enter, to open the commit in History. An uncommitted bubble opens its largest file in Changes.
-- A merge on your branch counts what it brought in. At most the latest 5,000 commits are drawn.
+
+**Limits**
+
+- **Ten lanes.** The first ten folders have a lane each, and the rest share **Other folders**. **More below** says when there are more lanes than fit.
+- **A very large commit** is drawn at the largest size, so the rest stay visible.
+- **A long stretch without commits** is left out of the axis and labelled, such as **12 days without commits**, so the rest has room. The dates stay in view.
+- **A merge** on your branch counts what it brought in.
+- At most the latest 5,000 commits are drawn.
 
 ## Save as image
 

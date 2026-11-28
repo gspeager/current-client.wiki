@@ -7,7 +7,7 @@ Write a commit message, choose its type, and commit or commit and push, from the
 - A subject line (with a 72-character counter) and an optional body.
 - If your team uses [Conventional Commits](https://www.conventionalcommits.org), a type and scope picker appears. It's hidden if that setting is off. History will still detect and show commit types either way.
 - Add co-authors from a picker of recently used authors; this adds proper `Co-authored-by:` trailers.
-- **Amend** prefills the previous commit's message so you can edit and replace it.
+- **Amend** prefills the previous commit's message, to edit and replace it.
 - After **Squash into current** (see [Branches](Branches#merging-and-rebasing)), the message starts out listing the squashed commits, ready to edit.
 - **Allow empty** lets you commit with nothing staged (for marker commits).
 - **Sign** signs the commit with GPG; its default comes from your Git configuration.
@@ -22,7 +22,7 @@ If the commit you're undoing has already been pushed, the confirmation is explic
 
 ## If your identity isn't set
 
-If your name or email aren't configured, an inline prompt appears so you can set them before committing, for this repository only or globally. See **[Settings & Preferences](Settings-and-Preferences)**.
+If your name or email aren't configured, an inline prompt appears to set them before committing, for this repository only or globally. See **[Settings & Preferences](Settings-and-Preferences)**.
 
 ## Validation
 

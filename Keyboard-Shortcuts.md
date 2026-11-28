@@ -1,6 +1,6 @@
 # Keyboard Shortcuts
 
-Every shortcut in one place, and the actions you can reach from anywhere in the app.
+Every shortcut in one place, and the actions reachable from anywhere in the app.
 
 ## Keys
 
@@ -34,7 +34,7 @@ Every shortcut in one place, and the actions you can reach from anywhere in the 
 | <kbd>Shift-click</kbd> | <kbd>Shift-click</kbd> | On the Pull button, pull with rebase |
 | <kbd>Shift-click</kbd> | <kbd>Shift-click</kbd> | In the file list, select a range of files, across Staged and Unstaged |
 | <kbd>⌘-click</kbd> or <kbd>Ctrl-click</kbd> | <kbd>Ctrl-click</kbd> | In the file list, add or remove one file. On macOS, Ctrl-click selects here rather than opening the right-click menu |
-| <kbd>Click</kbd> <kbd>Shift-click</kbd> | <kbd>Click</kbd> <kbd>Shift-click</kbd> | On a diff line number, select a changed line or a range of lines, to stage, unstage or discard just those |
+| <kbd>Click</kbd> <kbd>Shift-click</kbd> | <kbd>Click</kbd> <kbd>Shift-click</kbd> | On a diff line number, select a changed line or a range of lines, to stage, unstage or discard only those |
 
 ## Quick actions
 
@@ -50,4 +50,4 @@ Reachable from Go to anything, the Toolbox at the bottom of the sidebar, or its 
 
 ## Terminal
 
-**Ctrl+\`** opens the terminal panel and puts the focus in it. Pressed inside the panel, it hides the panel and returns you to where you were. While the terminal has the focus, every other key goes to the shell, except **Ctrl+Shift+C** and **Ctrl+Shift+V**, which copy and paste.
+<kbd>Ctrl+\`</kbd> (<kbd>⌃\`</kbd> on macOS) opens the terminal panel and puts the focus in it. Pressed inside the panel, it hides the panel and returns you to where you were. While the terminal has the focus, every other key goes to the shell, except <kbd>Ctrl+Shift+C</kbd> and <kbd>Ctrl+Shift+V</kbd> (<kbd>⌃⇧C</kbd> and <kbd>⌃⇧V</kbd> on macOS), which copy and paste.

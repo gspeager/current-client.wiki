@@ -25,7 +25,7 @@ When the repository has a `CODEOWNERS` file (in `.github/`, `.gitlab/`, `docs/` 
 Right-click a file, or use its **More actions** button:
 
 - Stage / unstage
-- Stash (just this file)
+- Stash (this file only)
 - Copy path
 - View file history
 - View blame (tracked files only; see [Blame & Bisect](Blame-and-Bisect))
@@ -39,7 +39,7 @@ To stage only some of a hunk's lines, click their line numbers in the diff, then
 
 ## Stashing some files
 
-Right-click a file, or a selection of files across Staged and Unstaged, and choose **Stash** to shelve just those, leaving everything else as it is. Other staged files stay staged and out of the stash. See [Stashes & Tags](Stashes-and-Tags).
+Right-click a file, or a selection of files across Staged and Unstaged, and choose **Stash** to shelve only those, leaving everything else as it is. Other staged files stay staged and out of the stash. See [Stashes & Tags](Stashes-and-Tags).
 
 ## Discarding changes
 
@@ -52,7 +52,7 @@ Discarding is destructive and always asks for confirmation first.
 
 ## Exporting patches
 
-You can export the whole working tree, or just a selection of files, as a patch file, to share a change without committing or pushing it.
+**Export patch** saves the working tree, or a selection of files, as a patch file. It shares a change without committing or pushing it.
 
 ## Staying in sync
 

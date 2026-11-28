@@ -34,10 +34,22 @@ Each tab remembers its own state: the active view, the selected file or commit, 
 
 ## The main layout
 
-- **Header bar**: repository tabs and the branch switcher, then **Fetch**, **Pull** and **Push**, each with a menu of its other forms, then Go to anything, Settings and your identity badge. Clicking the repository's name drops a list of recent repositories to switch to, with **Open another…** for the rest; clicking the branch drops the branch list.
-- **Sidebar** (left, collapsible): the HEAD commit as a card at the top (click it to open the commit), one row for your branch's pull request under it (its summary when it has one; otherwise **Create…** or **Push to create** on a branch with commits beyond the default branch), then Branches, Stash, Tags, Remotes, Worktrees and Submodules (when the repository has any). Every section folds from its header and keeps its count and add button while closed; an empty section starts closed, and what you open or close is remembered per repository. At the bottom, the **Toolbox** holds **Open in** (Terminal, your file manager, your editor, and the host when the repository has one) and **Tools** (Undo, Reflog, Bisect, Apply patch, Hooks, and Maintenance); it starts open and folds like the other sections. Collapsed, the sidebar is a rail of the same sections and actions in the same order, with the Toolbox's at the bottom.
-- **Main area**: the tabs **Changes** (with the count of changed files), **History**, **Pull requests** or **Merge requests** when host integration is on, then a divider, then **Activity** and **Releases**. A repository opens on Changes.
-- **Status bar** (bottom): current branch, when the repository was last fetched, the host line when integration is on, the repository's name (hover for its path, click to copy it), and Git/app version.
+- **Header bar**: the repository, its branch, and the sync buttons.
+  - Repository tabs and the branch switcher come first. Clicking the repository's name drops a list of recent repositories to switch to, with **Open another…** for the rest. Clicking the branch drops the branch list.
+  - **Fetch**, **Pull** and **Push** each have a menu of their other forms.
+  - Go to anything, Settings and your identity badge are at the end.
+- **Sidebar** (left, collapsible): HEAD, your branch's pull request, and a section for each kind of ref.
+  - The HEAD commit is a card at the top. Click it to open the commit.
+  - Under it is one row for your branch's pull request: its summary when it has one, otherwise **Create…** or **Push to create** on a branch with commits beyond the default branch.
+  - Then Branches, Stash, Tags, Remotes, Worktrees and Submodules (when the repository has any). Every section folds from its header and keeps its count and add button while closed. An empty section starts closed, and what you open or close is remembered per repository.
+  - At the bottom, the **Toolbox** holds **Open in** (Terminal, your file manager, your editor, and the host when the repository has one) and **Tools** (Undo, Reflog, Bisect, Apply patch, Hooks, and Maintenance). It starts open and folds like the other sections.
+  - Collapsed, the sidebar is a rail of the same sections and actions in the same order, with the Toolbox's at the bottom.
+- **Main area**: one tab for each view.
+  - **Changes** (with the count of changed files), **History**, **Pull requests** or **Merge requests** when host integration is on, then a divider, then **Activity** and **Releases**.
+  - A repository opens on Changes.
+- **Status bar** (bottom): where the repository stands.
+  - The current branch, when the repository was last fetched, and the host line when integration is on.
+  - The repository's name (hover for its path, click to copy it), and the Git and app versions.
 
 Every row in the sidebar (branches, stashes, tags, remotes, worktrees, submodules) has a right-click menu with all of its actions, including the ones its buttons show when you rest on it.
 
@@ -58,6 +70,7 @@ Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the rel
 
 ## Where next
 
+- [Understanding Your Agents](Understanding-Your-Agents), to follow what coding agents do to a repository.
 - [Changes & Staging](Changes-and-Staging) and [Committing Changes](Committing-Changes) for the first commit.
 - [Worktree Board & Tasks](Worktree-Board-and-Tasks) for the terminal panel and running the project's commands.
 - [Branches](Branches#stacked-branches) for stacked branches.

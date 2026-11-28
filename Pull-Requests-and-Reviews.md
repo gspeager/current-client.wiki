@@ -23,7 +23,18 @@ While integration is on for a repository, a tab named **Pull requests** (**Merge
 Select one to see its author, branches, each reviewer by state, checks, conflicts and labels, and:
 
 - **Check out locally** fetches the pull request's commits from the remote, with Git's own credentials, and creates a local branch named after its source branch (`owner/branch` for one from a fork). From there the diff, history and blame views work as usual. A branch of that name that already exists is checked out as it is.
-- **Merge…** merges it on the host without leaving the app. The details' facts are what the last refresh knows about merging it, one row each with an icon for passed, needs attention or unknown: checks, where its reviews stand (everyone involved: who requested changes, who approved, who it is still waiting on and who commented), unresolved threads, conflicts, how many commits it is behind its target as of your last fetch, and whether the target branch is protected. The highlighted button follows from them: **Review…** when your review is asked for, **Merge…** once nothing stands in the way, and none otherwise. Anything the app doesn't know is said to be unknown rather than guessed; a GitHub pull request's conflicts, for instance, aren't in the list the refresh reads. The dialog asks the host once how it merges, offers the methods it allows (merge commit, squash, rebase) and, on GitLab, whether to delete the source branch, then merges with the commit the refresh saw, so a pull request that gained commits since is refused rather than merged blind. If the host refuses, you see its reason in plain words. Afterwards the pull request leaves the list, and when one of your local branches tracks it, **Clean up merged branches** opens with that branch. Needs write access (GitLab `api` scope; GitHub write access to pull requests).
+- **Merge…** merges it on the host without leaving the app. Needs write access (GitLab `api` scope; GitHub write access to pull requests).
+  - **What the details say.** The details' facts are what the last refresh knows about merging it, one row each with an icon for passed, needs attention or unknown:
+    - checks
+    - where its reviews stand, for everyone involved: who requested changes, who approved, who it is still waiting on and who commented
+    - unresolved threads
+    - conflicts
+    - how many commits it is behind its target as of your last fetch
+    - whether the target branch is protected
+
+    Anything the app doesn't know is said to be unknown rather than guessed. A GitHub pull request's conflicts, for instance, aren't in the list the refresh reads.
+  - **Which button is highlighted.** It follows from the facts: **Review…** when your review is asked for, **Merge…** once nothing stands in the way, and none otherwise.
+  - **What the dialog does.** It asks the host once how it merges, and offers the methods it allows (merge commit, squash, rebase) and, on GitLab, whether to delete the source branch. It merges with the commit the refresh saw, so a pull request that gained commits since is refused rather than merged blind. If the host refuses, you see its reason in plain words. Afterwards the pull request leaves the list, and when one of your local branches tracks it, **Clean up merged branches** opens with that branch.
 - **Open on gitlab.com** (or whichever host) opens it in your browser.
 
 ### Overview, Checks, Threads, Files and Commits

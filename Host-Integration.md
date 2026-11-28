@@ -10,14 +10,14 @@ When you open a repository whose remote is on a supported host, Current Client a
 
 > Turn on GitLab integration? Turns on GitLab integration for gitlab.example.com. Current Client calls its API when you open merge requests or refresh, and at no other time. Nothing is sent until then.
 
-**Enable** turns it on. **Not now** is remembered for that host; you can turn it on later in Settings. Showing the prompt makes no request: the host is read from the remote's address. While it is off, the **Pull requests** (or **Merge requests**) and **Issues** tabs show dimmed with **off** after the name, and hovering one names the host; clicking one opens Settings → Integrations. Nothing is asked of the host until you turn it on. A host your organization has locked off in `policy.json` shows no tabs at all.
+**Enable** turns it on. **Not now** is remembered for that host; turn it on later in Settings. Showing the prompt makes no request: the host is read from the remote's address. While it is off, the **Pull requests** (or **Merge requests**) and **Issues** tabs show dimmed with **off** after the name, and hovering one names the host; clicking one opens Settings → Integrations. Nothing is asked of the host until you turn it on. A host your organization has locked off in `policy.json` shows no tabs at all.
 
 ## Settings → Integrations
 
 Every host found in the open repository's remotes is listed, with any you added by hand (**Add host…**). For each:
 
 - **The switch.** Off by default. While it is on, the host's API may be contacted when you open pull requests or refresh. Turning it off clears everything fetched from the host.
-- **Provider.** GitHub or GitLab. github.com and gitlab.com are recognized; for your own server the type is guessed from its name and you can correct it. Links to the host follow this choice.
+- **Provider.** GitHub or GitLab. github.com and gitlab.com are recognized; for your own server the type is guessed from its name and can be corrected. Links to the host follow this choice.
 - **API address.** Derived from the provider (`https://<host>/api/v4` for GitLab, `https://api.github.com` for github.com, `https://<host>/api/v3` for GitHub Enterprise Server) and editable for unusual installs, such as a custom port or GitLab served under a path.
 - **Credential.** With no token saved, Current Client asks Git's own credential helper for the host, so if Git Credential Manager already signs you in, there is nothing to set up. **Set token…** saves a personal access token with Git's credential helper (your keychain, Git Credential Manager, `store`…); Current Client never stores it itself. Read-only scope is enough for reading: GitLab `read_api`, or GitHub read access to pull requests, checks, contents and issues. Writing (creating, reviewing and merging pull requests, writing to issues) needs GitLab `api` or GitHub write access. **Remove token** hands it back to the helper to delete.
 - **Test connection.** Asks the host who the token belongs to, through the same rules as every other request. It is the only thing on this page that contacts the host, and only while the switch is on.
@@ -35,11 +35,16 @@ Rest the pointer on a pull request marker, a CI icon or a `#123` reference in a 
 
 ## Protected branches
 
-When you push, force-push, push a branch for the first time or delete a branch on the remote, and the host protects that branch, the app asks first and says what the host forbids: direct pushes, pushes except by some roles, force-pushes, or deleting it. A wildcard rule such as `release/*` is named with the branch. You can still go ahead; the host has the last word, as it does today. The rules come from the last refresh, so nothing is asked at push time, and without them the push simply runs. On GitLab the rules are visible to Maintainers; with a lesser role there is no warning and no error.
+When you push, force-push, push a branch for the first time or delete a branch on the remote, and the host protects that branch, the app asks first and says what the host forbids.
+
+- **What it names:** direct pushes, pushes except by some roles, force-pushes, or deleting the branch. A wildcard rule such as `release/*` is named with the branch.
+- **Going ahead** is still allowed. The host has the last word, as it does today.
+- **The rules come from the last refresh**, so nothing is asked at push time. Without them the push runs.
+- **On GitLab** the rules are visible to Maintainers. With a lesser role there is no warning and no error.
 
 ## The host indicator
 
-While integration is on for the current repository, the status bar names the API host actually contacted (`api.github.com`, not just `github.com`) with a dot that fills while a request is in flight. Rest on it for when it is contacted, the request budget it last reported ("42 of 60 requests left", with the reset time once it is spent), and when it was last asked: "no requests yet" or "last request 2m ago". Clicking it opens Settings.
+While integration is on for the current repository, the status bar names the API host actually contacted (`api.github.com`, not only `github.com`) with a dot that fills while a request is in flight. Rest on it for when it is contacted, the request budget it last reported ("42 of 60 requests left", with the reset time once it is spent), and when it was last asked: "no requests yet" or "last request 2m ago". Clicking it opens Settings.
 
 ## What is contacted, and when
 

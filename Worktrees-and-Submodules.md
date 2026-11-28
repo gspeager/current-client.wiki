@@ -7,9 +7,9 @@ A worktree is a second folder with its own branch checked out, sharing one repos
 A worktree lets you work on several branches at once, such as a fix on `main` while a feature is half done, without stashing or switching.
 
 - The **Worktrees** section lists the repository's worktrees and the branch each has checked out.
-- **Add worktree** checks out an existing branch, or a new one you name, in a new folder. The folder goes next to your repository by default, named after the repository and the branch; you can choose a different parent folder.
+- **Add worktree** checks out an existing branch, or a new one you name, in a new folder. The folder goes next to your repository by default, named after the repository and the branch; a different parent folder can be chosen.
 - **Open** opens a worktree as its own repository tab.
-- **Remove** deletes a worktree's folder, after confirming. Its commits and branches stay in the repository. If the folder is already gone, the worktree is simply forgotten.
+- **Remove** deletes a worktree's folder, after confirming. Its commits and branches stay in the repository. If the folder is already gone, the worktree is forgotten.
 
 A branch checked out in one worktree can't be checked out in another. The branch list marks those branches, and trying to check one out says it's checked out in another worktree.
 

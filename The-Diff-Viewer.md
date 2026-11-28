@@ -6,7 +6,7 @@ The same diff viewer shows up throughout the app: in Changes, commit details, Hi
 
 - Switch between **side-by-side** and **unified** view.
 - **Wrap lines**, in the diff header's **View** menu, turns line wrapping off, so each line stays on one row. Side by side, each half then has its own scroll bars, and scrolling one side scrolls the other to match; unified, the diff scrolls sideways. The choice is remembered everywhere in the app.
-- Changed lines are highlighted down to the word level, not just the whole line, so you can see exactly what changed.
+- Changed words are highlighted within the line.
 - Code gets syntax highlighting.
 - Long stretches of unchanged lines collapse. Click to expand them.
 - Press **Alt+↑** / **Alt+↓** to jump between changed hunks without scrolling manually.
@@ -17,11 +17,11 @@ Where staging applies (Changes), each hunk has its own **Stage**, **Unstage**, a
 
 ## Staging single lines
 
-Click the line number of a changed line to select it; Shift-click another to select every changed line in between. The hunk's buttons then act on just those lines: **Stage 2 lines**, **Unstage 1 line**, and so on. Discarding selected lines is available for unstaged changes.
+Click the line number of a changed line to select it; Shift-click another to select every changed line in between. The hunk's buttons then act on only those lines: **Stage 2 lines**, **Unstage 1 line**, and so on. Discarding selected lines is available for unstaged changes.
 
 ## Special cases
 
-- **Whitespace**: **Ignore whitespace**, in the same **View** menu, hides whitespace-only changes. You can set the default for this in Settings.
+- **Whitespace**: **Ignore whitespace**, in the same **View** menu, hides whitespace-only changes. The default is in Settings.
 - **Images**: PNG, JPEG, GIF, WebP, BMP, ICO, AVIF, and SVG files are shown as images: side by side, with a swipe slider, or as an onion skin that fades one over the other. SVG files can switch between the image and their text diff.
 - **Other binary files**: shown as a placeholder rather than an attempted (and meaningless) text diff.
 - **Submodules**: a changed submodule lists the commits it moved between, instead of two commit hashes. See [Worktrees & Submodules](Worktrees-and-Submodules).
@@ -36,6 +36,6 @@ Any diff can be opened in your configured external diff tool instead, if you pre
 
 A lockfile diff can run to thousands of lines. For `package.json`, `package-lock.json`, `npm-shrinkwrap.json`, `go.mod`, `go.sum`, `Cargo.toml`, `Cargo.lock`, `pyproject.toml` and `requirements*.txt`, the diff opens on a **Summary** of the packages bumped, added and removed, with their versions. **Raw diff** shows the lines as usual, including to stage them by hunk. A file that can't be read as its format just shows the raw diff.
 
-A pull request's **Files** tab shows the same summary under the file once the change's head is on your computer, from **Check out locally** or a refresh's conflict forecast. Current Client doesn't fetch it just for this.
+A pull request's **Files** tab shows the same summary under the file once the change's head is on your computer, from **Check out locally** or a refresh's conflict forecast. Current Client doesn't fetch it for this alone.
 
 The summary compares the file's two versions from Git. Nothing is looked up online, so it says what changed, not whether a package is safe: it isn't a vulnerability check.

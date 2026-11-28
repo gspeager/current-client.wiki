@@ -8,7 +8,7 @@ Current Client signs in to remotes the same way Git does. It doesn't have accoun
 
 If you clone, fetch, pull, or push to an HTTPS remote and Git has no saved credentials for it, a **Sign in to remote** form appears with two fields: **Username** and **Password or token**. Fill them in and the operation runs again with them.
 
-- If the remote turns them down, the form comes back so you can try again. A rejected sign-in usually means the host wants an access token rather than your password (see below).
+- If the remote turns them down, the form comes back to try again. A rejected sign-in usually means the host wants an access token rather than your password (see below).
 - **Cancel** stops the operation and shows the original error.
 - Background fetching never asks. It waits until you sync yourself.
 

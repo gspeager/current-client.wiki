@@ -12,11 +12,11 @@ Run each agent in its own [worktree](Worktrees-and-Submodules): a folder with it
 - Start the agent in that folder. **Terminal** on the worktree's column of the board opens a shell there.
 - Name the branch after the task, such as `agent/coupon-codes`. Later the name says what the work was for.
 
-Then open the [Worktree board](Worktree-Board-and-Tasks), from the columns button in Worktrees or Go to anything. It has a column for each worktree: its branch, its changed files and lines, the commits it's ahead of and behind the default branch, and **running** while its terminal has a process running.
+Then open the [worktree board](Worktree-Board-and-Tasks), from the columns button in Worktrees or Go to anything. It has a column for each worktree: its branch, its changed files and lines, the commits it's ahead of and behind the default branch, and **running** while its terminal has a process running.
 
 ## 2. Watch while they work
 
-The board updates every few seconds while it's open, so you can watch every agent from one place.
+The board updates every few seconds while it's open, so one place shows every agent.
 
 - **Collisions.** A file with a warning mark would conflict with another worktree, uncommitted work included. The grid below the columns counts the files for every pair. When two agents are in the same file, stop one of them, or merge one before the other carries on, while the change is still small.
 - **Test results.** In [Tasks](Worktree-Board-and-Tasks#tasks), tick **On board** beside your test command to show its last result in each column. A result belongs to the code it ran on, so when the agent changes a file after the tests ran, it says **out of date**. An agent that says it's finished, beside a result that's out of date, hasn't run the tests on what it handed over.
@@ -38,7 +38,7 @@ Then read file by file. Tick each file once you've read it, and **Next unread** 
 ## 4. Send it back, and read only what's new
 
 - **Copy review notes** copies every note as text, each with its file and line. Paste them to the agent as its next instructions.
-- When the agent has made its changes, **Since last read** shows only what's new to you: files you haven't read, and files that changed again, marked **again**, with just the lines that changed since you read them. A rebase or a merge of the default branch doesn't make what you've read new again.
+- When the agent has made its changes, **Since last read** shows only what's new to you: files you haven't read, and files that changed again, marked **again**, with only the lines that changed since you read them. A rebase or a merge of the default branch doesn't make what you've read new again.
 - A note whose line changed is marked **Outdated**, with the line as it was. Check each one: the agent either fixed what the note was about or wrote over it.
 - When you create a pull request in the app, its form lists your notes, and **Add to description** puts the ones you choose in it.
 
@@ -62,7 +62,7 @@ What you see here shows where your instructions to an agent were missing somethi
 - **Structure shows links you didn't want.** Put the boundary in the instructions, such as "the frontend doesn't import from the server code".
 - **Worktrees keep colliding on the same files.** The tasks overlap. Split them by folder, or run them one after another.
 - **A long Read through.** Smaller tasks make shorter changes, and a short change gets read properly.
-- **Ask agents to commit after each step.** Rewritten along the way only reads commits, and Timeline only adds what's uncommitted now. A commit per step shows how the agent got there, not just where it ended.
+- **Ask agents to commit after each step.** Rewritten along the way only reads commits, and Timeline only adds what's uncommitted now. A commit per step shows how the agent got there, not only where it ended.
 
 ## What it doesn't do
 

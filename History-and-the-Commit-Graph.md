@@ -33,7 +33,7 @@ The same filters can be typed in the search box, beside the words you search for
 
 `since:` and `until:` also take anything Git understands, such as `since:"2 weeks ago"`. Filters you type show in the Filters menu and its count, and what you choose in the menu appears in the box, so the two always agree. Any other word is searched in subjects, authors and hashes, a word with an unknown key such as `path:src` included. When nothing matches, the list says so, with **Clear** to empty the box, and the toolbar stays so the filters can be changed.
 
-You can also copy the currently visible graph as ASCII text.
+The visible graph can also be copied as ASCII text.
 
 **Save as image** in the toolbar saves the graph as a PNG or an SVG, in the theme it's shown in, headed with the repository's name, what the list is filtered to and the date. Save the rows on screen, or up to 500 from the top of the list. Clear **People's names and initials** to leave them out, along with an author filter or a search in the heading. The SVG holds its fonts, so it looks the same on a computer without Current Client. The file goes where you choose and nowhere else.
 

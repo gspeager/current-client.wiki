@@ -24,4 +24,4 @@ Once every conflicted file is resolved, **Continue merge** in the composer becom
 
 ## Backing out
 
-If you'd rather not go through with the operation, **Abort** returns the repository to exactly the state it was in before the operation started. Because this discards the in-progress merge/rebase entirely, it always asks for confirmation.
+If you'd rather not go through with the operation, **Abort** returns the repository to the state it was in before the operation started. Because this discards the in-progress merge/rebase entirely, it always asks for confirmation.

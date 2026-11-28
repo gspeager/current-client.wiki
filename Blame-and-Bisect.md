@@ -21,4 +21,4 @@ Start it from **Bisect** in the Toolbox at the bottom of the sidebar, or from Go
 2. **Testing**: it checks out a candidate commit partway between them. Test your app, then mark it **Good**, **Bad**, or **Skip** (if it can't be tested). Repeat, with an estimate of how many steps are left.
 3. **Done**: it shows the first commit it found to be bad, with an option to view it in History or end the bisect.
 
-You can close the app mid-bisect and resume later; reopening the wizard picks up where you left off.
+Closing the app mid-bisect loses nothing: reopening the wizard picks up where you left off.

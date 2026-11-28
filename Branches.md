@@ -25,7 +25,7 @@ With [host integration](Host-Integration) on, a plain branch can be named after 
 
 ## Merging and rebasing
 
-- "Merge into current" merges the selected branch into whatever branch you're on. When it can, Git simply moves your branch forward (a fast-forward) rather than making a merge commit.
+- "Merge into current" merges the selected branch into whatever branch you're on. When it can, Git moves your branch forward (a fast-forward) rather than making a merge commit.
 - "Merge into current (no fast-forward)" always makes a merge commit, so the history shows where the branch was merged even when a fast-forward was possible.
 - "Squash into current" stages all of the branch's changes as one change, without committing. Commit them yourself; the commit message starts out listing the squashed commits.
 - If the branch is already merged, you'll see **Already up to date. Nothing to merge.**
