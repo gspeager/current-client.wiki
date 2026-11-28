@@ -5,7 +5,7 @@
 ## The code
 
 - **Color is the folder.** The eight largest areas have a color each, named under the map, and the rest are gray. A folder keeps its color whatever else you change.
-- **Brightness is commits** over 30 days, 90 days, a year or all of them, or with **Age**, how recently the file changed. What each step means is under the map, headed with what's shaded, such as **Commits, 90 days** or **Last changed**. Commits are counted under the file's present name, over the last 20,000 at most.
+- **Brightness is commits** over 30 days, 90 days, a year or all of them, or with **Age**, how recently the file changed. What each step means is under the map, headed with what's shaded, such as **Commits in 90 days** or **Last changed**. Commits are counted under the file's present name, over the last 20,000 at most.
 - **A tile** names its file, lines and commits below the map. Click it for the file's history; its context menu has **Blame** too.
 - **A folder's name** opens it to fill the map. The path at the top goes back.
 - **The slider**, **Code at**, steps through your tags, oldest first, to see the code grow. At a release, brightness is off.
