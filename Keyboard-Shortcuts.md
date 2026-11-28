@@ -1,34 +1,44 @@
 # Keyboard Shortcuts
 
-| Shortcut | Action |
-|---|---|
-| **⌘K** / **Ctrl+K** | Open Go to anything (branches, repos, files, commits, tags, every view and action, Settings groups) |
-| **⌘P**, **⇧⌘P** / **Ctrl+P**, **Ctrl+Shift+P** | Also open Go to anything, matching editors. Each of these keys and **⌘K** / **Ctrl+K** closes it again |
-| **⌘⇧F** / **Ctrl+Shift+F** | [Search in files](Search-in-Files) |
-| **?** | List every keyboard shortcut (also **Shortcuts** in the status bar) |
-| **⌘1**–**⌘6** / **Ctrl+1**–**Ctrl+6** | Switch between Changes, History and the other views, in tab order |
-| **F6** / **Shift+F6** | Move to the next or previous pane |
-| **⌘B** / **Ctrl+B** | Collapse or expand the sidebar |
-| **⌘⇧T** / **Ctrl+Shift+T** | Fetch |
-| **⌘⇧L** / **Ctrl+Shift+L** | Pull |
-| **⌘⇧K** / **Ctrl+Shift+K** | Push |
-| **⌘⇧Z** / **Ctrl+Shift+Z** | Undo last operation |
-| **↑** / **↓**, **Home** / **End** (any list) | Move between rows. In History and Changes the row opens as you reach it |
-| **←** / **→** (any list) | Reach the buttons in a row |
-| **⌘/Ctrl+Enter** | Commit (while focused in the commit message field) |
-| **Space** | Toggle stage/unstage for the selected working-tree file, unless a button, menu or other control has focus |
-| **Alt+↑** / **Alt+↓** | Jump to the previous/next diff hunk |
-| **F7** / **Shift+F7** | Jump to the next/previous diff hunk |
-| **S**, **U**, **D** (focus in the diff) | Stage, unstage or discard the current hunk. Discard asks first |
-| **Shift-click** (Push button) | Force-push instead of a normal push |
-| **Shift-click** (Pull button) | Pull with rebase |
-| **Shift+F10** / **Menu key** (branch, file or commit row) | Open the row's actions menu, the same one right-click opens. **↑**/**↓**, **Home** and **End** move through it; **Esc** closes it. |
-| **Shift-click** / **Ctrl/Cmd-click** (file list) | Select a range of files / add or remove one file — across Staged and Unstaged. On macOS, Ctrl-click selects here rather than opening the right-click menu. |
-| **Click** / **Shift-click** (diff line number) | Select a changed line / a range of lines, to stage, unstage, or discard just those |
+Every shortcut in one place, and the actions you can reach from anywhere in the app.
 
-## Always-available quick actions
+## Keys
 
-Reachable from Go to anything, the Toolbox at the bottom of the Nav Pane, or its icon rail when the pane is collapsed:
+| macOS | Windows and Linux | Action |
+|---|---|---|
+| <kbd>⌘K</kbd> | <kbd>Ctrl+K</kbd> | Open Go to anything (branches, repositories, files, commits, tags, every view and action, Settings groups) |
+| <kbd>⌘P</kbd> <kbd>⇧⌘P</kbd> | <kbd>Ctrl+P</kbd> <kbd>Ctrl+Shift+P</kbd> | Also open Go to anything, matching editors. Each of these keys closes it again |
+| <kbd>⌘⇧F</kbd> | <kbd>Ctrl+Shift+F</kbd> | [Search in files](Search-in-Files) |
+| <kbd>?</kbd> | <kbd>?</kbd> | List every keyboard shortcut (also **Shortcuts** in the status bar) |
+| <kbd>⌘1</kbd> to <kbd>⌘6</kbd> | <kbd>Ctrl+1</kbd> to <kbd>Ctrl+6</kbd> | Switch between Changes, History and the other views, in tab order |
+| <kbd>F6</kbd> <kbd>Shift+F6</kbd> | <kbd>F6</kbd> <kbd>Shift+F6</kbd> | Move to the next or previous pane |
+| <kbd>⌘B</kbd> | <kbd>Ctrl+B</kbd> | Collapse or expand the sidebar |
+| <kbd>⌘⇧T</kbd> | <kbd>Ctrl+Shift+T</kbd> | Fetch |
+| <kbd>⌘⇧L</kbd> | <kbd>Ctrl+Shift+L</kbd> | Pull |
+| <kbd>⌘⇧K</kbd> | <kbd>Ctrl+Shift+K</kbd> | Push |
+| <kbd>⌘⇧Z</kbd> | <kbd>Ctrl+Shift+Z</kbd> | Undo last operation |
+| <kbd>↑</kbd> <kbd>↓</kbd> <kbd>Home</kbd> <kbd>End</kbd> | <kbd>↑</kbd> <kbd>↓</kbd> <kbd>Home</kbd> <kbd>End</kbd> | In any list, move between rows. In History and Changes the row opens as you reach it |
+| <kbd>←</kbd> <kbd>→</kbd> | <kbd>←</kbd> <kbd>→</kbd> | In any list, reach the buttons in a row |
+| <kbd>⌘Enter</kbd> | <kbd>Ctrl+Enter</kbd> | Commit, while focused in the commit message field |
+| <kbd>Space</kbd> | <kbd>Space</kbd> | Stage or unstage the selected working-tree file, unless a button, menu or other control has focus |
+| <kbd>Alt+↑</kbd> <kbd>Alt+↓</kbd> | <kbd>Alt+↑</kbd> <kbd>Alt+↓</kbd> | Jump to the previous or next diff hunk |
+| <kbd>F7</kbd> <kbd>Shift+F7</kbd> | <kbd>F7</kbd> <kbd>Shift+F7</kbd> | Jump to the next or previous diff hunk |
+| <kbd>S</kbd> <kbd>U</kbd> <kbd>D</kbd> | <kbd>S</kbd> <kbd>U</kbd> <kbd>D</kbd> | With focus in the diff, stage, unstage or discard the current hunk. Discard asks first |
+| <kbd>Shift+F10</kbd> | <kbd>Shift+F10</kbd> <kbd>Menu</kbd> | On a branch, file or commit row, open the row's actions menu, the same one right-click opens. <kbd>↑</kbd>, <kbd>↓</kbd>, <kbd>Home</kbd> and <kbd>End</kbd> move through it, and <kbd>Esc</kbd> closes it |
+
+## With the mouse
+
+| macOS | Windows and Linux | Action |
+|---|---|---|
+| <kbd>Shift-click</kbd> | <kbd>Shift-click</kbd> | On the Push button, force-push instead of a normal push |
+| <kbd>Shift-click</kbd> | <kbd>Shift-click</kbd> | On the Pull button, pull with rebase |
+| <kbd>Shift-click</kbd> | <kbd>Shift-click</kbd> | In the file list, select a range of files, across Staged and Unstaged |
+| <kbd>⌘-click</kbd> or <kbd>Ctrl-click</kbd> | <kbd>Ctrl-click</kbd> | In the file list, add or remove one file. On macOS, Ctrl-click selects here rather than opening the right-click menu |
+| <kbd>Click</kbd> <kbd>Shift-click</kbd> | <kbd>Click</kbd> <kbd>Shift-click</kbd> | On a diff line number, select a changed line or a range of lines, to stage, unstage or discard just those |
+
+## Quick actions
+
+Reachable from Go to anything, the Toolbox at the bottom of the sidebar, or its icon rail when the sidebar is collapsed:
 
 - Terminal panel
 - Reveal in Finder (macOS), Reveal in File Explorer (Windows) or Open in File Manager (Linux)

@@ -1,8 +1,10 @@
 # Explore
 
-**Explore** draws the code as a map: every file is a tile, sized by its lines and grouped by folder. Everything in it comes from your repository on this computer.
+Explore draws the repository from its own data in four modes: Code, a map of every file; Changes, what differs; Structure, what uses what; Timeline, when and where it changed. Nothing leaves this computer.
 
-## The code
+## Code
+
+**Code** draws every file as a tile, sized by its lines and grouped by folder.
 
 - **Color is the folder.** The eight largest areas have a color each, named under the map, and the rest are gray. A folder keeps its color whatever else you change.
 - **Brightness is commits** over 30 days, 90 days, a year or all of them, or with **Age**, how recently the file changed. What each step means is under the map, headed with what's shaded, such as **Commits in 90 days** or **Last changed**. Commits are counted under the file's present name, over the last 20,000 at most.

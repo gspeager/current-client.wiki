@@ -1,10 +1,10 @@
 # Remotes & Syncing
 
-Current Client never contacts a remote on its own — only when you fetch, pull, or push, or ask it to check for updates in the background (off by default; see below).
+Current Client never contacts a remote on its own, only when you fetch, pull, or push, or ask it to check for updates in the background (off by default; see below).
 
 ## Remotes panel
 
-Listed in the Nav Pane, each remote shows its name and host (or, for a remote on disk, the end of its path) with per-remote **Fetch**, **Edit**, and **Remove** actions. A **Fetch all** button appears once you have two or more remotes.
+Listed in the sidebar, each remote shows its name and host (or, for a remote on disk, the end of its path) with per-remote **Fetch**, **Edit**, and **Remove** actions. A **Fetch all** button appears once you have two or more remotes.
 
 If a remote's URL has a password or token in it, the panel hides it: the row shows the host alone, and its tooltip and **Edit** show `<token>` instead. Fetch, pull and push still use it. To change that URL in **Edit**, replace `<token>` with the sign-in, or remove it to sign in through Git's credential helper (see [Signing In to Remotes](Signing-In-to-Remotes)).
 
@@ -25,7 +25,7 @@ If your branch and its upstream have both gained commits and `pull.rebase` isn't
 
 ## Force push, safely
 
-Force push uses `--force-with-lease`, not a raw force push — if someone else has pushed since your last fetch, it refuses and tells you so, rather than silently overwriting their work. Force-pushing always shows a plain, explicit confirmation describing exactly what it will do.
+Force push uses `--force-with-lease`, not a raw force push: if someone else has pushed since your last fetch, it refuses and tells you so, rather than silently overwriting their work. Force-pushing always shows a plain, explicit confirmation describing exactly what it will do.
 
 Shift-click the header's Push button to force-push directly. It always goes to your branch's configured upstream, even when that branch has a different name from your local one or is on a remote whose name contains a `/`.
 

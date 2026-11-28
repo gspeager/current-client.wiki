@@ -17,7 +17,7 @@ The toolbar has a free-text search (subject, author, or SHA) and a branch select
 **Filters** opens the rest, and shows how many are in effect:
 
 - Time (today, the past 7, 30 or 90 days)
-- Commit type (if you use Conventional Commits) — including a dedicated filter for breaking changes
+- Commit type (if you use Conventional Commits), including a filter for breaking changes
 - Author
 - Until a date
 - Hide merges
@@ -39,24 +39,24 @@ You can also copy the currently visible graph as ASCII text.
 
 ## Acting on a commit
 
-A commit has one list of actions, in the same order wherever you find it — the right-click menu, the row's **More actions** button, and the inspector:
+A commit has one list of actions, in the same order wherever you find it: the right-click menu, the row's **More actions** button, and the inspector.
 
-- Check out — to look at an old version. You're then on a detached `HEAD`: the header and status bar show `HEAD` and the commit until you check out a branch again.
+- Check out, to look at an old version. You're then on a detached `HEAD`: the header and status bar show `HEAD` and the commit until you check out a branch again.
 - Branch here
 - Cherry-pick
 - Revert
-- Reset to here… — opens a dialog that names the three ways (soft, mixed, hard), says what each does to the later commits and your changes, and shows the `git reset` it is the same as. Hard is marked as destructive, since it discards uncommitted changes and any commits after that point.
+- Reset to here… opens a dialog that names the three ways (soft, mixed, hard), says what each does to the later commits and your changes, and shows the `git reset` it is the same as. Hard is marked as destructive, since it discards uncommitted changes and any commits after that point.
 - Export patch…
 - Copy SHA
 - Open on host, when the repository has one
 
 Selecting a commit opens the inspector, a fixed-width pane on the right: author, when it was committed, its parent, how many files changed, the branches it is on, its signature status, and the changed files. The first four actions are buttons there and the rest are under **More**. The author's badge colour is the control next to the name. Clicking a changed file shows its diff in place of the graph, with **History** at the top left to go back; the inspector stays, so you can move between the commit's files there.
 
-**Cherry-pick** and **Revert** also work on merge commits, using the changes the merge brought in — so a merged pull request can be backed out in one step.
+**Cherry-pick** and **Revert** also work on merge commits, using the changes the merge brought in, so a merged pull request can be backed out in one step.
 
-## Links to issues and merge requests
+## Links to issues and pull requests
 
-Issue and merge request references in a commit's subject or body are links: `#123`, `!45` on GitLab hosts, and `group/project#12`. Clicking one opens the page on your Git host in your browser. The links are built from the remote's URL alone, so they work without signing in to anything and make no request until you click. github.com and gitlab.com are recognised by name; a self-hosted server gets GitLab-style links when its name contains "gitlab" or the project is in a nested group, and GitHub-style links otherwise.
+Issue, pull request and merge request references in a commit's subject or body are links: `#123`, `!45` on GitLab hosts, and `group/project#12`. Clicking one opens the page on your Git host in your browser. The links are built from the remote's URL alone, so they work without signing in to anything and make no request until you click. github.com and gitlab.com are recognised by name; a self-hosted server gets GitLab-style links when its name contains "gitlab" or the project is in a nested group, and GitHub-style links otherwise.
 
 ## Staying current
 

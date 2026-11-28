@@ -2,7 +2,7 @@
 
 The **Releases** tab has the release you are finishing at the top, and below it the changelog it will carry: your commit history as a readable changelog, using [Conventional Commits](https://www.conventionalcommits.org) types (`feat`, `fix`, `chore`, and so on) to group entries.
 
-> The changelog part only appears if Conventional Commits is enabled in Settings, and only if your repository's commits actually follow the convention — otherwise you'll see a short guide instead, with a help icon linking to the full Conventional Commits reference. Next release is there either way.
+> The changelog part only appears if Conventional Commits is enabled in Settings, and only if your repository's commits actually follow the convention. Otherwise a short guide shows instead, with a help icon linking to the full Conventional Commits reference. Next release is there either way.
 
 ## Next release
 
@@ -14,10 +14,10 @@ The steps follow, in order: **Tag v1.2…** tags the candidate with an annotated
 
 ## Building a changelog
 
-- Pick a **From** and **To** ref — From defaults to your latest tag.
+- Pick a **From** and **To** ref. From defaults to your latest tag.
 - Quick presets are available for the past 7, 30, or 90 days.
 - **Split by release** groups entries under their respective tags instead of one flat list.
-- Filter by commit type or author, and toggle whether authors and dates are shown.
+- Filter by commit type or author, and turn authors and dates on or off.
 - Switch between a rendered preview and the raw Markdown.
 
 ## Exporting

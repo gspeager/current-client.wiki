@@ -1,12 +1,14 @@
 **[Home](Home)**
 
-**Getting started**
+**Start here**
 - [Getting Started](Getting-Started)
 
-**Understanding your agents**
+**Agents**
 - [Understanding Your Agents](Understanding-Your-Agents)
 - [Reading Through a Change](Reading-Through-a-Change)
 - [Explore](Explore)
+- [Worktree Board & Tasks](Worktree-Board-and-Tasks)
+- [Conflict Grid](Conflict-Grid)
 
 **Everyday work**
 - [Inbox](Inbox)
@@ -28,11 +30,15 @@
 - [Resolving Conflicts](Resolving-Conflicts)
 - [Undo & Recovering Work](Undo-and-Recovering-Work)
 
+**Your Git host**
+- [Host Integration](Host-Integration)
+- [Pull Requests & Reviews](Pull-Requests-and-Reviews)
+- [Issues & Jira](Issues-and-Jira)
+
 **Insights**
 - [Activity & Repository Health](Activity-and-Repository-Health)
 - [Changelog Generator](Changelog-Generator)
 
 **Configuration**
 - [Settings & Preferences](Settings-and-Preferences)
-- [Host Integration](Host-Integration)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)

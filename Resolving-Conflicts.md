@@ -1,8 +1,10 @@
 # Resolving Conflicts
 
-Whenever a merge, rebase, cherry-pick, revert, or `git am` leaves conflicts, the app switches into that mode — you don't need to go looking for it:
+When a merge, rebase, cherry-pick or revert stops on a conflict, the app shows what stopped, which files conflict, and each side by branch name.
 
-- A banner across the top says what is happening ("Merging feature into main"), how many files are still conflicted, and lists them as clickable chips — clicking one opens it in Changes. **Abort** is there too.
+The same happens when `git am` stops on one. While the operation is unfinished:
+
+- A banner across the top says what is happening ("Merging feature into main"), how many files are still conflicted, and lists them as chips. Clicking one opens it in Changes. **Abort** is there too.
 - The repository chip in the header and the checked-out branch in the sidebar read **merging** (or rebasing, cherry-picking, reverting); the branch coming in reads **incoming**.
 - The Changes tab counts the conflicted files.
 - The commit composer becomes the **merge commit**: its message is the one Git prepared, and its button is **Continue merge**. It stays disabled, saying how many files are still conflicted, until every file is resolved.

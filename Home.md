@@ -1,48 +1,56 @@
 # Current Client
 
-Current Client is a desktop Git client. It runs entirely on your machine, works with any Git host (GitHub, GitLab, Bitbucket, self-hosted servers, or no host at all), and only talks to the network when you explicitly fetch, pull, push, or clone.
+Current Client is a desktop Git client. It runs entirely on your machine, works with any Git host (GitHub, GitLab, Bitbucket, self-hosted servers, or no host at all), and only talks to the network when you fetch, pull, push or clone, or turn on a host's integration.
 
-This wiki is a user manual — it explains what each part of the app does and how to use it. It isn't a developer reference.
+This wiki is a user manual. It explains what each part of the app does and how to use it. It isn't a developer reference.
 
-## Getting started
+## Start here
 
-- **[Getting Started](Getting-Started)** — opening, cloning, and initializing repositories
+- **[Getting Started](Getting-Started)**: installing, opening a repository, the window and Go to anything
 
-## Understanding your agents
+## Agents
 
-- **[Understanding Your Agents](Understanding-Your-Agents)** — following what coding agents do, from the worktree each starts in to the change you merge
-- **[Reading Through a Change](Reading-Through-a-Change)** — reading a branch or worktree file by file before it's merged
-- **[Explore](Explore)** — a map of the code, and of a change
+- **[Understanding Your Agents](Understanding-Your-Agents)**: following what coding agents do, from the worktree each starts in to the change you merge
+- **[Reading Through a Change](Reading-Through-a-Change)**: reading a branch or worktree file by file before it's merged
+- **[Explore](Explore)**: a map of the code, of a change, of its structure and of when it changed
+- **[Worktree Board & Tasks](Worktree-Board-and-Tasks)**: every worktree side by side, and test results tied to the code they ran on
+- **[Conflict Grid](Conflict-Grid)**: which branches would conflict with which, before any merge
 
 ## Everyday work
 
-- **[Changes & Staging](Changes-and-Staging)** — reviewing and staging changes
-- **[The Diff Viewer](The-Diff-Viewer)** — reading and acting on diffs
-- **[Committing Changes](Committing-Changes)** — writing and making commits
-- **[Branches](Branches)** — creating, switching, merging, and comparing branches
-- **[Remotes & Syncing](Remotes-and-Syncing)** — fetch, pull, push, and remote safety
-- **[Signing In to Remotes](Signing-In-to-Remotes)** — usernames, access tokens, and saved credentials
-- **[Worktrees & Submodules](Worktrees-and-Submodules)** — several branches checked out at once, nested repositories, and Git LFS
-- **[Search in Files](Search-in-Files)** — finding text across the repository, on any branch or tag
+- **[Inbox](Inbox)**: what is waiting on you across the open repositories
+- **[Changes & Staging](Changes-and-Staging)**: reviewing and staging changes
+- **[The Diff Viewer](The-Diff-Viewer)**: reading and acting on diffs
+- **[Committing Changes](Committing-Changes)**: writing and making commits
+- **[Branches](Branches)**: creating, switching, merging, stacking and comparing branches
+- **[Remotes & Syncing](Remotes-and-Syncing)**: fetch, pull, push and remote safety
+- **[Signing In to Remotes](Signing-In-to-Remotes)**: usernames, access tokens and saved credentials
+- **[Worktrees & Submodules](Worktrees-and-Submodules)**: several branches checked out at once, nested repositories and Git LFS
+- **[Search in Files](Search-in-Files)**: finding text across the repository, on any branch or tag
 
-## History and investigation
+## History
 
-- **[History & the Commit Graph](History-and-the-Commit-Graph)** — browsing and searching commit history
-- **[Blame & Bisect](Blame-and-Bisect)** — finding who changed a line, and which commit broke something
-- **[Stashes & Tags](Stashes-and-Tags)** — shelving work in progress, marking releases
+- **[History & the Commit Graph](History-and-the-Commit-Graph)**: browsing and searching commit history
+- **[Blame & Bisect](Blame-and-Bisect)**: finding who changed a line, and which commit broke something
+- **[Stashes & Tags](Stashes-and-Tags)**: shelving work in progress, marking releases
 
 ## When things go wrong
 
-- **[Resolving Conflicts](Resolving-Conflicts)** — merge, rebase, and cherry-pick conflicts
-- **[Undo & Recovering Work](Undo-and-Recovering-Work)** — undoing the last operation, and recovering lost commits
+- **[Resolving Conflicts](Resolving-Conflicts)**: merge, rebase and cherry-pick conflicts
+- **[Undo & Recovering Work](Undo-and-Recovering-Work)**: undoing the last operation, and recovering lost commits
 
-## Insights and output
+## Your Git host
 
-- **[Activity & Repository Health](Activity-and-Repository-Health)** — repository stats and maintenance
-- **[Changelog Generator](Changelog-Generator)** — the Releases tab: the next release's checks and steps, and turning commits into a changelog
+- **[Host Integration](Host-Integration)**: turning it on for GitLab or GitHub, its settings, and what is contacted
+- **[Pull Requests & Reviews](Pull-Requests-and-Reviews)**: pull requests and merge requests, review threads, CI results and environments
+- **[Issues & Jira](Issues-and-Jira)**: the Issues tab, issue links and Jira issue keys
+
+## Insights
+
+- **[Activity & Repository Health](Activity-and-Repository-Health)**: repository stats and maintenance
+- **[Changelog Generator](Changelog-Generator)**: the Releases tab: the next release's checks and steps, and turning commits into a changelog
 
 ## Configuration
 
-- **[Settings & Preferences](Settings-and-Preferences)** — themes, identity, and app behavior
-- **[Host Integration](Host-Integration)** — merge requests, pull requests and CI from GitLab and GitHub, off until you turn it on
-- **[Keyboard Shortcuts](Keyboard-Shortcuts)** — quick reference
+- **[Settings & Preferences](Settings-and-Preferences)**: themes, identity, Git hooks and app behavior
+- **[Keyboard Shortcuts](Keyboard-Shortcuts)**: quick reference
