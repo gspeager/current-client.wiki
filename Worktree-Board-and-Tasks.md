@@ -17,7 +17,7 @@ Tick **On board** beside a task in **Tasks** to show its last result in each col
 
 ### What it reads, and its limits
 
-The board updates every few seconds while it's open, less often in a very large repository. Up to 20 worktrees are shown. Untracked files over 10 MB aren't counted, and the column says so. Collisions need Git 2.38 or newer, and aren't predicted in a partial clone, where merging would fetch. Reading the board takes no lock in a worktree and changes nothing.
+The board updates every few seconds while it's open, less often in a very large repository. Up to 20 worktrees are shown. Untracked files of 10 MB or more aren't counted, and the column says so. Collisions need Git 2.38 or newer, and aren't predicted in a partial clone, where merging would fetch. Reading the board takes no lock in a worktree and changes nothing.
 
 ## Tasks
 
@@ -35,8 +35,4 @@ Tick **On commit** or **On push** on a command to run it alongside each commit o
 
 ## The terminal panel
 
-**Ctrl+\`**, **Terminal** in the Toolbox, or **Terminal panel** in Go to anything, opens a shell docked under the current repository, started in its folder with Git on the `PATH`. On macOS and Linux it's your own shell. On Windows it's PowerShell, and **Settings → Tools and folders → Terminal shell** can choose Git Bash or Command Prompt.
-
-Each repository tab has its own shells, and **+** adds another. A shell keeps running while its tab is in the background, with a mark on the tab. Closing a tab or quitting with a process still running asks first, and nothing is left running afterward. A branch, commit or stash you make there shows up in the app. **Open Terminal** in the Toolbox still opens a separate window.
-
-What you type and what appears stays in memory. It's never logged, written to disk or included in Diagnostics.
+Tasks run in the terminal panel, a shell docked under the repository. It has its own page: [The Terminal Panel](The-Terminal-Panel).

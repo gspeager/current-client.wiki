@@ -4,7 +4,7 @@ A worktree is a second folder with its own branch checked out, sharing one repos
 
 ## Worktrees
 
-A worktree lets you work on several branches at once, such as a fix on `main` while a feature is half done, without stashing or switching.
+With worktrees, several branches are checked out at once, such as a fix on `main` while a feature is half done, without stashing or switching.
 
 - The **Worktrees** section lists the repository's worktrees and the branch each has checked out.
 - **Add worktree** checks out an existing branch, or a new one you name, in a new folder. The folder goes next to your repository by default, named after the repository and the branch; a different parent folder can be chosen.

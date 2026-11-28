@@ -11,7 +11,7 @@ The sidebar's list is in three groups: **Checked out** (the current branch, with
 - Each branch shows ahead/behind counts against its upstream; hover a row for when it was last committed to.
 - A branch named after an issue, such as `123-fix-login`, shows its number as a link to that issue on your Git host, built from the remote's URL (see [History](History-and-the-Commit-Graph#links-to-issues-and-pull-requests)). Clicking the number opens the issue without checking out the branch.
 - A branch checked out in another worktree is marked as such. See [Worktrees & Submodules](Worktrees-and-Submodules).
-- If switching would overwrite uncommitted changes, Git refuses and the app says **Uncommitted changes would be overwritten. Commit or stash them first.** Commit or [stash](Stashes-and-Tags) them, then switch.
+- If switching would overwrite uncommitted changes, Git refuses and the app says **Uncommitted changes would be overwritten. Commit or stash them first.** [Stashes & Tags](Stashes-and-Tags) covers stashing.
 
 ## Remote branches
 
@@ -65,27 +65,15 @@ A **conflicts** badge appears on any local branch that would conflict with your 
 
 > This prediction needs Git 2.38 or later. On older Git versions it's hidden, and the rest of the app works as usual (its own minimum is Git 2.23).
 
-## Pull requests and merge requests
-
-A branch whose upstream has a pull request or merge request shows a square marker with its number after the branch name, and with [host integration](Host-Integration) on, its state and CI result. Click it to open it on the host. See [Pull Requests & Reviews](Pull-Requests-and-Reviews#markers-on-branches).
-
 ## Switching back puts you where you were
 
 Each branch keeps its own place in Changes: the selected file, how far its diff was scrolled, and your draft commit message. Switch away for a moment and come back, even from a terminal, and they return. A branch you haven't been on yet starts with what you had, so a draft follows you to a new branch made to commit it on, and stays on the branch you wrote it on too. This lasts until the app closes or the branch is deleted, and nothing is written to the repository.
-
-## Read through
-
-**Read through**, in a branch's menu, opens every file the branch changes against its target, to read before it goes anywhere. See [Reading Through a Change](Reading-Through-a-Change).
 
 ## Branch review
 
 **Branch review**, from the table button in the Branches sidebar or Go to anything, lists every local branch in one grid: how far it's ahead and behind its upstream and the default branch, whether it's merged (including squash merges), its last commit and author, and its pull request when a host is on. Click a column to sort by it, and filter to **Merged**, **Stale** (no commit in 30 days) or **Unpushed**.
 
 Tick branches and **Delete** them together. The current branch, the default branch and a branch in a worktree can't be ticked. An unmerged branch asks first, and **Undo** in the sidebar puts them all back.
-
-## Conflict grid
-
-The **Conflict grid**, from **Conflict grid** in Branch review or from Go to anything, shows which branches would conflict with each other. It has its own page: [Conflict Grid](Conflict-Grid).
 
 ## Rebasing onto another branch
 
@@ -110,3 +98,9 @@ If a layer conflicts, it stops with the usual banner. Finish or abort it, then *
 **Push all** pushes each layer that isn't merged with `--force-with-lease`. If someone else has pushed to a layer since your last fetch, the push stops, and on servers that allow it none of the layers are pushed.
 
 Stacks are remembered by the app on this computer. Nothing about them is stored in the repository or sent anywhere.
+
+## Related
+
+- **[Read through](Read-Through):** **Read through**, in a branch's menu, opens every file the branch changes against its target, to read before it goes anywhere.
+- **[Conflict grid](Conflict-Grid):** which branches would conflict with each other, from **Conflict grid** in Branch review or from Go to anything.
+- **[Pull requests](Pull-Requests-and-Reviews#markers-on-branches):** a branch whose upstream has a pull request or merge request shows a square marker with its number, and with [host integration](Host-Integration) on, its state and CI result. Click it to open it on the host.

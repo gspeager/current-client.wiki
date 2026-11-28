@@ -9,7 +9,7 @@ Write a commit message, choose its type, and commit or commit and push, from the
 - Add co-authors from a picker of recently used authors: this adds `Co-authored-by:` trailers.
 - **Amend** prefills the previous commit's message, to edit and replace it.
 - After **Squash into current** (see [Branches](Branches#merging-and-rebasing)), the message starts out listing the squashed commits, ready to edit.
-- **Allow empty** lets you commit with nothing staged (for marker commits).
+- **Allow empty** commits with nothing staged (for marker commits).
 - **Sign** signs the commit with GPG; its default comes from your Git configuration.
 
 Press **⌘/Ctrl+Enter** to commit from the message field.

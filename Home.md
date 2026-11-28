@@ -11,7 +11,7 @@ This wiki is a user manual. It explains what each part of the app does and how t
 ## Agents
 
 - **[Understanding Your Agents](Understanding-Your-Agents)**: following what coding agents do, from the worktree each starts in to the change you merge
-- **[Reading Through a Change](Reading-Through-a-Change)**: reading a branch or worktree file by file before it's merged
+- **[Read Through](Read-Through)**: a branch, worktree or pull request read file by file before it goes anywhere
 - **[Explore](Explore)**: a map of the code, of a change, of its structure and of when it changed
 - **[Worktree Board & Tasks](Worktree-Board-and-Tasks)**: every worktree side by side, and test results tied to the code they ran on
 - **[Conflict Grid](Conflict-Grid)**: which branches would conflict with which, before any merge
@@ -26,6 +26,7 @@ This wiki is a user manual. It explains what each part of the app does and how t
 - **[Remotes & Syncing](Remotes-and-Syncing)**: fetch, pull, push and remote safety
 - **[Signing In to Remotes](Signing-In-to-Remotes)**: usernames, access tokens and saved credentials
 - **[Worktrees & Submodules](Worktrees-and-Submodules)**: several branches checked out at once, nested repositories and Git LFS
+- **[The Terminal Panel](The-Terminal-Panel)**: a shell docked under each repository
 - **[Search in Files](Search-in-Files)**: finding text across the repository, on any branch or tag
 
 ## History
@@ -48,7 +49,7 @@ This wiki is a user manual. It explains what each part of the app does and how t
 ## Insights
 
 - **[Activity & Repository Health](Activity-and-Repository-Health)**: repository stats and maintenance
-- **[Changelog Generator](Changelog-Generator)**: the Releases tab: the next release's checks and steps, and turning commits into a changelog
+- **[Releases & the Changelog](Releases-and-the-Changelog)**: the Releases tab: Next release's checks, tagging and publishing, and a changelog from your commits
 
 ## Configuration
 

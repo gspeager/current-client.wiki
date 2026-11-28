@@ -2,9 +2,12 @@
 
 The Conflict grid shows which local branches would conflict with each other, before any merge. Run it before merging several agents' branches, to pick the order.
 
-Every local branch that isn't merged is merged with every other in memory, so nothing in your files, your branches or the repository changes.
+## Opening it
 
-Open it with **Conflict grid** in [Branch review](Branches#branch-review), which the table button in the Branches sidebar opens, or from Go to anything.
+- **Branch review:** **Conflict grid**, in [Branch review](Branches#branch-review), which the table button in the Branches sidebar opens.
+- **Go to anything:** **Conflict grid**.
+
+Every local branch that isn't merged is merged with every other in memory, so nothing in your files, your branches or the repository changes.
 
 ## Reading the grid
 

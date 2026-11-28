@@ -4,15 +4,11 @@ Current Client signs in to remotes the same way Git does. It doesn't have accoun
 
 ## When you'll be asked to sign in
 
-*Current Client 0.1.1 and later.*
-
 If you clone, fetch, pull, or push to an HTTPS remote and Git has no saved credentials for it, a **Sign in to remote** form appears with two fields: **Username** and **Password or token**. Fill them in and the operation runs again with them.
 
 - If the remote turns them down, the form comes back to try again. A rejected sign-in usually means the host wants an access token rather than your password (see below).
 - **Cancel** stops the operation and shows the original error.
 - Background fetching never asks. It waits until you sync yourself.
-
-In 0.1.0 there's no form: set up a credential helper first, or sign in once from a terminal as described under [Without the sign-in form](#without-the-sign-in-form).
 
 ## Password or access token?
 
@@ -57,9 +53,9 @@ With Git Credential Manager installed, you'll usually never see the sign-in form
   printf "protocol=https\nhost=github.com\n\n" | git credential reject
   ```
 
-## Without the sign-in form
+## Signing in ahead of time
 
-In Current Client 0.1.0, or if you'd rather set things up once ahead of time, sign in from a terminal and let your credential helper save it:
+To set things up once before the form ever appears, sign in from a terminal and let your credential helper save it:
 
 ```
 git ls-remote https://github.com/OWNER/REPO.git

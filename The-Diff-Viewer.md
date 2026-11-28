@@ -1,6 +1,6 @@
 # The Diff Viewer
 
-The same diff viewer shows up throughout the app: in Changes, commit details, History, and the branch-compare view. It works the same way everywhere.
+One diff viewer is used throughout the app: in Changes, commit details, History, and branch comparison. It works the same way in each.
 
 ## Reading a diff
 
@@ -9,7 +9,7 @@ The same diff viewer shows up throughout the app: in Changes, commit details, Hi
 - Changed words are highlighted within the line.
 - Code gets syntax highlighting.
 - Long stretches of unchanged lines collapse. Click to expand them.
-- Press **Alt+↑** / **Alt+↓** to jump between changed hunks without scrolling manually.
+- **Alt+↑** and **Alt+↓** (**⌥↑** and **⌥↓** on macOS) jump to the previous or next hunk.
 
 ## Acting on a hunk
 
@@ -23,14 +23,14 @@ Click the line number of a changed line to select it; Shift-click another to sel
 
 - **Whitespace**: **Ignore whitespace**, in the same **View** menu, hides whitespace-only changes. The default is in Settings.
 - **Images**: PNG, JPEG, GIF, WebP, BMP, ICO, AVIF, and SVG files are shown as images: side by side, with a swipe slider, or as an onion skin that fades one over the other. SVG files can switch between the image and their text diff.
-- **Other binary files**: shown as a placeholder rather than an attempted (and meaningless) text diff.
+- **Other binary files** show a placeholder, **Binary file changed.**
 - **Submodules**: a changed submodule lists the commits it moved between, instead of two commit hashes. See [Worktrees & Submodules](Worktrees-and-Submodules).
 - **Git LFS files**: labeled **LFS** in Changes, and show their size change instead of the pointer text Git stores. If Git LFS isn't installed, the diff says so.
-- **Large files**: files over 1 MiB show a size warning instead of rendering immediately, with a "Load anyway" option. This protects against the app freezing on huge files.
+- **Large files**: files over 1 MiB show their size and **Load anyway**.
 
 ## Opening elsewhere
 
-Any diff can be opened in your configured external diff tool instead, if you prefer it for a particular comparison.
+Any diff can be opened in the external diff tool set in your Git config instead.
 
 ## Dependency changes
 

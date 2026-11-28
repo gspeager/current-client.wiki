@@ -24,7 +24,7 @@ The board updates every few seconds while it's open, so one place shows every ag
 
 ## 3. Read the change before it's merged
 
-When an agent says it's done, open [Read through](Reading-Through-a-Change): **Read through** on its column of the board, the book button on its row in Worktrees, a branch's context menu, or a pull request whose head is on your computer. Every file the change touches is there, against where its branch left the default branch, with uncommitted changes included.
+When an agent says it's done, open [Read through](Read-Through): **Read through** on its column of the board, the book button on its row in Worktrees, a branch's context menu, or a pull request whose head is on your computer. Every file the change touches is there, against where its branch left the default branch, with uncommitted changes included.
 
 Start with the overview, before any lines:
 

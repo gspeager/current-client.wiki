@@ -14,7 +14,7 @@ If a remote's URL has a password or token in it, the panel hides it: the row sho
 - **Pull** brings your current branch up to date using its configured upstream, following your Git `pull.rebase` setting.
 - **Pull with rebase** replays your local commits on top of the upstream instead of merging: Shift-click the header's Pull button, or choose **Pull (rebase)** from the menu beside it or in Go to anything.
 - **Pull (merge)**, in the same menu and in Go to anything, merges the upstream into your branch whatever your `pull.rebase` setting says.
-- **Push** uploads your commits. If no upstream is set yet, you'll be asked to confirm and it's set for you automatically. The Push menu has **Push tags**, **Set upstream…** and **Force-push (with lease)…**, which asks first and never overwrites commits someone else pushed since your last fetch; shift-clicking Push does the same.
+- **Push** uploads your commits. If no upstream is set yet, it asks first and then sets one. The Push menu has **Push tags**, **Set upstream…** and **Force-push (with lease)…**, which asks first and never overwrites commits someone else pushed since your last fetch; shift-clicking Push does the same.
 - All of these can be canceled mid-operation. Their progress and any error show in the tab of the repository they're for, and keep running if you switch to another tab.
 
 If a remote needs you to sign in, see [Signing In to Remotes](Signing-In-to-Remotes).
@@ -25,7 +25,7 @@ If your branch and its upstream have both gained commits and `pull.rebase` isn't
 
 ## Force push, safely
 
-Force push uses `--force-with-lease`, not a raw force push: if someone else has pushed since your last fetch, it refuses and tells you so, rather than silently overwriting their work. Force-pushing always shows a plain, explicit confirmation describing exactly what it will do.
+Force push uses `--force-with-lease`, not a raw force push: if someone else has pushed since your last fetch, it refuses and says so, rather than overwriting their work. Force-pushing always asks first and says what it will do.
 
 Shift-click the header's Push button to force-push directly. It always goes to your branch's configured upstream, even when that branch has a different name from your local one or is on a remote whose name contains a `/`.
 
@@ -37,7 +37,7 @@ Off by default. Turn it on in Settings to have Current Client fetch automaticall
 
 ## Common sync errors, explained
 
-- Pushing with changes you don't have locally is translated into a plain "Pull first" message rather than a raw Git error.
+- Pushing when the remote has commits you don't have says to pull first, in place of Git's raw error.
 - Pulling over uncommitted changes that would be overwritten says **Uncommitted changes would be overwritten. Commit or stash them first.**
 
 ## After a sync

@@ -22,5 +22,5 @@ Tags mark a specific commit, typically for a release. They're listed newest firs
 - **Push** sends a tag to your remote (defaulting to `origin` or your first configured remote).
 - **Delete** removes a tag locally. It doesn't affect any copies already pushed to a remote. This can't be undone from within the app, so it asks for confirmation first.
 - **Delete on remote** removes a tag from the remote it was pushed to, so it doesn't come back the next time you fetch.
-- **Release readiness** moved to the [Releases tab](Changelog-Generator#next-release), where it stays up to date while you finish a release, with **Tag** and **Publish release…** as its steps.
-- **Publish release on host**, with [host integration](Host-Integration) on for GitLab or GitHub and a token that can write, makes a release for the tag on the host. The form's notes come from your changelog's section for that version as it was committed at the tag, or, when it has none, from the tag's commits since the tag before it, grouped as the [Changelog Generator](Changelog-Generator) groups them. Edit the name and notes, then **Publish release**: the tag is pushed to your remote first, and then the release is made. A host that already has a release for the tag says so.
+- **Next release**, in the [Releases tab](Releases-and-the-Changelog#next-release), checks a release before you tag it.
+- **Publish release…** makes a release for the tag on your host. See [Publishing a release](Releases-and-the-Changelog#publishing-a-release).

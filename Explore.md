@@ -18,7 +18,7 @@ Explore draws the repository from its own data in four modes: Code, a map of eve
 **Changes** maps only what differs, sized by lines changed:
 
 - **Uncommitted changes.** A tile opens in Changes.
-- **A branch and its base,** as of your last fetch, or its parent for a stacked branch. A tile opens in [Read through](Reading-Through-a-Change). Files predicted to conflict have a red border and **!** (Git 2.38 or newer).
+- **A branch and its base,** as of your last fetch, or its parent for a stacked branch. A tile opens in [Read through](Read-Through). Files predicted to conflict have a red border and **!** (Git 2.38 or newer).
 - **Since a release.** A tile opens the difference between the tag and now.
 
 Each tile has its status as a letter on a small square: **A** added, **M** modified, **R** renamed with a line inside, **D** deleted as an outline. A changed file is filled with its folder's quietest shade, outlined in its color.
@@ -33,7 +33,6 @@ Each tile has its status as a letter on a small square: **A** added, **M** modif
 - **Point at a card** to dim what it doesn't touch.
 - **A file** ends at its latest commits, with **History** and **Blame**, and **Diff** when it's changed.
 - **Compare** with uncommitted changes, a branch's base, a release or any other point: each card says how many of its files changed, new and removed folders and files are marked, and a link that's new has a **+** and one that's gone a **−** and dashes.
-- **By keyboard:** Tab to the cards, move with the arrow keys, Enter to go in, and Escape or Backspace to go up.
 
 ### Structure's limits
 
@@ -52,7 +51,7 @@ Each tile has its status as a letter on a small square: **A** added, **M** modif
 - **A bubble is one commit's lines in one folder**, larger with more lines. The row above counts the commits, and your tags are marked along the top.
 - **The range** is **Today**, **This week** (from Monday), a branch since its base, since a release, since another point, or uncommitted changes alone. Today and This week are only in Timeline, and choosing one doesn't change what the other modes compare.
 - **Uncommitted changes** are dashed circles at the **now** line, when the range reaches the code you have checked out. With nothing committed in the range, the axis is the day up to now.
-- **Point at a bubble**, or move with the arrow keys (left and right by commit, up and down by folder), for its subject, hash, time, lines and folders. Click it, or press Enter, to open the commit in History. An uncommitted bubble opens its largest file in Changes.
+- **Point at a bubble** for its subject, hash, time, lines and folders. Click it to open the commit in History. An uncommitted bubble opens its largest file in Changes.
 
 ### Timeline's limits
 
@@ -68,4 +67,6 @@ Each tile has its status as a letter on a small square: **A** added, **M** modif
 
 ## By keyboard
 
-Tab to the map. The arrow keys go to the next file that way, and Page Up and Page Down through all of them in turn. Enter opens the file, Shift+Enter its folder, and Backspace goes back out.
+- **Code and Changes:** Tab to the map. The arrow keys go to the next file that way, and Page Up and Page Down through all of them in turn. Enter opens the file, Shift+Enter its folder, and Backspace or Escape goes back out.
+- **Structure:** Tab to the cards and move with the arrow keys. Enter goes into a card, and Escape or Backspace goes back up.
+- **Timeline:** Tab to the chart. Left and right move by commit, up and down by folder, and Enter opens the commit in History.

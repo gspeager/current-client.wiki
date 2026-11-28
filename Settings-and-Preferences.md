@@ -6,34 +6,48 @@ Settings shows one group at a time; pick one from the list on its left. In Go to
 
 ## Appearance
 
-- Theme: Light, Dark, or System.
-- **Density** makes History, the file list and the sidebar tighter.
-- Branch lane color theme: Default, Vivid, or Muted, with a live preview.
+- **Theme**: System, Dark or Light. System follows the operating system's setting.
+- **Density**: Comfortable or Compact, for how tightly History, the file list and the sidebar pack their rows.
+- **Lane colors**: Default, Vivid or Muted, for branches in the commit graph, branch pills and sidebar dots. Sample rows under it show the colors and density in effect.
 
 ## Git
 
-- Your global name and email (a repository-specific identity, set when committing, overrides this).
-- Path to the Git executable. Current Client needs at least Git 2.23.
-- Turn Conventional Commits on or off. Turning it off hides the commit-type picker and the changelog in the Releases tab, which keeps Next release; History still shows detected types either way.
+- **Name and email**: your global Git identity (`user.name` and `user.email`). A repository's own identity, set when committing, overrides it.
+- **Git executable**: the Git that Current Client runs, the one on your `PATH` unless you choose another. It needs Git 2.23 or newer.
+- **Conventional Commits**: on, the commit form has the type picker. Off, the changelog in the Releases tab is hidden too, and Next release stays. History shows detected types either way.
+- **Snapshots kept**: how many snapshots each repository keeps for [Recover](Undo-and-Recovering-Work#recover-discarded-work): 10, 25, 50, 100 or 200.
+- **Worth a second look**: a switch for each check listed above the commit message for what's staged, and in [Read through](Read-Through#worth-a-second-look) for a whole branch: secret-looking strings, conflict markers, files over 10 MB, a lockfile out of step with its manifest, sweeping changes to generated files, fewer tests, tests skipped, checkers silenced, CI files, agent instructions, database migrations, and what a package exports. Nothing is blocked either way.
 - **Settings in effect**, with a repository open: the Git settings it uses and which file each comes from, to work out why Git is behaving unexpectedly. It flags an author name or email that's missing or overridden, `core.autocrlf`, commit signing with no program or key to be found, no credential helper, and a global ignore file. It changes nothing, signs nothing and hides credentials. Signing is only checked by finding its program and key, so a key that exists but fails isn't flagged. It needs Git 2.26 or newer.
 
 ## Tools and folders
 
-- Your preferred external editor.
-- A default folder for the Open/Clone dialogs to start from.
+- **Editor**: what **Open in editor** opens. VS Code (`code`, on your `PATH`) unless you choose another.
+- **Terminal shell**, on Windows: what [the terminal panel](The-Terminal-Panel) runs, PowerShell, Git Bash or Command Prompt. New shells use it.
+- **Default repository location**: the folder the Open and Clone dialogs start in.
+- **Terminal command**: where the `current-client` command goes, with **Install** to write it there and **Remove** to take it out. Then `current-client .` opens the folder a terminal is in. Where the app's package installed the command, the row says so and has no button. See [Getting Started](Getting-Started#from-outside-the-app).
 
 ## Diff
 
-- Whether whitespace-only changes are ignored by default in the diff viewer.
+- **Ignore whitespace**: whether new diffs hide whitespace-only changes. Each diff can still switch it.
 
 ## Network
 
-- Prune on fetch: every fetch also forgets remote branches that are gone from the remote. Off, **Fetch and prune** in the header's Fetch menu does it once.
-- Background fetch interval: off by default, so nothing reaches the network unless you ask it to.
+- **Prune on fetch**: every fetch also forgets remote branches that are gone from the remote. Off, **Fetch and prune** in the header's Fetch menu does it once.
+- **Background fetch**: Off, or every 5, 15 or 30 minutes, or every hour. It's off by default, so a remote is only contacted when you fetch, pull or push.
 
 ## Integrations
 
 Per-host switches for GitLab and GitHub integration, off by default, with the provider type, API address, token and a connection test for each host. Below them, **Issue trackers** holds a Jira site whose issue keys link from your commits and branches. See [Issues & Jira](Issues-and-Jira#jira-issue-keys).
+
+## Identity colors
+
+Author badge colors are assigned automatically and consistently. Change an author's color from the swatch in a commit's details in History. **Custom badge colors** lists the ones you've changed, each with **Reset** to return it to its default.
+
+## Support
+
+The **Version** row shows the version you're running and holds **Check for updates**. It contacts github.com only when you click it, never on its own, and reads the newest published release's version and date from the releases page: you're up to date, a newer version is available (with **Open releases page**; nothing is downloaded or installed for you), you're ahead of the latest release, or a development build can't be compared. It gives up after ten seconds and has a **Cancel** button meanwhile. Without network access it says why, and the releases address is always there to copy and open from another computer.
+
+**Copy diagnostics**, in the **Diagnostics** row, copies your app and Git versions, OS, which hosts integration is on for, and the last 20 errors shown, to paste into a bug report. Repository paths, tokens and host answers are left out, **Leave out hostnames** replaces host names too, and nothing is sent anywhere.
 
 ## Git hooks
 
@@ -48,13 +62,3 @@ Current Client never runs a hook from this window.
 ## Managed by your organization
 
 An administrator can fix the network switches for every user of a machine with a `policy.json` file: lock a host's integration off, force it on, set background fetch, or set the company's Jira site as every repository's default issue tracker. A setting the policy controls shows disabled with the label **Managed by organization policy**, and the app won't contact a locked host whatever the switch said before. The file's place on each platform, and its shape, are in the [integrations guide](https://github.com/gspeager/current-client/blob/develop/docs/integrations.md#managed-policy). With no file, nothing changes.
-
-## Identity colors
-
-Author badge colors are assigned automatically and consistently. Override any author's color here, or from the color swatch on a commit's detail panel. Overrides can be reset at any time.
-
-## Support
-
-The **Version** row shows the version you're running and holds **Check for updates**. It contacts github.com only when you click it, never on its own, and reads the newest published release's version and date from the releases page: you're up to date, a newer version is available (with **Open releases page**; nothing is downloaded or installed for you), you're ahead of the latest release, or a development build can't be compared. It gives up after ten seconds and has a **Cancel** button meanwhile. Without network access it says why in plain words, and the releases address is always there to copy and open from another computer.
-
-A **Diagnostics** button copies your app and Git version, OS, which hosts integration is on for, and the last 20 errors shown to the clipboard, for sharing when troubleshooting. Repository paths, tokens and host answers are deliberately left out, **Leave out hostnames** replaces host names too, and nothing is ever sent anywhere automatically.

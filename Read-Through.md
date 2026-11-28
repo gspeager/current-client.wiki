@@ -1,6 +1,8 @@
-# Reading Through a Change
+# Read Through
 
-**Read through** is for reading a large change properly before it goes anywhere: your own branch before a pull request, or what was done in a worktree, whoever or whatever wrote it. It works with host integration off, and nothing is fetched or pushed.
+Read through opens a branch, worktree or pull request to read file by file before it goes anywhere.
+
+It is for a large change, whoever or whatever wrote it: your own branch before a pull request, or what an agent did in a worktree. It works with host integration off, and nothing is fetched or pushed.
 
 ## Opening it
 

@@ -4,7 +4,7 @@
 
 Download the package for your system from the [Releases page](https://github.com/gspeager/current-client/releases): a DMG for macOS, an installer for Windows (x64 or ARM64), or an AppImage, `.deb`, or `.rpm` for Linux.
 
-On Windows, Current Client installs to `C:\Program Files\Current Client`. Installing over 0.1.1 or earlier removes the old `C:\Program Files\Garrett Speager\Current Client` folder. The installer isn't code-signed yet, so Windows SmartScreen warns the first time you run it.
+On Windows, Current Client installs to `C:\Program Files\Current Client`. The installer isn't code-signed yet, so Windows SmartScreen warns the first time you run it.
 
 Current Client uses the Git already installed on your computer, version 2.23 or later. If it can't find one, it says so and offers **Download Git**, a way to point it at a Git you've installed elsewhere, and **Check again**. On a Mac, Git comes with Apple's Command Line Tools: without them, Current Client offers **Install Command Line Tools**, which opens Apple's installer (a few minutes), then **Check again**. A Git installed with Homebrew works too.
 
@@ -37,12 +37,12 @@ Each tab remembers its own state: the active view, the selected file or commit, 
 - **Header bar**: the repository, its branch, and the sync buttons.
   - Repository tabs and the branch switcher come first. Clicking the repository's name drops a list of recent repositories to switch to, with **Open another…** for the rest. Clicking the branch drops the branch list.
   - **Fetch**, **Pull** and **Push** each have a menu of their other forms.
-  - Go to anything, Settings and your identity badge are at the end.
+  - Go to anything, Inbox, Settings and your identity badge are at the end.
 - **Sidebar** (left, collapsible): HEAD, your branch's pull request, and a section for each kind of ref.
   - The HEAD commit is a card at the top. Click it to open the commit.
   - Under it is one row for your branch's pull request: its summary when it has one, otherwise **Create…** or **Push to create** on a branch with commits beyond the default branch.
   - Then Branches, Stash, Tags, Remotes, Worktrees and Submodules (when the repository has any). Every section folds from its header and keeps its count and add button while closed. An empty section starts closed, and what you open or close is remembered per repository.
-  - At the bottom, the **Toolbox** holds **Open in** (Terminal, your file manager, your editor, and the host when the repository has one) and **Tools** (Undo, Reflog, Bisect, Apply patch, Hooks, and Maintenance). It starts open and folds like the other sections.
+  - At the bottom, the **Toolbox** holds **Open in** (Terminal, your file manager, your editor, and the host when the repository has one) and **Tools** (Undo, Recover, Reflog, Bisect, Apply patch, Hooks, and Maintenance). It starts folded, with Undo, Recover, Reflog and Bisect as buttons on its header.
   - Collapsed, the sidebar is a rail of the same sections and actions in the same order, with the Toolbox's at the bottom.
 - **Main area**: one tab for each view.
   - **Changes** (with the count of changed files) and **History** come first.
@@ -61,9 +61,9 @@ Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open
 
 - **Views**: Keyboard shortcuts, Changes, History, Pull requests (or Merge requests), Issues, Activity, Explore, Releases, Inbox
 - **Create**: New branch…, New issue…, New pull request…, Stash changes, Add worktree, Add remote, New tag…
-- **Release**: Release readiness (opens the Releases tab), Publish release…
+- **Release**: Release readiness (opens [Next release](Releases-and-the-Changelog#next-release) in the Releases tab), Publish release…
 - **Sync**: Fetch all remotes, Pull, Pull (merge), Pull (rebase), Push
-- **Tools**: Read through for the current branch, Worktree board, Conflict grid, Branch review, Tasks and **Run** for each task, Standup…, Notes, Tidy up history, Restack current stack, Clean up merged branches, [Search in files](Search-in-Files), and the Toolbox's actions (Terminal panel, Undo last operation, Reflog, Bisect, Apply patch…, Git hooks)
+- **Tools**: Read through for the current branch, Worktree board, Conflict grid, Branch review, Tasks and **Run** for each task, Standup…, Notes, Tidy up history, Restack current stack, Clean up merged branches, [Search in files](Search-in-Files), and the Toolbox's actions (Terminal panel, Undo last operation, Recover discarded work, Reflog, Bisect, Apply patch…, Git hooks, Check integrity, Run cleanup)
 - **Settings**: each Settings group by its name or what it holds, so `jira` finds Integrations and `theme` finds Appearance
 
 **This repository** and **Open repositories**, at the top when more than one repository is open, choose where it looks for files, branches, commits and notes. With **Open repositories**, results from each other tab appear under **In** and its name as each one is searched, one after another. Choosing one switches to that repository's tab and opens it there: a file's history, a commit, a note, or a branch, which is checked out there first. Only files Git tracks are listed, commits come from each repository's current branch, and nothing is fetched. An action whose name starts with what you typed is listed above commits.
@@ -74,6 +74,6 @@ Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the rel
 
 - [Understanding Your Agents](Understanding-Your-Agents), to follow what coding agents do to a repository, and [Explore](Explore) for a map of the code.
 - [Changes & Staging](Changes-and-Staging) and [Committing Changes](Committing-Changes) for the first commit.
-- [Worktree Board & Tasks](Worktree-Board-and-Tasks) for the terminal panel and running the project's commands.
+- [The Terminal Panel](The-Terminal-Panel) for a shell under the repository, and [Tasks](Worktree-Board-and-Tasks#tasks) for running the project's commands.
 - [Branches](Branches#stacked-branches) for stacked branches.
 - [Settings & Preferences](Settings-and-Preferences#git-hooks) for Git hooks.

@@ -5,7 +5,7 @@
 
 **Agents**
 - [Understanding Your Agents](Understanding-Your-Agents)
-- [Reading Through a Change](Reading-Through-a-Change)
+- [Read Through](Read-Through)
 - [Explore](Explore)
 - [Worktree Board & Tasks](Worktree-Board-and-Tasks)
 - [Conflict Grid](Conflict-Grid)
@@ -19,6 +19,7 @@
 - [Remotes & Syncing](Remotes-and-Syncing)
 - [Signing In to Remotes](Signing-In-to-Remotes)
 - [Worktrees & Submodules](Worktrees-and-Submodules)
+- [The Terminal Panel](The-Terminal-Panel)
 - [Search in Files](Search-in-Files)
 
 **History**
@@ -37,7 +38,7 @@
 
 **Insights**
 - [Activity & Repository Health](Activity-and-Repository-Health)
-- [Changelog Generator](Changelog-Generator)
+- [Releases & the Changelog](Releases-and-the-Changelog)
 
 **Configuration**
 - [Settings & Preferences](Settings-and-Preferences)
