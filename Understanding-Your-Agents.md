@@ -19,7 +19,7 @@ Then open the **Worktree board**, from the columns button in Worktrees or Go to 
 The board updates every few seconds while it's open, so you can watch every agent from one place.
 
 - **Collisions.** A file with a warning mark would conflict with another worktree, uncommitted work included. The grid below the columns counts the files for every pair. When two agents are in the same file, stop one of them, or merge one before the other carries on, while the change is still small.
-- **Test results.** In **Tasks**, tick **Board** beside your test command to show its last result in each column. A result belongs to the code it ran on, so when the agent changes a file after the tests ran, it says **out of date**. An agent that says it's finished, beside a result that's out of date, hasn't run the tests on what it handed over.
+- **Test results.** In **Tasks**, tick **On board** beside your test command to show its last result in each column. A result belongs to the code it ran on, so when the agent changes a file after the tests ran, it says **out of date**. An agent that says it's finished, beside a result that's out of date, hasn't run the tests on what it handed over.
 - **Where the work goes.** **Open** on a column opens that worktree as its own tab. There, **Explore → Timeline** on **Today** shows its commits as bubbles in a lane for each folder, with uncommitted changes as dashed circles at the **now** line. An agent working in folders the task never mentioned shows as a lane you didn't expect. **Explore → Changes** on uncommitted changes maps what it's edited so far, each file sized by its lines changed.
 
 ## 3. Read the change before it's merged
@@ -44,8 +44,8 @@ Then read file by file. Tick each file once you've read it, and **Next unread** 
 
 ## 5. Before merging several at once
 
-- **Conflict grid**, from Branch review or Go to anything, merges every pair of branches in memory and counts the files each pair would conflict in. Nothing in your files or branches changes. Merge the branches that conflict with nothing first, then the rest one at a time.
-- **Explore → Changes** for a branch since its base gives files predicted to conflict an amber border. A tile opens that file in Read through.
+- **Conflict grid**, from Branch review or Go to anything, merges every pair of branches in memory and counts the files each pair would conflict in, listing the pairs that would conflict beside the grid. Nothing in your files or branches changes. Merge the branches that conflict with nothing first, then the rest one at a time.
+- **Explore → Changes** for a branch since its base gives files predicted to conflict a red border. A tile opens that file in Read through.
 
 ## 6. After it's merged
 

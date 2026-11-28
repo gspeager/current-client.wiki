@@ -79,7 +79,9 @@ Tick branches and **Delete** them together. The current branch, the default bran
 
 **Conflict grid**, from Branch review or Go to anything, shows which branches would conflict with each other. Every local branch that isn't merged is merged with every other in memory, so nothing in your files, your branches or the repository changes.
 
-- A number is how many files would conflict, **·** is none, and **?** isn't checked yet. Open a pair for its files, and open a file or choose **Compare** to see the two branches side by side.
+- A number is how many files would conflict, **·** is none, and **?** isn't checked yet. Above the grid, a total such as "12 of 66 pairs would conflict"; below it, a key.
+- **Beside the grid,** every pair that would conflict, with how many files. Select a pair in either place and it opens to its files: open a file, or choose **Compare**, to see the two branches side by side.
+- Pointing at a cell, or moving to it, traces its row and column, and the selected pair is outlined in both halves of the grid.
 - **Only branches with a conflict** hides the rest.
 - Branches come newest first, up to 40. Older ones, and ones that share no history with the others such as `gh-pages`, are left out and named below the grid.
 - Branches years apart take long to merge, so it stops after a few seconds. **Check more** goes on.

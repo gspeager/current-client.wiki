@@ -7,7 +7,7 @@
 - Type what you're looking for; results update as you type, grouped by file with each matching line.
 - **Search in** chooses where to look: your working tree, including uncommitted changes and untracked files, or any branch or tag — without checking it out.
 - **Match case**, **Whole word**, and **Regular expression** narrow the search.
-- **Open repositories**, when more than one is open, searches the working tree of every open repository too, one after another, with each repository's matches under its name. Clicking one opens that repository's file in your editor.
+- **Open repositories**, when more than one is open, searches the working tree of every open repository too, one after another, with each repository's matches under its name. Clicking one opens that repository's file in your editor. A long line is shown from just before its first match.
 
 ## Opening a match
 

@@ -5,10 +5,10 @@
 ## The code
 
 - **Color is the folder.** The eight largest areas have a color each, named under the map, and the rest are gray. A folder keeps its color whatever else you change.
-- **Brightness is commits** over 30 days, 90 days, a year or all of them, or with **Age**, how recently the file changed. What each step means is under the map. Commits are counted under the file's present name, over the last 20,000 at most.
+- **Brightness is commits** over 30 days, 90 days, a year or all of them, or with **Age**, how recently the file changed. What each step means is under the map, headed with what's shaded, such as **Commits, 90 days** or **Last changed**. Commits are counted under the file's present name, over the last 20,000 at most.
 - **A tile** names its file, lines and commits below the map. Click it for the file's history; its context menu has **Blame** too.
 - **A folder's name** opens it to fill the map. The path at the top goes back.
-- **The slider** steps through your tags, oldest first, to see the code grow. At a release, brightness is off.
+- **The slider**, **Code at**, steps through your tags, oldest first, to see the code grow. At a release, brightness is off.
 - **Show** leaves out tests, generated files, lockfiles and binary files. Lockfiles and binary files are out to begin with.
 
 ## Changes
@@ -16,18 +16,18 @@
 **Changes** maps only what differs, sized by lines changed:
 
 - **Uncommitted changes.** A tile opens in Changes.
-- **A branch and its base,** as of your last fetch, or its parent for a stacked branch. A tile opens in [Read through](Reading-Through-a-Change). Files predicted to conflict have an amber border and **!** (Git 2.38 or newer).
+- **A branch and its base,** as of your last fetch, or its parent for a stacked branch. A tile opens in [Read through](Reading-Through-a-Change). Files predicted to conflict have a red border and **!** (Git 2.38 or newer).
 - **Since a release.** A tile opens the difference between the tag and now.
 
-Each tile has a letter: **A** added, **M** modified, **R** renamed with a line inside, **D** deleted as an outline.
+Each tile has its status as a letter on a small square: **A** added, **M** modified, **R** renamed with a line inside, **D** deleted as an outline. A changed file is filled with its folder's quietest shade, outlined in its color.
 
 ## Structure
 
 **Structure** shows the code as cards to go into, from the whole repository down to a file. A line goes from a card to what it uses. What uses the folder is on the left, and what it uses outside is on the right.
 
 - **Click a card** to go into it. The path at the top goes back up. A folder that holds only one folder isn't a step.
-- **Point at a card** to fade what it doesn't touch.
-- **A busy folder** shows its 14 most connected cards and lists the rest, and draws its 20 main links. **All links** draws every one. What most cards share is said in words.
+- **Point at a card** to dim what it doesn't touch.
+- **A busy folder** shows its 14 most connected cards and lists the rest, and draws its 20 main links. Cards with no line to them are under **Not linked**. **All links** draws every one. What most cards share is said in words.
 - **A file** ends at its latest commits, with **History** and **Blame**, and **Diff** when it's changed.
 - **Compare** with uncommitted changes, a branch's base, a release or any other point: each card says how many of its files changed, new and removed folders and files are marked, and a link that's new has a **+** and one that's gone a **−** and dashes.
 
@@ -42,7 +42,8 @@ By keyboard: Tab to the cards, move with the arrow keys, Enter to go in, and Esc
 - **A lane is a folder** the range changed, in the same color as on the map. The first ten have a lane each, and the rest share **Other folders**. A folder's name opens it, so its own folders become the lanes.
 - **A bubble is one commit's lines in one folder**, larger with more lines. A very large commit is drawn at the largest size, so the rest stay visible. The row above counts the commits, and your tags are marked along the top.
 - **The range** is **Today**, **This week** (from Monday), a branch since its base, since a release, since another point, or uncommitted changes alone. Today and This week are only in Timeline, and choosing one doesn't change what the other modes compare.
-- **Uncommitted changes** are dashed circles at the **now** line, when the range reaches the code you have checked out.
+- **Uncommitted changes** are dashed circles at the **now** line, when the range reaches the code you have checked out. With nothing committed in the range, the axis is the day up to now.
+- **A long stretch without commits** is left out of the axis and labelled, such as **12 days without commits**, so the rest has room. The dates stay in view, and **More below** says when there are more lanes than fit.
 - **Point at a bubble**, or move with the arrow keys (left and right by commit, up and down by folder), for its subject, hash, time, lines and folders. Click it, or press Enter, to open the commit in History. An uncommitted bubble opens its largest file in Changes.
 - A merge on your branch counts what it brought in. At most the latest 5,000 commits are drawn.
 

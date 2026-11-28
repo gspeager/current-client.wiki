@@ -17,32 +17,32 @@ Where the branch is checked out, here or in a worktree, **Uncommitted changes** 
 
 ## The overview
 
-Totals by status, file type and kind (tests, generated files, lockfiles), and your notes. The list groups files by folder, with a test after the code it's for.
+Totals by status, file type and kind (tests, generated files, lockfiles), and your notes, then **Worth a second look**, **Rewritten along the way** and **Structure**, in two columns in a wide window. The list groups files by folder, with a test after the code it's for.
+
+## Worth a second look
+
+Below the totals, facts about the whole change, each with why it's there: the same checks as [what's staged](Committing-Changes) when you commit. Click one to open its file, on its line where it has one, in the old version for something removed. A secret added in one commit and removed in a later one is listed too, since it's still in what you push; past 500 commits only the total change is read. They're facts, not a score, and nothing is blocked. Turn any off in **Settings → Git → Worth a second look**.
 
 ## Rewritten along the way
 
-Below the totals, **Rewritten along the way** shows where the change redid its own work: lines one commit wrote and a later commit in the same change changed or removed. When an agent writes something and rewrites it two commits later, that's where to read most carefully.
+Next, **Rewritten along the way** shows where the change redid its own work: lines one commit wrote and a later commit in the same change changed or removed. When an agent writes something and rewrites it two commits later, that's where to read most carefully.
 
 - **Rewritten** in the totals gives the lines and their share of everything written.
-- **By commit** has a bar for each commit, its height the lines that commit redid. Point at one for its subject.
-- **By file** ranks files by rewritten lines, with a bar of what was kept and what was rewritten, and a square for each commit that touched it. Click one to open it.
+- **By commit** has a bar for each commit, its height the lines that commit redid, with the count above and the short hash below. Point at one for its subject.
+- **By file** ranks files by rewritten lines, with a bar of what was kept and what was rewritten, and how many commits touched it. Click one to open it.
 - In the file list, a file with rework shows **↺** and its count.
 
 A line deleted and added back unchanged in the same commit, apart from indentation, was moved, and doesn't count. Neither do blank lines, or lines written before the change began. Only commits are read, so uncommitted changes aren't counted, and a change of more than 300 commits counts its newest 300. Nothing shows when nothing was rewritten.
 
 ## Structure
 
-Below that, **Structure** shows what the change does to the code's structure before any lines:
+Last, **Structure** shows what the change does to the code's structure before any lines:
 
 - **The folders it touches,** with new ones and gone ones marked, drawn with the links between folders it adds (**+**) or removes (**−**, dashed). Links come from the same languages as Explore's Structure.
 - **Read first:** the change's folders that its other folders use, and files much of the code uses.
 - **Skim:** lockfiles, generated files, renames with nothing else changed, and folders with a few lines.
 
 A folder opens its files alone in the list, with **Show all** to go back. A large restructure, more than 20 links or 14 folders, is listed rather than drawn. In a partial clone, and in languages Structure doesn't read, it shows folders only.
-
-## Worth a second look
-
-Below the totals, facts about the whole change, each with why it's there: the same checks as [what's staged](Committing-Changes) when you commit. Click one to open its file, on its line where it has one, in the old version for something removed. A secret added in one commit and removed in a later one is listed too, since it's still in what you push; past 500 commits only the total change is read. They're facts, not a score, and nothing is blocked. Turn any off in **Settings → Git → Worth a second look**.
 
 ## Ticking files as read
 
@@ -52,13 +52,13 @@ Ticks are kept per branch, or per worktree when no branch is checked out in it. 
 
 ## Since last read
 
-Once something is read, **Since last read** above the list shows only what's new: files not read yet, and files that changed again with the lines that changed since, uncommitted ones included. Above such a file's diff, **Show the whole change** and **Show what changed since** go between the two. A change you read that has since been undone is listed as well.
+Once something is read, **Since last read** above the list shows only what's new: files not read yet, and files that changed again with the lines that changed since, uncommitted ones included. The overview's sections still cover the whole change, and say **Whole change**. Above such a file's diff, **Show the whole change** and **Show what changed since** go between the two. A change you read that has since been undone is listed as well.
 
 A rebase, an amend or a merge of the target doesn't make a file new. What you read is first brought onto the new base, so the base's own changes aren't among what's shown. Where the two conflict, the file says so and the base's changes show too.
 
 ## Notes to yourself
 
-**Add note** is for the whole file. For one line, use the button beside it, with the diff unified or lines wrapped. A note keeps the line it was written on: it moves with that line, and is marked **Outdated** when the line changes, with the line as it was.
+**Add note**, above the diff, is for the whole file; **Save note** keeps it. For one line, use the button beside it, with the diff unified or lines wrapped. An added or deleted file is always shown unified. A note keeps the line it was written on: it moves with that line, and is marked **Outdated** when the line changes, with the line as it was.
 
 **Copy review notes** copies them all as text, with file and line. Notes are kept in the app's own file, outside the repository. If the branch is deleted they stay, marked **Gone** under **Notes** in Go to anything.
 

@@ -31,7 +31,7 @@ The same filters can be typed in the search box, beside the words you search for
 | `since:2026-01-15`, `since:today`, `since:30d` | commits from that day, today or the past 30 days |
 | `until:2026-03-31` | commits up to the end of that day |
 
-`since:` and `until:` also take anything Git understands, such as `since:"2 weeks ago"`. Filters you type show in the Filters menu and its count, and what you choose in the menu appears in the box, so the two always agree. Any other word is searched in subjects, authors and hashes, a word with an unknown key such as `path:src` included.
+`since:` and `until:` also take anything Git understands, such as `since:"2 weeks ago"`. Filters you type show in the Filters menu and its count, and what you choose in the menu appears in the box, so the two always agree. Any other word is searched in subjects, authors and hashes, a word with an unknown key such as `path:src` included. When nothing matches, the list says so, with **Clear** to empty the box, and the toolbar stays so the filters can be changed.
 
 You can also copy the currently visible graph as ASCII text.
 
