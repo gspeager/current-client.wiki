@@ -31,7 +31,7 @@ Each tile has its status as a letter on a small square: **A** added, **M** modif
 
 - **Click a card** to go into it. The path at the top goes back up. A folder that holds only one folder isn't a step.
 - **Point at a card** to dim what it doesn't touch.
-- **A file** ends at its latest commits, with **History** and **Blame**, and **Diff** when it's changed.
+- **A file** ends at its latest commits, with **History** and **Blame**, and **Diff** when it's changed. As in History, a commit's issue or pull request number opens it, and its type is dimmed in a repository that uses conventional commits.
 - **Compare** with uncommitted changes, a branch's base, a release or any other point: each card says how many of its files changed, new and removed folders and files are marked, and a link that's new has a **+** and one that's gone a **−** and dashes.
 
 ### Structure's limits
