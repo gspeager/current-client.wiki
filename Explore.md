@@ -51,11 +51,15 @@ Each tile has its status as a letter on a small square: **A** added, **M** modif
 - **A bubble is one commit's lines in one folder**, larger with more lines. The row above counts the commits, and your tags are marked along the top.
 - **The range** is **Today**, **This week** (from Monday), a branch since its base, since a release, since another point, or uncommitted changes alone. Today and This week are only in Timeline, and choosing one doesn't change what the other modes compare.
 - **Uncommitted changes** are dashed circles at the **now** line, when the range reaches the code you have checked out. With nothing committed in the range, the axis is the day up to now.
-- **Point at a bubble** for its subject, hash, time, lines and folders. Click it to open the commit in History. An uncommitted bubble opens its largest file in Changes.
+- **Point at a bubble** for its subject, hash, author, time, lines and folders. Click it to open the commit in History. An uncommitted bubble opens its largest file in Changes.
+
+### By author
+
+**Authors**, beside the range, gives each author a lane in place of each folder: who worked when, and how much. The authors with the most lines changed come first, each with their initials badge in their color. Each commit is one bubble in its author's lane, sized by its lines in the folder, and uncommitted changes are in the lane of the user set in Git's settings. The folder, the range and the Tests, Generated and Lockfiles boxes apply as for folders, and Save as image draws the author lanes. **Folders** goes back. Names come from the commits, and their colors from your own badge colors; nothing is fetched.
 
 ### Timeline's limits
 
-- **Ten folder lanes.** The first ten folders have a lane each, and the rest share **Other folders**, an eleventh lane. **More below** says when there are more lanes than fit.
+- **Ten lanes.** The first ten folders, or authors, have a lane each, and the rest share **Other folders** or **Other authors**, an eleventh lane. **More below** says when there are more lanes than fit.
 - **A very large commit** is drawn at the largest size, so the rest stay visible.
 - **A long stretch without commits** is left out of the axis and labeled, such as **12 days without commits**, so the rest has room. The dates stay in view.
 - **A merge** on your branch counts what it brought in.
@@ -69,4 +73,4 @@ Each tile has its status as a letter on a small square: **A** added, **M** modif
 
 - **Code and Changes:** Tab to the map. The arrow keys go to the next file that way, and Page Up and Page Down through all of them in turn. Enter opens the file, Shift+Enter its folder, and Backspace or Escape goes back out.
 - **Structure:** Tab to the cards and move with the arrow keys. Enter goes into a card, and Escape or Backspace goes back up.
-- **Timeline:** Tab to the chart. Left and right move by commit, up and down by folder, and Enter opens the commit in History.
+- **Timeline:** Tab to the chart. Left and right move by commit, up and down by lane, and Enter opens the commit in History.
