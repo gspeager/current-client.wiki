@@ -4,6 +4,23 @@ The **Handoff** tab is where a branch is read before it goes to your peers: what
 
 It works with host integration off. Merges are in memory, and nothing is fetched or pushed.
 
+## Reading an agent's work
+
+An agent can write a branch faster than anyone can read it. Handoff is the order to read it in, from the agent's first round to the pull request:
+
+1. **See what it did since its last commit.** While an agent works in a [worktree](Worktrees-and-Submodules), choose its branch and **Uncommitted**. Only what isn't committed yet is listed, against its own last commit: what this round changed, before it's committed and before it's mixed with the rest. **Summary** shows the files, the folders and anything worth a second look, and **Files** reads them. Commit it, or send the agent back.
+2. **Check where the branch stands.** Choose **Branch** for everything against the branch it will merge into, such as `develop`. Read **Summary**'s checks from the top:
+   - **Merge** says whether it merges cleanly into its target. A conflict opens the files.
+   - **Other branches** names the branches it would conflict with, and **Worktrees** the other agents working on the same files. Merge or stop one of them while the change is small.
+   - **Tasks** says whether your tests ran on the code as it is now. **Out of date** means they ran on something else.
+   - **Second look** counts what an agent tends to do to get a task to pass: skipped tests, silenced checkers, secrets, changed CI files and agent instructions.
+3. **Look at the shape before the lines.** **Where it changed** lists the folders, largest first, and which to read first. **Structure** draws the links between folders the change adds or removes: a new link is a design decision nobody made. **How it was built** marks the commits that redid earlier work; that's where the agent took several tries.
+4. **Read it file by file.** **Files** is [Read through](Read-Through). Its overview opens what needs a look: findings, conflicts, failed tasks. Tick each file as you read it, and add notes to a file or a line.
+5. **Send it back, then read only what's new.** **Copy review notes** gives the agent its next instructions, each with its file and line. When it's done, **Since last read** in Files shows only the files that changed again, and only their new lines.
+6. **Hand it on.** When everything is read, merges cleanly and the tasks are current, create the pull request. Its form says how much of the branch you've read, and **Add to description** puts your notes in it. From there it's your peers' turn, in [Pull Requests & Reviews](Pull-Requests-and-Reviews).
+
+The same order works for a coworker's branch: fetch, choose it, and start at step 2.
+
 ## Choosing what to read
 
 Across the top:
@@ -25,7 +42,7 @@ Everything below follows what's chosen here.
 ## The views
 
 - **Files** is [Read Through](Read-Through): every file, ticked as you read it, with notes.
-- **Map** is Explore's code map of only what changed, and **Structure** Explore's structure with what changed marked, both for this branch against its target. For **Uncommitted**, they show the uncommitted work of the branch checked out here.
+- **Map** is Explore's code map of only what changed, and **Structure** Explore's structure with what changed marked, both for this branch against its target. They include uncommitted work for the branch checked out in this window, and **Uncommitted** shows only that. A branch checked out in another worktree shows its commits; open the worktree as its own tab for its uncommitted work.
 - **Worktrees** is the [worktree board](Worktree-Board-and-Tasks).
 - **Conflicts** is the [Conflict grid](Conflict-Grid) of every branch.
 

@@ -26,7 +26,7 @@ The board updates every few seconds while it's open, so one place shows every ag
 
 When an agent says it's done, open the [Handoff](Handoff) tab on its branch: pick it at the top, or use **Read through** on its column of the board, the book button on its row in Worktrees, a branch's context menu, or a pull request whose head is on your computer. Every file the change touches is there, against where its branch left the default branch, with uncommitted changes included. To see only what the agent did since its last commit, choose **Uncommitted**.
 
-Start with **Summary**: the files and lines, which folders it touched, a bar for each commit, and a line each for whether it merges cleanly, its tasks, what's worth a second look and the other worktrees. Then:
+Start with **Summary**: the files and lines, which folders it touched, a bar for each commit, and a line each for whether it merges cleanly, its tasks, what's worth a second look and the other worktrees. [Reading an agent's work](Handoff#reading-an-agents-work) on the Handoff page goes through the checks in order. Then:
 
 - **Structure** draws the folders the change touches and the links between folders it adds or removes. Did the agent stay where you expected? A new link from one folder to another is a design decision, made without anyone deciding it.
 - **Files** is [Read through](Read-Through). Its overview starts with **Read first**, the folders the rest of the change uses, so you read them before what depends on them, and **Skim**: lockfiles, generated files and small edits.
