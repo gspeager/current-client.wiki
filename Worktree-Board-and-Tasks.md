@@ -4,14 +4,16 @@ The worktree board shows every [worktree](Worktrees-and-Submodules) of a reposit
 
 ## Worktree board
 
-**Worktree board**, from the columns button in the Worktrees section or Go to anything, has a column for each worktree:
+**Worktree board**, from the columns button in the Worktrees section or Go to anything, opens the **Worktrees** view of the [Handoff](Handoff) tab. It has a column for each worktree:
 
 - **Its branch, changed files and lines,** and the commits it's ahead of and behind the default branch. The base worktree's column says **Base branch** instead.
 - **running,** when a process is running in its terminal.
+- **How much is read,** such as **12 of 40 read**, for its [Read through](Read-Through) against the default branch. Click it to read. The base worktree's column doesn't have one.
+- **Would conflict with** the default branch, when its work, uncommitted included, would conflict if merged there, with the files on pointing.
 - **What collides.** A file marked with a warning would conflict with another worktree, uncommitted work included; point at the mark for which. A colliding file that's only in committed work has a dot, **Committed**. Below the columns, a grid laid out as the [Conflict grid](Conflict-Grid) has every pair, with **·** for none and a number for how many files, and the pairs that would conflict beside it. Open a pair for its files.
 - **Read through**, **Open** and **Terminal**, the buttons beside a column's name, go to that worktree, and **New worktree** adds one.
 
-The board fills the window. Columns that don't fit scroll sideways, with how many more are on each side. A long file list ends with how many more files there are.
+The board fills the tab. Columns that don't fit scroll sideways, with how many more are on each side. A long file list ends with how many more files there are.
 
 Tick **On board** beside a task in **Tasks** to show its last result in each column: whether it passed and how long ago, such as **Passed · 3m**, and whether that's on the code as it is now. Run or stop it from the column.
 

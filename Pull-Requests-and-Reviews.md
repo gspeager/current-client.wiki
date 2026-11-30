@@ -10,7 +10,7 @@ After you push a branch that has no pull request yet, a line above the views off
 
 ### In the app
 
-With integration on, **Create pull request** opens a form in the app: the title and description are filled in from your branch's commits and your repository's pull request template, the target is the default branch, and a switch makes it a draft. If the branch isn't pushed yet, it is pushed first. It needs a token with write access, as merging, reviewing and writing to issues do (GitLab `api` scope; GitHub write access to pull requests); with a read-only token the app tells you which scope is missing, and the host's own form is still one click away. The new pull request appears on the branch at once.
+With integration on, **Create pull request** opens a form in the app: the title and description are filled in from your branch's commits and your repository's pull request template, the target is the default branch, and a switch makes it a draft. If the branch isn't pushed yet, it is pushed first. It needs a token with write access, as merging, reviewing and writing to issues do (GitLab `api` scope; GitHub write access to pull requests); with a read-only token the app tells you which scope is missing, and the host's own form is still one click away. The new pull request appears on the branch at once. Above the title, the form says how much of the branch you've read in [Read through](Read-Through), such as **Read through 12 of 40 read**.
 
 When the repository has a `CODEOWNERS` file, the form lists **Suggested reviewers**: the owners of the files the branch changes against the target branch, read locally with your host's rules. The form doesn't request their review on the host; add them there once the pull request exists.
 

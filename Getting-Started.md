@@ -46,8 +46,8 @@ Each tab remembers its own state: the active view, the selected file or commit, 
   - Collapsed, the sidebar is a rail of the same sections and actions in the same order, with the Toolbox's at the bottom.
 - **Main area**: one tab for each view.
   - **Changes** (with the count of changed files) and **History** come first.
-  - **Pull requests** (**Merge requests** on GitLab) and **Issues** follow while [host integration](Host-Integration) is on.
-  - After a divider: **Activity**, **Releases** and **Explore**.
+  - **Issues** and **Pull requests** (**Merge requests** on GitLab) follow while [host integration](Host-Integration) is on.
+  - After a divider: **Activity**, **Explore**, **[Handoff](Handoff)** and **Releases**.
   - A repository opens on Changes.
 - **Status bar** (bottom): where the repository stands.
   - The current branch, when the repository was last fetched, and the host line when integration is on.
@@ -59,7 +59,7 @@ Every row in the sidebar (branches, stashes, tags, remotes, worktrees, submodule
 
 Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Go to anything, a palette for jumping to branches, other open or recent repositories, files, commits and tags, and for every feature by name, in groups:
 
-- **Views**: Keyboard shortcuts, Changes, History, Pull requests (or Merge requests), Issues, Activity, Explore, Releases, Inbox
+- **Views**: Keyboard shortcuts, Changes, History, Issues, Pull requests (or Merge requests), Activity, Explore, Handoff, Releases, Inbox
 - **Create**: New branch…, New issue…, New pull request…, Stash changes, Add worktree, Add remote, New tag…
 - **Release**: Release readiness (opens [Next release](Releases-and-the-Changelog#next-release) in the Releases tab), Publish release…
 - **Sync**: Fetch all remotes, Pull, Pull (merge), Pull (rebase), Push

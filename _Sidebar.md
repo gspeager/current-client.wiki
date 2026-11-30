@@ -5,6 +5,7 @@
 
 **Agents**
 - [Understanding Your Agents](Understanding-Your-Agents)
+- [Handoff](Handoff)
 - [Read Through](Read-Through)
 - [Explore](Explore)
 - [Worktree Board & Tasks](Worktree-Board-and-Tasks)

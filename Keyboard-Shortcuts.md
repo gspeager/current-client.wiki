@@ -10,7 +10,7 @@ Every shortcut in one place, and the actions reachable from anywhere in the app.
 | <kbd>⌘P</kbd> <kbd>⌘⇧P</kbd> | <kbd>Ctrl+P</kbd> <kbd>Ctrl+Shift+P</kbd> | Also open Go to anything, matching editors. Each of these keys closes it again |
 | <kbd>⌘⇧F</kbd> | <kbd>Ctrl+Shift+F</kbd> | [Search in files](Search-in-Files) |
 | <kbd>?</kbd> | <kbd>?</kbd> | List every keyboard shortcut (also **Shortcuts** in the status bar) |
-| <kbd>⌘1</kbd> to <kbd>⌘7</kbd> | <kbd>Ctrl+1</kbd> to <kbd>Ctrl+7</kbd> | Switch between Changes, History and the other views, in tab order |
+| <kbd>⌘1</kbd> to <kbd>⌘8</kbd> | <kbd>Ctrl+1</kbd> to <kbd>Ctrl+8</kbd> | Switch views in tab order: Changes, History, Issues, Pull requests, Activity, Explore, Handoff, Releases. Without a host's tabs, the later views move up |
 | <kbd>F6</kbd> <kbd>⇧F6</kbd> | <kbd>F6</kbd> <kbd>Shift+F6</kbd> | Move to the next or previous pane |
 | <kbd>⌘B</kbd> | <kbd>Ctrl+B</kbd> | Collapse or expand the sidebar |
 | <kbd>⌃\`</kbd> | <kbd>Ctrl+\`</kbd> | Open [the terminal panel](The-Terminal-Panel), or hide it from inside |

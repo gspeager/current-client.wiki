@@ -11,6 +11,7 @@ This wiki is a user manual. It explains what each part of the app does and how t
 ## Agents
 
 - **[Understanding Your Agents](Understanding-Your-Agents)**: following what coding agents do, from the worktree each starts in to the change you merge
+- **[Handoff](Handoff)**: a branch against its target before it goes to peers: a summary, its files, where it changed, the worktrees and what would conflict
 - **[Read Through](Read-Through)**: a branch, worktree or pull request read file by file before it goes anywhere
 - **[Explore](Explore)**: a map of the code, of a change, of its structure and of when it changed
 - **[Worktree Board & Tasks](Worktree-Board-and-Tasks)**: every worktree side by side, and test results tied to the code they ran on

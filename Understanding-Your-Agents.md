@@ -12,26 +12,27 @@ Run each agent in its own [worktree](Worktrees-and-Submodules): a folder with it
 - Start the agent in that folder. **Terminal** on the worktree's column of the board opens a shell there.
 - Name the branch after the task, such as `agent/coupon-codes`. Later the name says what the work was for.
 
-Then open the [worktree board](Worktree-Board-and-Tasks), from the columns button in Worktrees or Go to anything. It has a column for each worktree: its branch, its changed files and lines, the commits it's ahead of and behind the default branch, and **running** while its terminal has a process running.
+Then open the [worktree board](Worktree-Board-and-Tasks), from the columns button in Worktrees or Go to anything; it's a view of the [Handoff](Handoff) tab. It has a column for each worktree: its branch, its changed files and lines, the commits it's ahead of and behind the default branch, how much of it you've read, and **running** while its terminal has a process running.
 
 ## 2. Watch while they work
 
 The board updates every few seconds while it's open, so one place shows every agent.
 
-- **Collisions.** A file with a warning mark would conflict with another worktree, uncommitted work included. The grid below the columns counts the files for every pair. When two agents are in the same file, stop one of them, or merge one before the other carries on, while the change is still small.
+- **Collisions.** A file with a warning mark would conflict with another worktree, uncommitted work included, and a column says when its work would conflict with the default branch. The grid below the columns counts the files for every pair. When two agents are in the same file, stop one of them, or merge one before the other carries on, while the change is still small.
 - **Test results.** In [Tasks](Worktree-Board-and-Tasks#tasks), tick **On board** beside your test command to show its last result in each column. A result belongs to the code it ran on, so when the agent changes a file after the tests ran, it says **out of date**. An agent that says it's finished, beside a result that's out of date, hasn't run the tests on what it handed over.
 - **Where the work goes.** **Open** on a column opens that worktree as its own tab. There, **Explore → Timeline** on **Today** shows its commits as bubbles in a lane for each folder, with uncommitted changes as dashed circles at the **now** line. An agent working in folders the task never mentioned shows as a lane you didn't expect. **Explore → Changes** on uncommitted changes maps what it's edited so far, each file sized by its lines changed.
 
 ## 3. Read the change before it's merged
 
-When an agent says it's done, open [Read through](Read-Through): **Read through** on its column of the board, the book button on its row in Worktrees, a branch's context menu, or a pull request whose head is on your computer. Every file the change touches is there, against where its branch left the default branch, with uncommitted changes included.
+When an agent says it's done, open the [Handoff](Handoff) tab on its branch: pick it at the top, or use **Read through** on its column of the board, the book button on its row in Worktrees, a branch's context menu, or a pull request whose head is on your computer. Every file the change touches is there, against where its branch left the default branch, with uncommitted changes included. To see only what the agent did since its last commit, choose **Uncommitted**.
 
-Start with the overview, before any lines:
+Start with **Summary**: the files and lines, which folders it touched, a bar for each commit, and a line each for whether it merges cleanly, its tasks, what's worth a second look and the other worktrees. Then:
 
 - **Structure** draws the folders the change touches and the links between folders it adds or removes. Did the agent stay where you expected? A new link from one folder to another is a design decision, made without anyone deciding it.
-- **Read first** names the folders the rest of the change uses, so you read them before what depends on them. **Skim** names lockfiles, generated files and small edits.
+- **Files** is [Read through](Read-Through). Its overview starts with **Read first**, the folders the rest of the change uses, so you read them before what depends on them, and **Skim**: lockfiles, generated files and small edits.
 - **Worth a second look** lists what an agent tends to do to get a task to pass: tests skipped or removed, checkers silenced, a secret added (even one removed in a later commit, since it's still in what you push), CI files changed, and changes to agent instructions such as `AGENTS.md`. Each opens its file on its line.
-- **Rewritten along the way** counts the lines one commit wrote and a later commit in the same change changed or removed. Moved lines don't count. A tall bar is a commit where the agent redid its earlier work, and the files at the top of the list are where it took several tries. Read those most carefully.
+- **Would conflict** names the files that would conflict with the default branch, and **Tasks** whether the tests ran on the code as it is now.
+- **Rewritten along the way** counts the lines one commit wrote and a later commit in the same change changed or removed. Moved lines don't count. In the Summary's **How it was built**, a commit marked with rewritten lines is one where the agent redid its earlier work, and the files at the top of the section's list are where it took several tries. Read those most carefully.
 
 Then read file by file. Tick each file once you've read it, and **Next unread** goes on to the next. **Add note** leaves a note on a file, or on one line from the button beside it.
 
