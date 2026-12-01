@@ -43,6 +43,7 @@ Above the commit message, Changes lists anything worth a second look in what's s
 - **New dependencies:** each package a manifest such as `package.json` or `go.mod` lists that it didn't before, on the line that adds it. A version bump isn't new, and neither is a `go.mod` line marked `// indirect`.
 - **Sweeping changes to generated files:** 20 or more in folders like `dist/` and `vendor/`.
 - **Fewer tests** than before, or **tests skipped**. Moving or renaming a test doesn't count.
+- **Test expectations changed with the code:** an assertion or expected value removed or rewritten in a test file, such as `expect(total).toBe(30)` or `want := 30`, when the same change edits code. A test may pass because it changed, not the code. Changes to tests alone don't count.
 - **A checker silenced,** such as `eslint-disable`, `@ts-ignore`, `nolint` or `noqa`.
 - **CI files** and **agent instructions** changed, such as `.github/workflows/` or `AGENTS.md`.
 - **Database migrations** added, changed or deleted.
