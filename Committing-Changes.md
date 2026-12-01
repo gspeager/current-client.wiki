@@ -40,6 +40,7 @@ Above the commit message, Changes lists anything worth a second look in what's s
 - **Conflict markers** left in.
 - **Files over 10 MB.**
 - **A lockfile changed without its manifest,** or packages changed in a manifest without its lockfile.
+- **New dependencies:** each package a manifest such as `package.json` or `go.mod` lists that it didn't before, on the line that adds it. A version bump isn't new, and neither is a `go.mod` line marked `// indirect`.
 - **Sweeping changes to generated files:** 20 or more in folders like `dist/` and `vendor/`.
 - **Fewer tests** than before, or **tests skipped**. Moving or renaming a test doesn't count.
 - **A checker silenced,** such as `eslint-disable`, `@ts-ignore`, `nolint` or `noqa`.
