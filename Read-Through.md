@@ -38,7 +38,7 @@ The files that would conflict if the change, uncommitted work included, were mer
 
 ## Tasks
 
-The last result of each of the worktree's [tasks](Worktree-Board-and-Tasks#tasks), and whether it ran on the code as it is now. Tasks ticked **On commit** or **On push** that haven't run there are listed as **not run here**. Opens by itself when one failed. Run them from Tasks.
+The last result of each of the worktree's [tasks](Worktree-Board-and-Tasks#tasks), and whether it ran on the code as it is now. Tasks ticked **On commit** or **On push** that haven't run there are listed as **not run here**. Its line says how many results are out of date, failed or passed. Opens by itself when one failed. Run them from Tasks.
 
 ## Rewritten along the way
 
