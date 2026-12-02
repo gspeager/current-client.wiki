@@ -28,7 +28,7 @@ Right-click a file, or use its **More actions** button:
 - Stash (just this file)
 - Copy path
 - View file history
-- View blame (tracked files only — see [Blame & Bisect](Blame-and-Bisect))
+- Blame (tracked files only — see [Blame & Bisect](Blame-and-Bisect))
 - Add to `.gitignore`, or add its extension to `.gitignore` (untracked files only)
 - Discard changes
 - Open in your configured external diff tool
