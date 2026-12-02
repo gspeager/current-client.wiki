@@ -27,6 +27,7 @@ Click the line number of a changed line to select it; Shift-click another to sel
 - **Submodules** — a changed submodule lists the commits it moved between, instead of two commit hashes. See [Worktrees & Submodules](Worktrees-and-Submodules).
 - **Git LFS files** — labelled **LFS** in Changes, and show their size change instead of the pointer text Git stores. If Git LFS isn't installed, the diff says so.
 - **Large files** — files over 1 MiB show a size warning instead of rendering immediately, with a "Load anyway" option. This protects against the app freezing on huge files.
+- **Long diffs** — only the lines on screen are drawn, so a diff of tens of thousands of lines opens in a fraction of a second and scrolls smoothly.
 
 ## Opening elsewhere
 
