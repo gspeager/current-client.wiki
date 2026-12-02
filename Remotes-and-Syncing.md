@@ -43,3 +43,11 @@ Off by default. Turn it on in Settings to have Current Client fetch automaticall
 ## After a sync
 
 The status bar says how the last action went, such as "Pushed main to origin/main" or "Fetched", in place of **Ready**. After a commit or pull, it also offers **Undo**. The message stays until the next action or a repository switch. A failure appears above the view with Git's message.
+
+A fetch from the header's **Fetch** button that fails shows **Fetch failed** beside the button instead. Click it for Git's message and output; click elsewhere or press **Escape** to close it.
+
+## Show Git output
+
+Under the message of a failed push, pull or fetch, a failure in a dialog, or one in the Toolbox, **Show Git output** opens what Git did: the command that ran, with its arguments and exit code, and what Git said. **Copy** copies it. It starts closed, so the one-sentence message is all you see until you open it.
+
+A password in a remote's address, an `http.extraheader` value and anything shaped like a token are shown as `<token>`, in the command and the output alike.
