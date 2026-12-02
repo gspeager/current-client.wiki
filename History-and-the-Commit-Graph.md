@@ -10,18 +10,35 @@ The commit list is virtualized, so it stays fast even in large repositories. Eac
 
 ## Searching and filtering
 
-The toolbar has a free-text search (subject, author, or SHA) and a branch select: all branches (the default), the current branch, or a specific one. Your choice of branch is remembered next time; if that branch no longer exists, History shows all branches. Stashes are never part of the list, and the line under it says so.
+The toolbar has a search box (subject, author, or SHA) and a branch select: all branches (the default), the current branch, or a specific one. Your choice of branch is remembered next time; if that branch no longer exists, History shows all branches. Stashes are never part of the list, and the line under it says so.
 
 **First parent only**, beside the branch select, follows only each merge's first parent, so a repository that merges everything reads as its main line of merges without every side branch's commits in between; the graph draws that line as one lane, and a merge's details still list every parent. It works with the branch select (with all branches, each branch contributes its own first-parent line) and with the filters, and is remembered like the branch choice.
 
-**Filters** opens the rest, and shows how many are in effect:
+**Filters** opens the rest, and its badge shows how many are in effect:
 
 - Time (today, the past 7, 30 or 90 days)
 - Commit type (if you use Conventional Commits) — including a dedicated filter for breaking changes
 - Author
+- **Until** — commits up to a date
 - Hide merges
 
-You can also copy the currently visible graph as ASCII text.
+### Typing filters in the search box
+
+Type `author:`, `type:`, `since:` or `until:` beside the words you search for, such as `author:"Ada Lovelace" since:7d login`. They set the same filters as the Filters menu and count toward its badge, and a change in the menu shows in the box.
+
+- `author:` — part of a name or email. Put a name with a space in quotes.
+- `type:` — a Conventional Commit type, such as `type:fix`. `type:breaking` finds breaking changes.
+- `since:` and `until:` — a date such as `2026-11-01`, `today`, a number of days such as `30d`, or anything Git reads, such as `since:"2 weeks ago"`.
+
+Any other word, an unknown key included, is searched as text. When nothing matches, the toolbar stays so you can change the filter, and **Clear** empties the box.
+
+### Copying and saving the graph
+
+You can copy the currently visible graph as ASCII text.
+
+**Save as image** saves the graph as a PNG or an SVG, in the theme it's shown in, headed with the repository's name, the branch and filters, and the date. Choose the rows **On screen**, or **From the top**, up to 500. Clear **People's names and initials** to leave out who wrote each commit; an author filter or a search, which may name a person, is then described instead of quoted. The SVG holds its fonts, so it looks the same on a computer without the app. The file goes where you choose and nowhere else.
+
+**Read through**, the last button in the toolbar, reads through the branch shown, or the current branch when all branches are shown, in [Handoff & Read Through](Handoff-and-Read-Through).
 
 ## Acting on a commit
 
@@ -36,7 +53,7 @@ A commit has one list of actions, in the same order wherever you find it — the
 - Copy SHA
 - Open on host, when the repository has one
 
-Selecting a commit opens the inspector, a fixed-width pane on the right: author, when it was committed, its parent, how many files changed, the branches it is on, its signature status, and the changed files. The first four actions are buttons there and the rest are under **More**. The author's badge colour is the control next to the name. Clicking a changed file shows its diff in place of the graph, with **History** at the top left to go back; the inspector stays, so you can move between the commit's files there.
+Selecting a commit opens the inspector, a fixed-width pane on the right: author, when it was committed, its parent, how many files changed, the branches it is on, its signature (**Verified** or **Unverified**, checked when the details open), and the changed files. The first four actions are buttons there and the rest are under **More**. The author's badge colour is the control next to the name. Clicking a changed file shows its diff in place of the graph, with **History** at the top left to go back; the inspector stays, so you can move between the commit's files there.
 
 **Cherry-pick** and **Revert** also work on merge commits, using the changes the merge brought in — so a merged pull request can be backed out in one step.
 
