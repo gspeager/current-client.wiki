@@ -13,11 +13,13 @@
 - Path to the Git executable — Current Client needs at least Git 2.23.
 - Toggle Conventional Commits on or off. Turning it off hides the commit-type picker and the changelog in the Releases tab, which keeps Next release; History still shows detected types either way.
 - **Settings in effect**, with a repository open: the Git settings it uses and which file each comes from, so you can work out why Git is behaving unexpectedly. It flags an author name or email that's missing or overridden, `core.autocrlf`, commit signing with no program or key to be found, no credential helper, and a global ignore file. It changes nothing, signs nothing and hides credentials. Signing is only checked by finding its program and key, so a key that exists but fails isn't flagged. It needs Git 2.26 or newer.
+- **Worth a second look**: a switch for each kind of finding listed above the commit message and in Read through, such as **Secret-looking strings**, **New dependencies**, **Placeholders left in** or **Agent instructions**. Turn a kind off and it isn't listed. Nothing is ever blocked either way.
 
 ## Tools and folders
 
 - Your preferred external editor.
 - A default folder for the Open/Clone dialogs to start from.
+- **Terminal command**: **Install** adds `current-client` to your terminal, so `current-client .` opens the folder you're in. The row shows where it writes before it does. On macOS and Linux that's `~/.local/bin`; when that folder isn't on your `PATH`, the row gives the line to add to your shell's startup file; add it and open a new terminal. On Windows it's a folder of the app's own, which Install adds to your `PATH`, and new terminals have it. The command returns at once, even when the app wasn't running. **Remove** takes it out again. Where the `.deb` or `.rpm` package already installed the command, the row only says where it is. **Install terminal command** in Go to anything opens this row.
 
 ## Diff
 
