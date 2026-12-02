@@ -19,6 +19,10 @@
 - [Blame & Bisect](Blame-and-Bisect)
 - [Stashes & Tags](Stashes-and-Tags)
 
+**Understanding a change**
+- [Handoff & Read Through](Handoff-and-Read-Through)
+- [Explore](Explore)
+
 **When things go wrong**
 - [Resolving Conflicts](Resolving-Conflicts)
 - [Undo & Recovering Work](Undo-and-Recovering-Work)

@@ -25,6 +25,11 @@ This wiki is a user manual — it explains what each part of the app does and ho
 - **[Blame & Bisect](Blame-and-Bisect)** — finding who changed a line, and which commit broke something
 - **[Stashes & Tags](Stashes-and-Tags)** — shelving work in progress, marking releases
 
+## Understanding a change
+
+- **[Handoff & Read Through](Handoff-and-Read-Through)** — reading a branch's whole change, file by file, before it goes to peers
+- **[Explore](Explore)** — a map of the code, its structure, and when and where it changed
+
 ## When things go wrong
 
 - **[Resolving Conflicts](Resolving-Conflicts)** — merge, rebase, and cherry-pick conflicts
