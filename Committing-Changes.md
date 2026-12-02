@@ -40,6 +40,27 @@ Above the commit message, Changes lists anything worth a second look in what's s
 - **Conflict markers** left in.
 - **Files over 10 MB.**
 - **A lockfile changed without its manifest,** or packages changed in a manifest without its lockfile.
+- **New dependencies:** a package a manifest lists that it didn't before, such as in `package.json` or `go.mod`. A version bump isn't new.
 - **Sweeping changes to generated files:** 20 or more in folders like `dist/` and `vendor/`.
+- **Fewer tests,** and **tests skipped,** or marked to run alone so the rest are skipped.
+- **Test expectations changed with the code:** an assertion or expected value removed or rewritten in a test, when code changes too.
+- **Checkers silenced:** a directive such as `eslint-disable` or `@ts-ignore` added.
+- **Placeholders left in:** an added `TODO` or `FIXME`, or code such as `throw new Error('Not implemented')`.
+- **CI files,** **agent instructions** such as `AGENTS.md`, and **database migrations.**
+- **What a package exports,** added or removed.
 
-Click a finding to open its file, on its line where it has one. Findings only warn: they never stop a commit. Each rule can be turned off in **Settings → Git → Staged changes report**.
+[Handoff & Read Through](Handoff-and-Read-Through#worth-a-second-look) describes each, and checks a whole branch the same way.
+
+Click a finding to open its file, on its line where it has one. A long list stops at 100 and says how many more there are. Findings only warn: they never stop a commit. Each rule can be turned off in **Settings → Git → Worth a second look**.
+
+## Git hooks
+
+Git runs a repository's hooks on its own when you commit, push and more, and one can stop a commit. **Git hooks**, in Go to anything, or **Hooks** under Tools in the Toolbox, lists each hook Git would run: the files in the hooks folder, wherever `core.hooksPath` points, and with Git 2.54 or newer, hooks set in config, at any scope. With an older Git, it says hooks set in config don't run.
+
+Turn a hook off with its switch, and on again later, without deleting it:
+
+- On macOS and Linux, by its executable bit.
+- On Windows, by renaming it with `.off` on the end.
+- A hook set in config, by `hook.<name>.enabled` in the repository's own config.
+
+The list says when the hooks folder applies to every repository, set by `core.hooksPath` in your global or system config, and when it's shared by worktrees. When the folder is tracked in the repository, turning a hook off or on is a change to commit, and the app asks first. A hook written by Husky, pre-commit or Lefthook is named as theirs, and is turned off and on in that tool. Listing and switching hooks never runs one.
