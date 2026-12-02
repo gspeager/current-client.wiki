@@ -7,7 +7,8 @@ The Nav Pane's list is in three groups: **Checked out** (the current branch, wit
 ## Basics
 
 - **Double-click** a branch, or press **Enter** on it, to check it out.
-- **Right-click**, or use the row's **More actions** button, for: Checkout, Merge into current, Merge into current (no fast-forward), Squash into current, Rebase current onto, Compare with current, Set upstream…, Unset upstream, Rename, and Delete — plus, for a branch with an upstream, Delete *upstream* on remote…
+- **Right-click**, or use the row's **More actions** button, for: Checkout, Merge into current, Merge into current (no fast-forward), Squash into current, Rebase current onto, Read through, Compare with current, Set upstream…, Unset upstream, Rename, and Delete — plus, for a branch with an upstream, Delete *upstream* on remote…
+- **Read through**, in a branch's menu, a remote branch's too, opens every file the branch changes against where it left its target. See [Handoff & Read Through](Handoff-and-Read-Through).
 - Each branch shows ahead/behind counts against its upstream; hover a row for when it was last committed to.
 - A branch named after an issue, such as `123-fix-login`, shows its number as a link to that issue on your Git host, built from the remote's URL (see [History](History-and-the-Commit-Graph#links-to-issues-and-merge-requests)). Clicking the number opens the issue without checking out the branch.
 - A branch checked out in another worktree is marked as such — see [Worktrees & Submodules](Worktrees-and-Submodules).
@@ -70,6 +71,17 @@ Each branch keeps its own place in Changes: the selected file, how far its diff 
 **Branch review**, from the table button in the Branches sidebar or Go to anything, lists every local branch in one grid: how far it's ahead and behind its upstream and the default branch, whether it's merged (including squash merges), its last commit and author, and its pull request when a host is on. Click a column to sort by it, and filter to **Merged**, **Stale** (no commit in 30 days) or **Unpushed**.
 
 Tick branches and **Delete** them together. The current branch, the default branch and a branch in a worktree can't be ticked. An unmerged branch asks first, and **Undo** in the sidebar puts them all back.
+
+## Conflict grid
+
+**Conflict grid**, in Branch review or Go to anything, shows which of your branches would conflict with each other. It merges every local branch that isn't merged with every other, in memory, and shows how many files each pair would conflict in: a dot for a pair that merges cleanly, a number for one that doesn't. Move around it with the arrow keys, and press **Enter** to open a pair.
+
+Beside the grid, every pair that would conflict is listed with its files. Click a pair, in the list or the grid, to open it there: click one of its files to compare the two branches at that file, or **Compare** for the whole of both. **Only branches with a conflict** leaves out the branches that conflict with none. The same grid is Handoff's **Conflicts** view — see [Handoff & Read Through](Handoff-and-Read-Through).
+
+- It checks committed work only. For uncommitted work in each worktree, see the [Worktree board](Worktrees-and-Submodules#worktree-board).
+- It covers the 40 newest unmerged branches and says how many older ones it left out, along with any that share no history with the rest. It needs Git 2.38 or newer, and with Git 2.38 or 2.39 it covers the 12 newest.
+- Branches years apart take longer to merge. After a few seconds it stops, says how many pairs it didn't check, and **Check more** goes on.
+- It leaves nothing in the repository, and nothing is fetched, so it isn't available in a partial clone, where merging would fetch the files the clone left out.
 
 ## Rebasing onto another branch
 
