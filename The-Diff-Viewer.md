@@ -4,16 +4,16 @@ One diff viewer is used throughout the app: in Changes, commit details, History,
 
 ## Reading a diff
 
-- Switch between **side-by-side** and **unified** view.
-- **Wrap lines**, in the diff header's **View** menu, turns line wrapping off, so each line stays on one row. Side by side, each half then has its own scroll bars, and scrolling one side scrolls the other to match; unified, the diff scrolls sideways. The choice is remembered everywhere in the app.
+- Switch between **Split** and **Unified** view. In a narrow window the diff is unified only.
+- Clearing **Wrap lines**, in the diff header's **View** menu, keeps each line on one row. Side by side, each half then has its own scroll bars, and scrolling one side scrolls the other to match; unified, the diff scrolls sideways. The choice is remembered everywhere in the app.
 - Changed words are highlighted within the line.
 - Code gets syntax highlighting.
 - Long stretches of unchanged lines collapse. Click to expand them.
-- **Alt+↑** and **Alt+↓** (**⌥↑** and **⌥↓** on macOS) jump to the previous or next hunk.
+- **Alt+↑** and **Alt+↓** (**⌥↑** and **⌥↓** on macOS) jump to the previous or next hunk, as do **F7** and **Shift+F7**. With focus in the diff, **S**, **U** and **D** stage, unstage or discard the current hunk.
 
 ## Acting on a hunk
 
-Where staging applies (Changes), each hunk has its own **Stage**, **Unstage**, and **Discard** buttons, so a file needn't be staged or discarded whole. Discarding a hunk always asks for confirmation.
+Where staging applies (Changes), each hunk has its own **Stage hunk** or **Unstage hunk** and **Discard** buttons, so a file needn't be staged or discarded whole. Discarding a hunk always asks for confirmation; discarding a staged hunk removes it from both the index and the working tree. A new, untracked file is staged or discarded whole.
 
 ## Staging single lines
 
@@ -30,7 +30,7 @@ Click the line number of a changed line to select it; Shift-click another to sel
 
 ## Opening elsewhere
 
-Any diff can be opened in the external diff tool set in your Git config instead.
+In Changes, **Open in external tool** in the diff header opens the file in the diff tool set by `diff.tool` or `merge.tool` in your Git config.
 
 ## Dependency changes
 

@@ -5,18 +5,18 @@ Write a commit message, choose its type, and commit or commit and push, from the
 ## Writing a commit
 
 - A subject line (with a 72-character counter) and an optional body.
-- If your team uses [Conventional Commits](https://www.conventionalcommits.org), a type and scope picker appears. With that setting off the picker is hidden. History shows commit types either way.
+- A type picker, and a scope field once a type is chosen, add a [Conventional Commits](https://www.conventionalcommits.org) prefix to the subject. Turn them off with **Conventional Commits** in **Settings → Git**. History shows commit types either way.
 - Add co-authors from a picker of recently used authors: this adds `Co-authored-by:` trailers.
-- **Amend** prefills the previous commit's message, to edit and replace it.
+- **Amend last commit** prefills the previous commit's message, to edit and replace it; the button then reads **Amend**.
 - After **Squash into current** (see [Branches](Branches#merging-and-rebasing)), the message starts out listing the squashed commits, ready to edit.
-- **Allow empty** commits with nothing staged (for marker commits).
-- **Sign** signs the commit with GPG; its default comes from your Git configuration.
+- **Allow empty commit** commits with nothing staged (for marker commits).
+- **Sign this commit** signs it with the key Git is set up to sign with; it starts on when `commit.gpgsign` is set.
 
 Press **⌘/Ctrl+Enter** to commit from the message field.
 
 ## Commit and push
 
-The Commit button is a split button. Its dropdown has **Commit and push**, as one step, and **Undo last commit**.
+The Commit button is a split button. Its dropdown has **Amend last commit**, **Allow empty commit** and **Sign this commit**, then **Commit and push**, as one step, and **Undo last commit**, which removes the last commit and keeps its changes staged.
 
 If the commit being undone is already pushed, the confirmation says that this rewrites published history.
 
@@ -26,7 +26,7 @@ If your name or email isn't set, a prompt in the composer sets them before commi
 
 ## Validation
 
-The Commit button is disabled when the message is empty or nothing is staged. Amending is the exception: it needs no new staged changes.
+The Commit button is disabled, and says why, when the message is empty, nothing is staged, or your name and email aren't set. **Amend last commit** and **Allow empty commit** need no staged changes.
 
 ## Looking at a commit afterward
 

@@ -2,12 +2,12 @@
 
 Check out, create, merge, rebase, compare and clean up branches, from the sidebar or the branch menu in the header.
 
-The sidebar's list is in three groups: **Checked out** (the current branch, with `HEAD`, its ahead/behind counts and when it was last committed to), **Local** with a count, and **Remote** with a count, closed until you open it. A filter box above them narrows both lists. A branch that would conflict with the current one carries a **conflicts** badge (hover it for the files); when a remote branch would, the Remote header says how many.
+The sidebar's list has **Checked out** (the current branch, with `HEAD`, its ahead/behind counts and when it was last committed to), **Stacks** when there are any, **Local branches** with a count, and **Remote branches** with a count, closed until you open it. A filter box above them narrows both lists. A branch that would conflict with the current one carries a warning badge (hover it for the files); when a remote branch would, the Remote header says how many.
 
 ## Basics
 
 - **Double-click** a branch, or press **Enter** on it, to check it out.
-- **Right-click**, or use the row's **More actions** button, for every action: **Check out**, **Merge into current**, **Merge into current (no fast-forward)**, **Squash into current**, **Rebase current onto…**, **Read through**, **Compare with current**, **New stacked branch…**, **Stack current on this**, **Add note…**, **Rename…**, **Set upstream…**, **Unset upstream** and **Delete**. When the repository has a host there is **Open on host** too, and a branch with an upstream has **Delete *upstream* on remote…**
+- **Right-click**, or use the row's **More actions** button, for every action: **Check out**, **Merge into current**, **Merge into current (no fast-forward)**, **Squash into current**, **Merge *main* into current** and [**Tidy up history…**](History-and-the-Commit-Graph#tidy-up-history) (on the current branch), **Rebase current onto…**, **Read through**, **Compare with current**, **New stacked branch…**, **Stack current on this**, **Remove from stack**, **Add note…**, **Rename…**, **Set upstream…**, **Unset upstream** and **Delete**. When the repository has a host there is **Open on host** too, and **Create pull request…** for a pushed branch with none yet, and a branch with an upstream has **Delete *upstream* on remote…**
 - Each branch shows ahead/behind counts against its upstream; hover a row for when it was last committed to.
 - A branch named after an issue, such as `123-fix-login`, shows its number as a link to that issue on your Git host, built from the remote's URL (see [History](History-and-the-Commit-Graph#links-to-issues-and-pull-requests)). Clicking the number opens the issue without checking out the branch.
 - A branch checked out in another worktree is marked as such. See [Worktrees & Submodules](Worktrees-and-Submodules).
@@ -19,9 +19,9 @@ Checking out a remote branch from the Remote group or the branch dropdown (for e
 
 ## Creating a branch
 
-The new-branch form is also a **GitFlow** helper: choose **Start feature**, **Start release** or **Start hotfix** instead of a plain branch, and it prefixes the name (`feature/`, `release/`, `hotfix/`) and checks it out.
+The new-branch form is also a **GitFlow** helper: choose **Start feature**, **Start release** or **Start hotfix** instead of a plain branch, and it prefixes the name (`feature/`, `release/`, `hotfix/`) and checks it out. Features and releases start from `develop` when there is one, otherwise the default branch; hotfixes start from the default branch.
 
-With [host integration](Host-Integration) on, a plain branch can be named after an issue assigned to you. Choose **From an issue** under the name field to list your open issues, then pick one: the name becomes `123-short-title`, so the branch links to the issue and its hover card shows the title. The list is asked of the host the first time you open it and kept until the next refresh.
+With [host integration](Host-Integration) or an [issue tracker](Issues-and-Trackers#issue-trackers) on, a plain branch can be named after an issue assigned to you. Choose **From an issue** under the name field to list your open issues, then pick one: the name becomes `123-short-title`, `PROJ-123-short-title` or `OP#123-short-title`, so the branch links to the issue and its hover card shows the title. The list is asked of the host the first time you open it and kept until the next refresh.
 
 ## Merging and rebasing
 
@@ -30,7 +30,7 @@ With [host integration](Host-Integration) on, a plain branch can be named after 
 - **Squash into current** stages all of the branch's changes as one change, without committing. Commit them yourself; the commit message starts out listing the squashed commits.
 - If the branch is already merged, the app says **Already up to date. Nothing to merge.**
 - A shortcut merges the default branch, such as `main`, into the current branch.
-- If the branch being merged is behind its own upstream, the app warns first, and offers to pull it or merge anyway.
+- When the default branch is behind its upstream, **Merge *main* into current** warns first: pull it to include the latest work, or choose **Merge anyway**.
 - Rebase moves the current branch onto another branch's tip.
 
 ## Upstreams
@@ -39,7 +39,7 @@ With [host integration](Host-Integration) on, a plain branch can be named after 
 
 ## Deleting a branch
 
-Deleting a branch with unmerged commits asks you to confirm a force delete. Either way, **Undo** appears right after, and recreates the branch at its old tip. This undo lasts until the app closes. To recover a branch later, see [Undo & Recovering Work](Undo-and-Recovering-Work).
+Deleting a branch with unmerged commits asks you to confirm a force delete. Either way, **Undo** appears right after, and recreates the branch at its old tip. It lasts until another branch is deleted. To recover a branch later, see [Undo & Recovering Work](Undo-and-Recovering-Work).
 
 To remove a branch from its remote, right-click it and choose **Delete *upstream* on remote…** (for example **Delete origin/feature/login on remote…**), or right-click a remote branch in the branch dropdown and choose **Delete on remote…**. It always asks first.
 
@@ -48,7 +48,7 @@ To remove a branch from its remote, right-click it and choose **Delete *upstream
 Branches merged on a host with a squash or a rebase don't look merged to Git, so they pile up locally. The broom icon in the Branches header, **Clean up merged branches**, lists the local branches whose work is already on the default branch, squash and rebase merges included.
 
 - **Why each is listed:** **Merged into origin/main**, or, with host integration on, the pull request or merge request it was merged as.
-- **Which branches are checked:** those with an upstream. A branch with commits newer than what was merged is marked **Newer commits** and starts unselected.
+- **Which branches are checked:** those with an upstream. A branch with commits newer than what was merged is marked **Newer commits** and starts unselected, as do long-lived names such as `develop`, `staging` and `production`. A branch checked out in another worktree isn't listed.
 - **Deleting:** pick the ones to delete and choose **Delete N branches**. If the checked-out branch is among them, the default branch is checked out and pulled first.
 - **Undo:** the same **Undo** as for a single deletion recreates all of them at their old tips.
 - **In a partial clone,** squash and rebase merges aren't found, since that takes files the clone leaves out. Only a branch whose commits are all in the default branch is listed.
@@ -61,7 +61,7 @@ Building the list never contacts the host. What it knows about merged changes co
 
 ## Conflict warnings
 
-A **conflicts** badge appears on any local branch that would conflict with your current branch if merged. Hover it to see which files would conflict. When remote branches would, the Remote group's header says how many. A remote branch last committed to more than 90 days before the repository's newest branch isn't checked; every local branch is. A branch that touches the same files but would still merge cleanly isn't flagged. In a partial clone no branch is checked, since merging would fetch the files the clone leaves out.
+A warning badge appears on any local branch that would conflict with your current branch if merged. Hover it to see which files would conflict. When remote branches would, the **Remote branches** header says how many. A remote branch last committed to more than 90 days before the repository's newest branch isn't checked; every local branch is. A branch that touches the same files but would still merge cleanly isn't flagged. In a partial clone no branch is checked, since merging would fetch the files the clone leaves out.
 
 > This prediction needs Git 2.38 or later. On older Git versions it's hidden, and the rest of the app works as usual (its own minimum is Git 2.23).
 
