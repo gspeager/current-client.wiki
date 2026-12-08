@@ -10,7 +10,7 @@ After you push a branch that has no pull request yet, a line above the views off
 
 ### In the app
 
-With integration on, **Create pull request** opens a form in the app: the title and description are filled in from your branch's commits and your repository's pull request template, the target is the default branch, and a switch makes it a draft. If the branch isn't pushed yet, it is pushed first. It needs a token with write access, as merging, reviewing and writing to issues do (GitLab `api` scope; GitHub write access to pull requests); with a read-only token the app tells you which scope is missing; turn integration off to use the host's own form instead. The new pull request appears on the branch at once. Above the title, the form says how much of the branch you've read in [Read through](Read-Through), such as **Read through 12 of 40 read**.
+With integration on, **Create pull request** opens a form in the app: the title and description are filled in from your branch's commits and your repository's pull request template, the target is the default branch, and a switch makes it a draft. If the branch isn't pushed yet, it is pushed first. It needs a token with write access, as merging, reviewing and writing to issues do (GitLab `api` scope; GitHub write access to pull requests); with a read-only token the app tells you which scope is missing; turn integration off to use the host's own form instead. The new pull request appears on the branch at once. Above the title, the form says how much of the branch you've read in [Read through](Read-Through), such as **Read through 12 of 40 read**. When the branch has [review notes](Read-Through#notes-to-yourself), the form lists them; choose the ones to keep and **Add to description** puts them in.
 
 When the repository has a `CODEOWNERS` file, the form lists **Suggested reviewers**: the owners of the files the branch changes against the target branch, read locally with your host's rules. The form doesn't request their review on the host; add them there once the pull request exists.
 
@@ -47,7 +47,7 @@ Select one to see its author, branches, each reviewer by state, checks, conflict
 
 ### Overview, Checks, Threads, Files and Commits
 
-Below the actions, five tabs: **Overview** is the description, reviewers and its commits as your last fetch has them, **Checks** the jobs of its latest pipeline, **Threads** its review discussions, **Files** what it changes with line counts, and **Commits** its commits. The refresh brings the overview; each of the other four is asked for the first time you open it, once per pull request until the next refresh, and the tab shows a count once it knows one.
+Below the actions, five tabs: **Overview** is the description, reviewers and its commits as your last fetch has them, **Checks** the jobs of its latest pipeline, **Threads** its review discussions, **Files** what it changes with line counts, and under a manifest or lockfile, the [packages](The-Diff-Viewer#dependency-changes) bumped, added and removed (once the pull request's head and target are on your computer), and **Commits** its commits. The refresh brings the overview; each of the other four is asked for the first time you open it, once per pull request until the next refresh, and the tab shows a count once it knows one.
 
 Images in descriptions are shown as links and never loaded, so a description cannot make the app contact anything but the host. Under the list, **Integration settings** opens the host's settings; rest on it for when the host is contacted.
 
