@@ -6,7 +6,8 @@ The **Activity** tab is a dashboard for a repository: commits over time, contrib
 
 - A strip of the repository's main numbers.
 - A calendar of commits by day. Focus it and use the arrow keys to read each day: up and down move through a week, left and right move across weeks.
-- Contributors with each one's share, and commits per week.
+- Contributors with each one's share, over all time, the past 30 or 90 days, or the past year.
+- Commits per week over the last 12 weeks, with the average and the busiest day.
 - The most-changed files.
 - A language breakdown.
 
@@ -28,7 +29,7 @@ Two actions are in the Toolbox at the bottom of the sidebar, under **Maintenance
 
 ## Standup
 
-**Standup…** at the top of the Activity tab, or in Go to anything, writes what you did, ready to paste into a standup, for **Since yesterday** (from midnight) or **This week** (from Monday). For every open repository it lists:
+**Standup summary…** at the top of the Activity tab, or **Standup…** in Go to anything, writes what you did, ready to paste into a standup, for **Since yesterday** (from the start of yesterday) or **This week** (from Monday). For every open repository it lists:
 
 - **Commits**: yours on any branch, remote branch or tag, matched by that repository's `user.email`, merges left out.
 - With host integration on: **Merged** and **Open**, your pull requests and merge requests updated in that time, and **Reviewed**, the ones by others updated in that time on which your approval, request for changes or comment stands.

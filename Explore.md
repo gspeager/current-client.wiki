@@ -11,7 +11,7 @@ Explore draws the repository from its own data in four modes: Code, a map of eve
 - **A tile** names its file, lines and commits below the map. Click it for the file's history; its context menu has **Blame** too.
 - **A folder's name** opens it to fill the map. The path at the top goes back.
 - **The slider**, **Code at**, steps through your tags, oldest first, to see the code grow. At a release, brightness is off.
-- **Show** leaves out tests, generated files, lockfiles and binary files. Lockfiles and binary files are out to begin with.
+- The **Tests**, **Generated**, **Lockfiles** and **Binary** boxes choose what's shown. Lockfiles and binary files are off to begin with.
 
 ## Changes
 
@@ -20,6 +20,7 @@ Explore draws the repository from its own data in four modes: Code, a map of eve
 - **Uncommitted changes.** A tile opens in Changes.
 - **A branch and its base,** as of your last fetch, or its parent for a stacked branch. A tile opens in [Read through](Read-Through). Files predicted to conflict have a red border and **!** (Git 2.38 or newer).
 - **Since a release.** A tile opens the difference between the tag and now.
+- **Since another point.** **Choose…** takes a commit, branch or tag; a tile opens the difference between it and now.
 
 Each tile has its status as a letter on a small square: **A** added, **M** modified, **R** renamed with a line inside, **D** deleted as an outline. A changed file is filled with its folder's quietest shade, outlined in its color.
 
@@ -67,7 +68,7 @@ Each tile has its status as a letter on a small square: **A** added, **M** modif
 
 ## Save as image
 
-**Save as image**, at the end of the toolbar, saves the map as it's shown, with its legend, as a PNG or an SVG. It's headed with the repository's name, what colors the map or what's compared, and the date.
+**Save as image**, at the end of the toolbar in Code, Changes and Timeline, saves the picture as it's shown, with its legend, as a PNG or an SVG. It's headed with the repository's name, what colors the map or what's compared, and the date.
 
 ## By keyboard
 
