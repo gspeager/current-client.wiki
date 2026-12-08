@@ -55,7 +55,7 @@ On Jira, project keys limit which keys link. Without them, anything shaped like 
 
 The address is built in the app from the site you entered; Current Client sends nothing to the tracker to make a link. If your organization sets a tracker, it shows as **Set by organization policy** and applies to every repository without one of its own. **Remove** forgets a tracker and its repositories' references stop linking.
 
-To read the issues in Current Client too, turn on the tracker's switch on its row; it starts off. **Set token…** saves a token with Git's credential helper: for Jira Cloud, the account's email and an API token; for Jira Data Center, a personal access token; for OpenProject, an API key from the account. **Test connection** says whom the token signs in as. While it's on:
+To read the issues in Current Client too, turn on the tracker's switch on its row; it starts off. **Set token…** saves a token with Git's credential helper: for Jira Cloud, the account's email and an API token; for Jira Data Center, a personal access token; for OpenProject, an API key from the account. Where to make each one is in [Connecting Hosts & Trackers](Connecting-Hosts-and-Trackers). **Test connection** says whom the token signs in as. While it's on:
 
 - Resting on a reference shows its title and state.
 - The Issues tab lists the issues or work packages assigned to you beside the host's, each with its status on the tracker, such as **In Progress**, which hover cards show too. Clicking a reference opens it with its description and comments, read-only. **Open on host** takes you to the tracker to change it.

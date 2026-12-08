@@ -2,6 +2,8 @@
 
 Current Client signs in to remotes the same way Git does. It doesn't have accounts of its own, and it never stores your passwords or tokens. That's left to Git's credential helpers and your SSH agent.
 
+This page is about Git's own sign-in. The API token for [Host Integration](Host-Integration), and for Jira or OpenProject, is a separate one; see [Connecting Hosts & Trackers](Connecting-Hosts-and-Trackers).
+
 ## When you'll be asked to sign in
 
 If you clone, fetch, pull, or push to an HTTPS remote and Git has no saved credentials for it, a **Sign in to remote** form appears with two fields: **Username** and **Password or token**. Fill them in and the operation runs again with them.
