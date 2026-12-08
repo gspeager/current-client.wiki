@@ -37,7 +37,7 @@ Settings shows one group at a time; pick one from the list on its left. In Go to
 
 ## Integrations
 
-Per-host switches for GitLab and GitHub integration, off by default, with the provider type, API address, token and a connection test for each host. Below them, **Issue trackers** holds a Jira site whose issue keys link from your commits and branches. See [Issues & Jira](Issues-and-Jira#jira-issue-keys).
+Per-host switches for GitLab and GitHub integration, off by default, with the provider type, API address, token and a connection test for each host. Below them, **Issue trackers** holds a Jira or OpenProject site whose references (`PROJ-123`, `OP#123`) link from your commits and branches, each with its own switch, token and connection test for reading its issues in the app. See [Issues & Jira](Issues-and-Jira#issue-trackers-jira-and-openproject).
 
 ## Identity colors
 
@@ -61,4 +61,4 @@ Current Client never runs a hook from this window.
 
 ## Managed by your organization
 
-An administrator can fix the network switches for every user of a machine with a `policy.json` file: lock a host's integration off, force it on, set background fetch, or set the company's Jira site as every repository's default issue tracker. A setting the policy controls shows disabled with the label **Managed by organization policy**, and the app won't contact a locked host whatever the switch said before. The file's place on each platform, and its shape, are in the [integrations guide](https://github.com/gspeager/current-client/blob/develop/docs/integrations.md#managed-policy). With no file, nothing changes.
+An administrator can fix the network switches for every user of a machine with a `policy.json` file: lock a host's integration off, force it on, set background fetch, or set the company's Jira or OpenProject site as every repository's default issue tracker. A setting the policy controls shows disabled with the label **Managed by organization policy**, and the app won't contact a locked host whatever the switch said before. The file's place on each platform, and its shape, are in the [integrations guide](https://github.com/gspeager/current-client/blob/develop/docs/integrations.md#managed-policy). With no file, nothing changes.
