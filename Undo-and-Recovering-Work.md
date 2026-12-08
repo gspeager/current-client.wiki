@@ -10,19 +10,19 @@ Undo takes back the last Git operation. Reflog brings back older commits, and Re
 - If undoing would remove a commit that's already been pushed, the confirmation is marked destructive.
 - Undo can be undone: running it twice in a row redoes your last operation.
 
-It works only for an operation Current Client ran, and only while the branch hasn't moved since.
+Undo reads Git's reflog, so it works for the last operation however it was run, including in a terminal and after a restart. It isn't available during a merge, rebase, cherry-pick or revert, and anything other than a commit or amend needs a clean working tree first. If `HEAD` moves between the confirmation and the click, it stops.
 
 ## The Reflog panel
 
-For anything older, or from outside the app, **Reflog** (under Tools in the Toolbox) opens a sheet of your branch's last 200 HEAD movements, each with the commit it moved to. **Recover** on an entry asks for a branch name, then creates and checks out a branch at that point. Its **More actions** button offers everything a commit in History does: Check out, Branch here, Cherry-pick, Revert, Reset to here…, Export patch, Copy SHA. Unlike Undo, it works at any time, even after restarting the app.
+For anything before the last operation, **Reflog** (under Tools in the Toolbox) opens a sheet of the last 200 places `HEAD` has been, on any branch, each with the commit it moved to. **Recover** on an entry asks for a branch name, then creates and checks out a branch at that point. Its **More actions** button offers everything a commit in History does: Check out, Branch here, Cherry-pick, Revert, Fixup into this commit, Reset to here…, Export patch, Add note…, Copy SHA.
 
 ## Undoing a branch delete
 
-Deleting a branch shows its own **Undo** beside the delete action, which recreates the branch at its old tip. It lasts until the app closes. To recover a deleted branch later, use the Reflog panel.
+Deleting a branch shows its own **Undo** beside the delete action, which recreates the branch at its old tip. It lasts until another branch is deleted. To get a deleted branch back later, use **Recover**, or the Reflog panel if it was checked out.
 
 ## Recover discarded work
 
-Undo takes back Git operations. **Recover**, in the Toolbox or Go to anything, takes back uncommitted work.
+Undo takes back Git operations. **Recover** in the Toolbox (**Recover discarded work** in Go to anything) takes back uncommitted work.
 
 Before a discard, checkout, stash, hard reset or undo that Current Client runs, it saves your tracked and untracked changes as a snapshot. Ignored files aren't included, and untracked files of 10 MB or more are left out, which the list says. Each snapshot shows its time, branch and the action that took it, with **Restore** for all of it or **Restore one file**. Restoring first saves what it overwrites, so it can be taken back too.
 

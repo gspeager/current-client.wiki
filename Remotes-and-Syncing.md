@@ -1,12 +1,12 @@
 # Remotes & Syncing
 
-Current Client never contacts a remote on its own, only when you fetch, pull, or push, or ask it to check for updates in the background (off by default; see below).
+Current Client contacts a remote only when you fetch, pull or push, or when background fetching (off by default; see below) fetches for you. After a fetch or pull it also lists each remote's branches with `git ls-remote`, and refreshes host integration and issue trackers that are on.
 
 ## Remotes panel
 
-Listed in the sidebar, each remote shows its name and host (or, for a remote on disk, the end of its path) with per-remote **Fetch**, **Edit**, and **Remove** actions. A **Fetch all** button appears once you have two or more remotes.
+Listed in the sidebar, each remote shows its name and host (or, for a remote on disk, the end of its path) with per-remote **Fetch**, **Edit…** and **Remove…**. **+** in the section header adds a remote by name and URL. A **Fetch all** button appears once you have two or more remotes.
 
-If a remote's URL has a password or token in it, the panel hides it: the row shows the host alone, and its tooltip and **Edit** show `<token>` instead. Fetch, pull and push still use it. To change that URL in **Edit**, replace `<token>` with the sign-in, or remove it to sign in through Git's credential helper (see [Signing In to Remotes](Signing-In-to-Remotes)).
+If a remote's URL has a password or token in it, the panel hides it: the row shows the host alone, and its tooltip and **Edit…** show `<token>` instead. Fetch, pull and push still use it. To change that URL in **Edit…**, replace `<token>` with the sign-in, or remove it to sign in through Git's credential helper (see [Signing In to Remotes](Signing-In-to-Remotes)).
 
 ## Fetch, pull, push
 
@@ -14,12 +14,12 @@ If a remote's URL has a password or token in it, the panel hides it: the row sho
 - **Pull** brings your current branch up to date using its configured upstream, following your Git `pull.rebase` setting.
 - **Pull with rebase** replays your local commits on top of the upstream instead of merging: Shift-click the header's Pull button, or choose **Pull (rebase)** from the menu beside it or in Go to anything.
 - **Pull (merge)**, in the same menu and in Go to anything, merges the upstream into your branch whatever your `pull.rebase` setting says.
-- **Push** uploads your commits. If no upstream is set yet, it asks first and then sets one. The Push menu has **Push tags**, **Set upstream…** and **Force-push (with lease)…**, which asks first and never overwrites commits someone else pushed since your last fetch; shift-clicking Push does the same.
+- **Push** uploads your commits. If no upstream is set yet, it asks first and then sets one. The Push menu has **Push tags**, **Set upstream…** and **Force-push (with lease)…**, which asks first and never overwrites commits someone else pushed since your last fetch; shift-clicking Push does the same. After pushing a branch with no pull request, a notice offers **Create pull request**; see [Pull Requests & Reviews](Pull-Requests-and-Reviews#after-a-push).
 - All of these can be canceled mid-operation. Their progress and any error show in the tab of the repository they're for, and keep running if you switch to another tab.
 
 If a remote needs you to sign in, see [Signing In to Remotes](Signing-In-to-Remotes).
 
-The header's Pull and Push buttons show how many commits you're behind and ahead of your upstream: **Pull** turns amber while there is something to pull, and **Push** green while there is something to push.
+The header's Pull and Push buttons show how many commits you're behind and ahead of your upstream: **Pull** turns amber while there is something to pull, and **Push** green while there is something to push. The keys are **⌘⇧T** / **Ctrl+Shift+T** for Fetch, **⌘⇧L** / **Ctrl+Shift+L** for Pull and **⌘⇧K** / **Ctrl+Shift+K** for Push.
 
 If your branch and its upstream have both gained commits and `pull.rebase` isn't set, Git won't choose how to combine them. Current Client says the branch has diverged and offers **Pull (merge)** or **Pull (rebase)**.
 
@@ -33,7 +33,7 @@ With host integration on, a push or force-push to a branch the host protects is 
 
 ## Background fetching
 
-Off by default. Turn it on in Settings to have Current Client fetch automatically at an interval you choose (5, 15, 30, or 60 minutes).
+Off by default. **Settings → Network → Background fetch** fetches all remotes of the open repository every 5, 15 or 30 minutes or every hour. Organization policy can lock it.
 
 ## Common sync errors, explained
 

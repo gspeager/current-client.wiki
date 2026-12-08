@@ -4,7 +4,7 @@ The **History** tab shows your commit history as a graph, with each branch drawn
 
 ## Browsing
 
-While your working tree has changes, a row above HEAD shows a dashed node in HEAD's lane, joined to HEAD, with how many files are changed and your name as the author: that's where your next commit will go. Click it to open Changes. The row appears when HEAD is in the list (all branches, or the current branch) and no date, author or type filter is on.
+While your working tree has changes, a row above HEAD shows a dashed node in HEAD's lane, joined to HEAD, with how many files are changed and your name as the author: that's where your next commit will go. Click it to open Changes. The row appears when HEAD is in the list (all branches, or the current branch) and no search, date, author or type filter is on.
 
 Each commit is one line, in columns that line up down the list: the graph, its ref badges (a tag starts with a tag icon) and subject, the author with their identity badge, the short hash, the CI result (with [host integration](Host-Integration) on) and how long ago it was made. Only the rows on screen are drawn, however long the history is.
 
@@ -17,7 +17,7 @@ One highlight applies at a time: choosing a lane clears an author, and the other
 
 ## Searching and filtering
 
-The toolbar has a free-text search (subject, author, or SHA) and a branch select: all branches (the default), the current branch, or a specific one. Your choice of branch is remembered next time; if that branch no longer exists, History shows all branches. Stashes are never part of the list, and the line under it says so.
+The toolbar has a free-text search (subject, author, or SHA) and a branch select: all branches (the default), the current branch, or a specific one. Your choice of branch is remembered next time; if that branch no longer exists, History shows all branches. Stashes are never part of the list, and with all branches shown, the line under it says so. **Read through**, in the toolbar, opens [Read Through](Read-Through) for the branch.
 
 **First parent only**, beside the branch select, follows only each merge's first parent. A repository that merges everything then reads as its main line of merges, without every side branch's commits in between. The graph draws that line as one lane, and a merge's details still list every parent. It works with the branch select (with all branches, each branch adds its own first-parent line) and with the filters, and is remembered like the branch choice.
 
@@ -52,18 +52,20 @@ A commit has one list of actions, in the same order wherever you find it: the ri
 - Branch here
 - Cherry-pick
 - Revert
+- Fixup into this commit
 - Reset to here… opens a dialog that names the three ways (soft, mixed, hard), says what each does to the later commits and your changes, and shows the `git reset` it is the same as. Hard is marked as destructive, since it discards uncommitted changes and any commits after that point.
 - Export patch…
+- Add note…
 - Copy SHA
 - Open on host, when the repository has one
 
-Selecting a commit opens the inspector, a fixed-width pane on the right: author, when it was committed, its parent, how many files changed, the branches it is on, its signature status, and the changed files. **Check out** and **Branch here** are buttons there and the rest are under **More**, in the same order as the right-click menu. The author's badge color is the control next to the name. Clicking a changed file shows its diff in place of the graph, with **History** at the top left to go back; the inspector stays, so you can move between the commit's files there.
+Selecting a commit opens the inspector, a fixed-width pane on the right: author, when it was committed, its parent, how many files changed, the branches it is on, its signature status, co-authors, CI checks, the environments it's deployed to, and the changed files. **Check out** and **Branch here** are buttons there and the rest are under **More**, in the same order as the right-click menu. The author's badge color is the control next to the name. Clicking a changed file shows its diff in place of the graph, with **History** at the top left to go back; the inspector stays, so you can move between the commit's files there.
 
 **Cherry-pick** and **Revert** also work on merge commits, using the changes the merge brought in, so a merged pull request can be backed out in one step.
 
 ## Links to issues and pull requests
 
-Issue, pull request and merge request references in a commit's subject or body are links: `#123`, `!45` on GitLab hosts, and `group/project#12`. Clicking one opens the page on your Git host in your browser. The links are built from the remote's URL alone, so they work without signing in to anything and make no request until you click. github.com and gitlab.com are recognized by name; a self-hosted server gets GitLab-style links when its name contains "gitlab" or the project is in a nested group, and GitHub-style links otherwise.
+Issue, pull request and merge request references in a commit's subject or body are links: `#123`, `!45` on GitLab hosts, and `group/project#12`. Clicking one opens the page on your Git host in your browser, or with host integration on, the issue in the app. With a Jira or OpenProject [tracker](Issues-and-Trackers#issue-trackers) set, `PROJ-123` and `OP#123` link too. With integration off, links are built from the remote's address alone and nothing is asked; with it on, History asks once for each referenced issue's title, for its hover card. github.com and gitlab.com are recognized by name, and a provider set in Settings → Integrations wins; a self-hosted server gets GitLab-style links when its name contains "gitlab" or the project is in a nested group, and GitHub-style links otherwise.
 
 ## Staying current
 
