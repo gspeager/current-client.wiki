@@ -37,7 +37,8 @@ With the focus on [Explore](Explore)'s map, in Code or Changes:
 | <kbd>Page Up</kbd> <kbd>Page Down</kbd> | <kbd>Page Up</kbd> <kbd>Page Down</kbd> | Go to the previous or next file |
 | <kbd>↩</kbd> | <kbd>Enter</kbd> | Open the file |
 | <kbd>⇧↩</kbd> | <kbd>Shift+Enter</kbd> | Open its folder |
-| <kbd>Backspace</kbd> | <kbd>Backspace</kbd> | Back out of the folder |
+| <kbd>Backspace</kbd> <kbd>Esc</kbd> | <kbd>Backspace</kbd> <kbd>Esc</kbd> | Back out of the folder |
+| <kbd>Home</kbd> <kbd>End</kbd> | <kbd>Home</kbd> <kbd>End</kbd> | Go to the first or last file |
 
 Structure, Timeline and the Conflict grid have arrow keys of their own: see [Explore](Explore#by-keyboard) and [Conflict Grid](Conflict-Grid#by-keyboard).
 
@@ -45,7 +46,7 @@ Structure, Timeline and the Conflict grid have arrow keys of their own: see [Exp
 
 | macOS | Windows and Linux | Action |
 |---|---|---|
-| <kbd>Shift-click</kbd> | <kbd>Shift-click</kbd> | On the Push button, force-push instead of a normal push |
+| <kbd>Shift-click</kbd> | <kbd>Shift-click</kbd> | On the Push button, force-push (with lease) after asking, instead of a normal push |
 | <kbd>Shift-click</kbd> | <kbd>Shift-click</kbd> | On the Pull button, pull with rebase |
 | <kbd>Shift-click</kbd> | <kbd>Shift-click</kbd> | In the file list, select a range of files, across Staged and Unstaged |
 | <kbd>⌘-click</kbd> or <kbd>Ctrl-click</kbd> | <kbd>Ctrl-click</kbd> | In the file list, add or remove one file. On macOS, Ctrl-click selects here rather than opening the right-click menu |

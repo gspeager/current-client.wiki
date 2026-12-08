@@ -4,9 +4,11 @@ The terminal panel is a shell docked under the current repository, started in it
 
 ## Opening it
 
-**Ctrl+\`** (**⌃\`** on macOS), **Terminal** in the Toolbox, or **Terminal panel** in Go to anything opens the panel and puts the focus in it. Pressed inside the panel, the same key hides it and returns you to where you were.
+**Ctrl+\`** (**⌃\`** on macOS), **Terminal** in the status bar or the Toolbox, or **Terminal panel** in Go to anything opens the panel and puts the focus in it. Pressed inside the panel, the same key hides it and returns you to where you were, as does **Hide**. Hiding it doesn't end its shells.
 
-On macOS and Linux the shell is your own. On Windows it's PowerShell, and **Settings → Tools and folders → Terminal shell** can choose Git Bash or Command Prompt.
+Your organization can turn the terminal panel and Tasks off in `policy.json`. They are then gone from the app.
+
+On macOS and Linux the shell is your own. On Windows it's PowerShell (PowerShell 7 when it's installed), and **Settings → Tools and folders → Terminal shell** can choose Git Bash or Command Prompt.
 
 ## Shells and tabs
 

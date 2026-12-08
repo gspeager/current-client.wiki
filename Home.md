@@ -1,6 +1,6 @@
 # Current Client
 
-Current Client is a desktop Git client. It runs entirely on your machine, works with any Git host (GitHub, GitLab, Bitbucket, self-hosted servers, or no host at all), and only talks to the network when you fetch, pull, push or clone, or turn on a host's integration.
+Current Client is a desktop Git client. It runs entirely on your machine, works with any Git host (GitHub, GitLab, Bitbucket, self-hosted servers, or no host at all), and only talks to the network when you fetch, pull, push or clone (or turn on background fetch), turn on a host's or issue tracker's integration, or click **Check for updates**.
 
 This wiki is a user manual. It explains what each part of the app does and how to use it. It isn't a developer reference.
 
@@ -44,9 +44,9 @@ This wiki is a user manual. It explains what each part of the app does and how t
 ## Your Git host
 
 - **[Host Integration](Host-Integration)**: turning it on for GitLab or GitHub, its settings, and what is contacted
+- **[Connecting Hosts & Trackers](Connecting-Hosts-and-Trackers)**: where to make a token for GitHub, GitLab, Jira or OpenProject, and how it connects
 - **[Pull Requests & Reviews](Pull-Requests-and-Reviews)**: pull requests and merge requests, review threads, CI results and environments
 - **[Issues & Trackers](Issues-and-Trackers)**: the Issues tab, issue links, and Jira and OpenProject references
-- **[Connecting Hosts & Trackers](Connecting-Hosts-and-Trackers)**: where to make a token for GitHub, GitLab, Jira or OpenProject, and how it connects
 
 ## Insights
 

@@ -1,6 +1,6 @@
 # Search in Files
 
-**Search in files** finds text across every file in your repository. Open it with **⌘⇧F** (macOS) or **Ctrl+Shift+F** (Windows/Linux), or choose **Search in files** in Go to anything.
+**Search in files** finds text across the files in your repository, skipping binary and ignored files. It shows the first 1,000 matches and asks you to narrow the search for more. Open it with **⌘⇧F** (macOS) or **Ctrl+Shift+F** (Windows/Linux), or choose **Search in files** in Go to anything.
 
 ## Searching
 

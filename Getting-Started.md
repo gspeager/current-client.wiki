@@ -6,7 +6,7 @@ Download the package for your system from the [Releases page](https://github.com
 
 On Windows, Current Client installs to `C:\Program Files\Current Client`. The installer isn't code-signed yet, so Windows SmartScreen warns the first time you run it.
 
-Current Client uses the Git already installed on your computer, version 2.23 or later. If it can't find one, it says so and offers **Download Git**, a way to point it at a Git you've installed elsewhere, and **Check again**. On a Mac, Git comes with Apple's Command Line Tools: without them, Current Client offers **Install Command Line Tools**, which opens Apple's installer (a few minutes), then **Check again**. A Git installed with Homebrew works too.
+Current Client uses the Git already installed on your computer, version 2.23 or later. If it can't find one, it says so and offers **Download Git**, **Set git executable path…** for a Git installed elsewhere, and **Check again**. On a Mac, Git comes with Apple's Command Line Tools: without them, Current Client offers **Install Command Line Tools**, which opens Apple's installer (a few minutes), then **Check again**. A Git installed with Homebrew works too.
 
 ## Opening a repository
 
@@ -24,7 +24,7 @@ A recent repository's card has its name, path, current branch, ahead and behind 
 
 Open repositories appear as tabs across the top of the window. Open another as a new tab, drag tabs to reorder them, and close one once more than one is open.
 
-Each tab remembers its own state: the active view, the selected file or commit, and a commit message in progress. Switching tabs and restarting the app don't lose your place.
+Each tab remembers its own state while the app is open: the active view, the selected file or commit, and a commit message in progress. After a restart, the same repositories reopen as tabs, each on Changes.
 
 ### From outside the app
 
@@ -36,28 +36,30 @@ Each tab remembers its own state: the active view, the selected file or commit, 
 
 - **Header bar**: the repository, its branch, and the sync buttons.
   - Repository tabs and the branch switcher come first. Clicking the repository's name drops a list of recent repositories to switch to, with **Open another…** for the rest. Clicking the branch drops the branch list.
-  - **Fetch**, **Pull** and **Push** each have a menu of their other forms.
+  - **Fetch**, **Pull** and **Push** each have a menu of their other forms, followed by **Undo** for the last operation.
   - Go to anything, Inbox, Settings and your identity badge are at the end.
-- **Sidebar** (left, collapsible): HEAD, your branch's pull request, and a section for each kind of ref.
+- **Sidebar** (left, collapsible): HEAD, your branch's pull request and issue, and a section for each kind of ref.
   - The HEAD commit is a card at the top. Click it to open the commit.
-  - Under it is one row for your branch's pull request: its summary when it has one, otherwise **Create…** or **Push to create** on a branch with commits beyond the default branch.
+  - Under it is one row for your branch's pull request: its summary when it has one, otherwise **Create…** or **Push to create** on a branch with commits beyond the default branch. When the branch is named after an issue, a row for that issue follows, with **Details** and **Open on host**.
   - Then Branches, Stash, Tags, Remotes, Worktrees and Submodules (when the repository has any). Every section folds from its header and keeps its count and add button while closed. An empty section starts closed, and what you open or close is remembered per repository.
   - At the bottom, the **Toolbox** holds **Open in** (Terminal, your file manager, your editor, and the host when the repository has one) and **Tools** (Undo, Recover, Reflog, Bisect, Apply patch, Hooks, and Maintenance). It starts folded, with Undo, Recover, Reflog and Bisect as buttons on its header.
-  - Collapsed, the sidebar is a rail of the same sections and actions in the same order, with the Toolbox's at the bottom.
+  - Collapsed, the sidebar is a rail: a button for each of Branches, Stash, Tags, Remotes and Worktrees, which expands the sidebar at that section, and a Toolbox button at the bottom whose menu holds every Toolbox action.
 - **Main area**: one tab for each view.
   - **Changes** (with the count of changed files) and **History** come first.
-  - **Issues** and **Pull requests** (**Merge requests** on GitLab) follow while [host integration](Host-Integration) is on.
+  - **Pull requests** (**Merge requests** on GitLab) follows while [host integration](Host-Integration) is on, and **Issues** while a host or an [issue tracker](Issues-and-Trackers#issue-trackers) is on. With a host found but its integration off, both show dimmed, and clicking one opens Settings → Integrations.
   - After a divider: **Activity**, **Explore**, **[Handoff](Handoff)** and **Releases**.
   - A repository opens on Changes.
 - **Status bar** (bottom): where the repository stands.
-  - The current branch, when the repository was last fetched, and the host line when integration is on.
+  - The current branch and its upstream, when the repository was last fetched, and the host and issue tracker while their integration is on.
+  - The outcome of the last action, with **Undo** when it can be undone, and Read through progress for the branch.
+  - **Terminal** and **Shortcuts** buttons.
   - The repository's name (hover for its path, click to copy it), and the Git and app versions.
 
 Every row in the sidebar (branches, stashes, tags, remotes, worktrees, submodules) has a right-click menu with all of its actions, including the ones its buttons show when you rest on it.
 
 ## Go to anything
 
-Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Go to anything, a palette for jumping to branches, other open or recent repositories, files, commits and tags, and for every feature by name, in groups:
+Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Go to anything, a palette for jumping to branches, other open or recent repositories, files, commits, tags, pull requests, stashes and notes, and for every feature by name, in groups:
 
 - **Views**: Keyboard shortcuts, Changes, History, Issues, Pull requests (or Merge requests), Activity, Explore, Handoff, Releases, Inbox
 - **Create**: New branch…, New issue…, New pull request…, Stash changes, Add worktree, Add remote, New tag…
@@ -68,7 +70,7 @@ Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open
 
 **This repository** and **Open repositories**, at the top when more than one repository is open, choose where it looks for files, branches, commits and notes. With **Open repositories**, results from each other tab appear under **In** and its name as each one is searched, one after another. Choosing one switches to that repository's tab and opens it there: a file's history, a commit, a note, or a branch, which is checked out there first. Only files Git tracks are listed, commits come from each repository's current branch, and nothing is fetched. An action whose name starts with what you typed is listed above commits.
 
-Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the release entries. Entries that need a host integration appear only while one is on. When nothing matches, the palette offers Open Settings instead.
+Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the release entries. Entries that need a host integration appear only while one is on. When nothing matches, the palette says so. Type `blame` and a file name, or press **⌘↵** (**Ctrl+Enter**) on a file, to blame it.
 
 ## Where next
 
