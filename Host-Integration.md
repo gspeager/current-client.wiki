@@ -8,18 +8,18 @@ This page covers turning it on, its settings and what is contacted. [Pull Reques
 
 When you open a repository whose remote is on a supported host, Current Client asks once:
 
-> Turn on GitLab integration? Turns on GitLab integration for gitlab.example.com. Current Client calls its API when you open merge requests or refresh, and at no other time. Nothing is sent until then.
+> Turn on GitLab integration? Turns on GitLab integration for gitlab.example.com. Current Client calls its API only when merge requests are opened or refreshed. Nothing is sent until then.
 
-**Enable** turns it on. **Not now** is remembered for that host; turn it on later in Settings. Showing the prompt makes no request: the host is read from the remote's address. While it is off, the **Pull requests** (or **Merge requests**) and **Issues** tabs show dimmed with **off** after the name, and hovering one names the host; clicking one opens Settings → Integrations. Nothing is asked of the host until you turn it on. A host your organization has locked off in `policy.json` shows no tabs at all.
+**Enable** turns it on. **Not now** is remembered for that host; turn it on later in Settings. Showing the prompt makes no request: the host is read from the remote's address. While it is off, the **Pull requests** (or **Merge requests**) and **Issues** tabs show dimmed with **off** after the name, and hovering one names the host; clicking one opens Settings → Integrations. Nothing is asked of the host until you turn it on. A host your organization has locked off in `policy.json` shows no tabs at all, and a host it manages says **Managed by organization policy** with its switch disabled.
 
 ## Settings → Integrations
 
 Every host found in the open repository's remotes is listed, with any you added by hand (**Add host…**). For each:
 
-- **The switch.** Off by default. While it is on, the host's API may be contacted when you open pull requests or refresh. Turning it off clears everything fetched from the host.
+- **The switch.** Off by default. While it is on, the host's API may be contacted when you open pull requests or refresh. Turning it off clears everything fetched from the host, including the pull request heads fetched for the conflict forecast.
 - **Provider.** GitHub or GitLab. github.com and gitlab.com are recognized; for your own server the type is guessed from its name and can be corrected. Links to the host follow this choice.
 - **API address.** Derived from the provider (`https://<host>/api/v4` for GitLab, `https://api.github.com` for github.com, `https://<host>/api/v3` for GitHub Enterprise Server) and editable for unusual installs, such as a custom port or GitLab served under a path.
-- **Credential.** With no token saved, Current Client asks Git's own credential helper for the host, so if Git Credential Manager already signs you in, there is nothing to set up. **Set token…** saves a personal access token with Git's credential helper (your keychain, Git Credential Manager, `store`…); Current Client never stores it itself. Read-only scope is enough for reading: GitLab `read_api`, or GitHub read access to pull requests, checks, contents and issues. Writing (creating, reviewing and merging pull requests, writing to issues) needs GitLab `api` or GitHub write access. **Remove token** hands it back to the helper to delete. Where to make a token for each host is in [Connecting Hosts & Trackers](Connecting-Hosts-and-Trackers).
+- **Credential.** With no token saved, Current Client asks Git's own credential helper for the host, so if Git Credential Manager already signs you in, there is nothing to set up. **Set token…** saves a personal access token with Git's credential helper (your keychain, Git Credential Manager, `store`…); Current Client never stores it itself. Read-only scope is enough for reading: GitLab `read_api`, or GitHub read access to pull requests, checks, commit statuses, actions, contents, issues and deployments. Writing (creating, reviewing and merging pull requests, writing to issues) needs GitLab `api` or GitHub write access. **Remove token** hands it back to the helper to delete. Where to make a token for each host is in [Connecting Hosts & Trackers](Connecting-Hosts-and-Trackers).
 - **Test connection.** Asks the host who the token belongs to, through the same rules as every other request. It is the only thing on this page that contacts the host, and only while the switch is on.
 - **Remove.** Forgets the host's settings and, if one was saved, its token.
 
@@ -27,11 +27,11 @@ If Git is configured with `http.sslVerify = false` for the API address, the host
 
 ## Open on host
 
-Whether integration is on or off, right-click a commit, a branch, a file in a commit or in Changes, or use a tag's button, and **Open on host** opens the same thing in your browser: the commit page, the file at that commit, the branch's pull request (or its tree), the tag. **Open repository on host** in Go to anything opens the repository's home page. These are built from the remote's address and contact nothing. Each shows the host's logo (GitHub or GitLab) in place of the usual external-link icon, as do the other **Open on host** buttons in the app.
+Whether integration is on or off, right-click a commit, a branch, a tag, or a file in a commit or in Changes, and **Open on host** opens the same thing in your browser: the commit page, the file at that commit, the branch's pull request (or its tree), the tag. **Open repository on GitHub** (or GitLab) in Go to anything opens the repository's home page. These are built from the remote's address and contact nothing. Each shows the host's logo (GitHub or GitLab) in place of the usual external-link icon, as do the other **Open on host** buttons in the app.
 
 ## Hover cards
 
-Rest the pointer on a pull request marker, a CI icon or a `#123` reference, or a tracker's `PROJ-123` / `OP#123`, in a commit message or branch name (or give it keyboard focus) and a card shows what Current Client already knows: the pull request's title, author, state, branches, CI and unresolved threads; the pipeline's state and failed jobs; the issue's title and state. Hovering never contacts the host or the tracker. Issue titles are fetched when a page of history that mentions them loads, each once until the next refresh. With integration off, a card shows the number and the link and says the rest needs the host.
+Rest the pointer on a pull request marker, a CI icon or a `#123` reference, or a tracker's `PROJ-123` / `OP#123`, in a commit message or branch name (or give it keyboard focus) and a card shows what Current Client already knows: the pull request's title, author, state, branches, CI and unresolved threads; the pipeline's state and failed jobs; the issue's title and state. Hovering never contacts the host or the tracker. Issue titles are fetched when references to them first come into view, in History, commit or pull request details, or branch names, each once until the next refresh. With integration off, a card shows the number and the link and says the rest needs the host.
 
 ## Protected branches
 
@@ -41,11 +41,12 @@ When you push, force-push, push a branch for the first time or delete a branch o
 - **Going ahead** is still allowed. The host has the last word, as it does today.
 - **The rules come from the last refresh**, so nothing is asked at push time. Without them the push runs.
 - **On GitLab** the rules are visible to Maintainers. With a lesser role there is no warning and no error.
+- **On GitHub** the warning comes from repository rulesets, for branches that already have an upstream. Classic branch protection rules and a branch's first push aren't covered.
 
 ## The host indicator
 
-While integration is on for the current repository, the status bar names the API host actually contacted (`api.github.com`, not only `github.com`) with a dot that fills while a request is in flight. Rest on it for when it is contacted, the request budget it last reported ("42 of 60 requests left", with the reset time once it is spent), and when it was last asked: "no requests yet" or "last request 2m ago". Clicking it opens Settings.
+While integration is on for the current repository, the status bar reads **API on** and names the API host actually contacted (`api.github.com`, not only `github.com`) with a dot that fills while a request is in flight. Rest on it for when it is contacted, the request budget it last reported ("42 of 60 requests left", with the reset time once it is spent), and when it was last asked: "no requests yet" or "last request 2m ago". Clicking it opens Settings.
 
 ## What is contacted, and when
 
-Only the host your remote already points at, and a Jira or OpenProject site you added, each only while its switch is on, and only on a refresh: opening a host panel, its refresh button, or a fetch or pull you start. Beyond that, a click asks for what the refresh didn't bring: the **Closed** filter, a pull request's **Checks**, **Threads**, **Files** or **Commits** tab, a CI mark, and CI results for commits as they scroll into view, each once until the next refresh. Switching branches or hovering never makes a request. The full list of endpoints, triggers and token scopes is in the repository's [integrations guide](https://github.com/gspeager/current-client/blob/main/docs/integrations.md).
+Only the host your remote already points at, and a Jira or OpenProject site you added, each only while its switch is on, and only on a refresh: opening a host panel, its refresh button, or a fetch or pull you start. Beyond that, a click asks for what the refresh didn't bring: the **Closed** filter, a pull request's **Checks**, **Threads**, **Files** or **Commits** tab, an issue's panel, the Issues tab's **All** or **Closed**, **From an issue**, a CI mark, the **Merge…** dialog's merge settings, and CI results for commits as they scroll into view, each once until the next refresh. Each write is one request on its button. A failed GitHub Actions job's log is downloaded from where GitHub redirects, without the token. Switching branches or hovering never makes a request. The full list of endpoints, triggers and token scopes is in the repository's [integrations guide](https://github.com/gspeager/current-client/blob/main/docs/integrations.md).
