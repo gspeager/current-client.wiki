@@ -36,7 +36,7 @@
 - [Host Integration](Host-Integration)
 - [Connecting Hosts & Trackers](Connecting-Hosts-and-Trackers)
 - [Pull Requests & Reviews](Pull-Requests-and-Reviews)
-- [Issues & Jira](Issues-and-Jira)
+- [Issues & Trackers](Issues-and-Trackers)
 
 **Insights**
 - [Activity & Repository Health](Activity-and-Repository-Health)

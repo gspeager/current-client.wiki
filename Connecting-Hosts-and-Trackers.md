@@ -98,4 +98,4 @@ OpenProject's guides: [Access tokens](https://www.openproject.org/docs/user-guid
 
 **In Current Client.** Settings → Integrations → **Issue trackers** → **Add issue tracker…**, kind **OpenProject**, with the site address. Then on its row: turn the switch on, **Set token…** with the API key, and **Test connection**. The key is sent as basic auth with the user name `apikey`.
 
-References are written `OP#123` and branches named like `feature/OP#123-fix-login`; see [Issue trackers](Issues-and-Jira#issue-trackers-jira-and-openproject). List project identifiers on the row if you want the Issues tab's **All** and **Closed** lists; the assigned list works without them.
+References are written `OP#123` and branches named like `feature/OP#123-fix-login`; see [Issue trackers](Issues-and-Trackers#issue-trackers). List project identifiers on the row if you want the Issues tab's **All** and **Closed** lists; the assigned list works without them.

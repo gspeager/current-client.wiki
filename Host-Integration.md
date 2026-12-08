@@ -2,7 +2,7 @@
 
 Host integration shows what your Git host knows about a repository: pull requests and merge requests, CI results, review threads and issues. It works with GitLab (gitlab.com or self-managed, 16.0 or newer) and GitHub (github.com or Enterprise Server 3.11 or newer; older servers get everything but protected-branch warnings). It is **off until you turn it on, per host**, and nothing contacts a host's API before then.
 
-This page covers turning it on, its settings and what is contacted. [Pull Requests & Reviews](Pull-Requests-and-Reviews) and [Issues & Jira](Issues-and-Jira) cover what it adds to the app.
+This page covers turning it on, its settings and what is contacted. [Pull Requests & Reviews](Pull-Requests-and-Reviews) and [Issues & Trackers](Issues-and-Trackers) cover what it adds to the app.
 
 ## Turning it on
 

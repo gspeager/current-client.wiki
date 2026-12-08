@@ -45,7 +45,7 @@ This wiki is a user manual. It explains what each part of the app does and how t
 
 - **[Host Integration](Host-Integration)**: turning it on for GitLab or GitHub, its settings, and what is contacted
 - **[Pull Requests & Reviews](Pull-Requests-and-Reviews)**: pull requests and merge requests, review threads, CI results and environments
-- **[Issues & Jira](Issues-and-Jira)**: the Issues tab, issue links, and Jira and OpenProject references
+- **[Issues & Trackers](Issues-and-Trackers)**: the Issues tab, issue links, and Jira and OpenProject references
 - **[Connecting Hosts & Trackers](Connecting-Hosts-and-Trackers)**: where to make a token for GitHub, GitLab, Jira or OpenProject, and how it connects
 
 ## Insights

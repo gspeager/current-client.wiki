@@ -1,4 +1,4 @@
-# Issues & Jira
+# Issues & Trackers
 
 With [host integration](Host-Integration) on, the **Issues** tab lists the issues assigned to you on GitLab or GitHub, and on a Jira or OpenProject site you add. Issue numbers, Jira keys and OpenProject references in commit messages and branch names become links, with integration on or off.
 
@@ -33,7 +33,7 @@ A branch named after an issue (`123-short-title`) shows that issue under HEAD in
 
 When the create form opens for such a branch, the description ends with `Closes #123`, so the host links the two and closes the issue when the change merges. A pull request's details list the issues its description says it closes (`Closes`, `Fixes`, `Resolves`), each a link to the panel; the list is read from the description in the app, with no request.
 
-## Issue trackers: Jira and OpenProject
+## Issue trackers
 
 If your team keeps its issues in Jira or OpenProject while the code is on GitLab or GitHub, add the site under Settings → Integrations → **Issue trackers** with **Add issue tracker…**:
 
