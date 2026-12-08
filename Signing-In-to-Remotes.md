@@ -6,10 +6,10 @@ This page is about Git's own sign-in. The API token for [Host Integration](Host-
 
 ## When you'll be asked to sign in
 
-If you clone, fetch, pull, or push to an HTTPS remote and Git has no saved credentials for it, a **Sign in to remote** form appears with two fields: **Username** and **Password or token**. Fill them in and the operation runs again with them.
+If you clone, fetch, pull, push, or push a tag to an HTTPS remote and Git has no saved credentials for it, a **Sign in to remote** form appears with two fields: **Username** and **Password or token**. Fill them in and the operation runs again with them.
 
 - If the remote turns them down, the form comes back to try again. A rejected sign-in usually means the host wants an access token rather than your password (see below).
-- **Cancel** stops the operation and shows the original error.
+- **Cancel** stops the operation and shows its last error.
 - Background fetching never asks. It waits until you sync yourself.
 
 ## Password or access token?

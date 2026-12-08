@@ -8,7 +8,7 @@ This page is about the API token for host integration. Signing in to a remote fo
 
 - **Off by default.** Each host and each tracker has its own switch in Settings → Integrations, and nothing is sent to it until that switch is on. Your organization can lock a switch off or force it on in `policy.json`; the switch then says **Managed by organization policy**.
 - **Tokens stay with Git.** **Set token…** hands the token to Git's credential helper (your keychain, Git Credential Manager, `store`…) under the app's own key, `https://current-client-api@api.<host>`, such as `https://current-client-api@api.gitlab.example.com`. No Git fetch or push ever asks for that key, so it never mixes with your Git sign-in. Current Client stores no token itself; the settings file records only that one was saved. **Remove token** hands it back to the helper to delete.
-- **Test connection** asks the service which account the token signs in as, and says so ("Signed in to … as …"). It works only while the switch is on.
+- **Test connection** asks the service which account the token signs in as, and says so: "Connected to … as …" for a host, "Signed in to … as …" for a tracker. It works only while the switch is on.
 - **Read-only is enough to read.** A host's write scope is needed only for writes, which the app names when one is missing. Jira and OpenProject are read-only in Current Client: change an issue or work package on the tracker itself.
 
 What each service is asked, and when, is in [What is contacted, and when](Host-Integration#what-is-contacted-and-when).
@@ -39,7 +39,7 @@ GitHub's guide: [Managing your personal access tokens](https://docs.github.com/e
 
 GitHub adds read access to metadata, which the protected-branch warning and the **Merge…** dialog use. A classic token's `repo` scope covers all of this. The Inbox's GitHub notifications need a classic token (`notifications` or `repo`); fine-grained tokens can't read them, and the Inbox says so.
 
-**In Current Client.** Settings → Integrations → the host's row: turn the switch on, **Set token…** if you made one, then **Test connection**.
+**In Current Client.** Settings → Integrations → the host's row: turn the switch on, **Set token…** if you made one, then **Test connection**. If the host isn't listed, add it with **Add host…**.
 
 ## GitLab
 
@@ -60,7 +60,7 @@ GitLab's guide: [Personal access tokens](https://docs.gitlab.com/user/profile/pe
 
 Protected-branch rules are visible only to Maintainers. With a lesser role there is no warning.
 
-**In Current Client.** Settings → Integrations → the host's row: turn the switch on, **Set token…** if you made one, then **Test connection**.
+**In Current Client.** Settings → Integrations → the host's row: turn the switch on, **Set token…** if you made one, then **Test connection**. If the host isn't listed, add it with **Add host…**.
 
 ## Jira Cloud
 

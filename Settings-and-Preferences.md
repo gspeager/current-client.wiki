@@ -6,7 +6,7 @@ Settings shows one group at a time; pick one from the list on its left. In Go to
 
 ## Appearance
 
-- **Theme**: System, Dark or Light. System follows the operating system's setting.
+- **Theme**: System, Dark or Light; Dark by default. System follows the operating system's setting.
 - **Density**: Comfortable or Compact, for how tightly History, the file list and the sidebar pack their rows.
 - **Lane colors**: Default, Vivid or Muted, for branches in the commit graph, branch pills and sidebar dots. Sample rows under it show the colors and density in effect.
 
@@ -15,8 +15,8 @@ Settings shows one group at a time; pick one from the list on its left. In Go to
 - **Name and email**: your global Git identity (`user.name` and `user.email`). A repository's own identity, set when committing, overrides it.
 - **Git executable**: the Git that Current Client runs, the one on your `PATH` unless you choose another. It needs Git 2.23 or newer.
 - **Conventional Commits**: on, the commit form has the type picker. Off, the changelog in the Releases tab is hidden too, and Next release stays. History shows detected types either way.
-- **Snapshots kept**: how many snapshots each repository keeps for [Recover](Undo-and-Recovering-Work#recover-discarded-work): 10, 25, 50, 100 or 200.
-- **Worth a second look**: a switch for each check listed above the commit message for what's staged, and in [Read through](Read-Through#worth-a-second-look) for a whole branch: secret-looking strings, conflict markers, files over 10 MB, a lockfile out of step with its manifest, sweeping changes to generated files, fewer tests, tests skipped, checkers silenced, CI files, agent instructions, database migrations, and what a package exports. Nothing is blocked either way.
+- **Snapshots kept**: how many snapshots each repository keeps for [Recover](Undo-and-Recovering-Work#recover-discarded-work): 10, 25, 50, 100 or 200; 50 by default.
+- **Worth a second look**: a switch for each check listed above the commit message for what's staged, and in [Read through](Read-Through#worth-a-second-look) for a whole branch: secret-looking strings, conflict markers, files over 10 MB, a lockfile out of step with its manifest, new dependencies, sweeping changes to generated files, fewer tests, tests skipped, test expectations changed with the code, checkers silenced, placeholders left in, CI files, agent instructions, database migrations, and what a package exports. Nothing is blocked either way.
 - **Settings in effect**, with a repository open: the Git settings it uses and which file each comes from, to work out why Git is behaving unexpectedly. It flags an author name or email that's missing or overridden, `core.autocrlf`, commit signing with no program or key to be found, no credential helper, and a global ignore file. It changes nothing, signs nothing and hides credentials. Signing is only checked by finding its program and key, so a key that exists but fails isn't flagged. It needs Git 2.26 or newer.
 
 ## Tools and folders
@@ -28,7 +28,7 @@ Settings shows one group at a time; pick one from the list on its left. In Go to
 
 ## Diff
 
-- **Ignore whitespace**: whether new diffs hide whitespace-only changes. Each diff can still switch it.
+- **Ignore whitespace**: whether diffs in Changes start with whitespace-only changes hidden. Each diff can still switch it.
 
 ## Network
 
@@ -37,7 +37,7 @@ Settings shows one group at a time; pick one from the list on its left. In Go to
 
 ## Integrations
 
-Per-host switches for GitLab and GitHub integration, off by default, with the provider type, API address, token and a connection test for each host. Below them, **Issue trackers** holds a Jira or OpenProject site whose references (`PROJ-123`, `OP#123`) link from your commits and branches, each with its own switch, token and connection test for reading its issues in the app. See [Issues & Trackers](Issues-and-Trackers#issue-trackers) and [Connecting Hosts & Trackers](Connecting-Hosts-and-Trackers).
+**Hosts** lists the hosts in the open repository's remotes and any added with **Add host…**, each with its switch for GitLab or GitHub integration (off by default), provider type, API address, token, **Test connection** and **Remove**. Below them, **Issue trackers** holds a Jira or OpenProject site whose references (`PROJ-123`, `OP#123`) link from your commits and branches, each with its own switch, token and connection test for reading its issues in the app. See [Issues & Trackers](Issues-and-Trackers#issue-trackers) and [Connecting Hosts & Trackers](Connecting-Hosts-and-Trackers).
 
 ## Identity colors
 
@@ -51,7 +51,7 @@ The **Version** row shows the version you're running and holds **Check for updat
 
 ## Git hooks
 
-**Hooks** in the sidebar's Toolbox, or **Git hooks** in Go to anything, lists the hooks Git runs in this repository: the files in its hooks folder (where `core.hooksPath` points, if it's set), and with Git 2.54 or newer, hooks set in Git config, with the config they come from. Its switch turns a hook off without deleting it, and on again; a hook that's off says **Off**. On macOS and Linux that's the file's executable bit; on Windows the file is renamed with `.off`; a hook set in config gets `hook.<name>.enabled` in this repository's config.
+Git hooks aren't a Settings group: **Hooks** in the sidebar's Toolbox, or **Git hooks** in Go to anything, lists the hooks Git runs in this repository: the files in its hooks folder (where `core.hooksPath` points, if it's set), and with Git 2.54 or newer, hooks set in Git config, with the config they come from. Its switch turns a hook off without deleting it, and on again; a hook that's off says **Off**. On macOS and Linux that's the file's executable bit; on Windows the file is renamed with `.off`; a hook set in config gets `hook.<name>.enabled` in this repository's config.
 
 - A folder set by a global `core.hooksPath` applies to every repository, and worktrees share their repository's hooks; the window says so.
 - When the hooks folder is tracked in the repository (`.githooks`, say), switching a hook is a change to commit, and it asks first.
@@ -61,4 +61,4 @@ Current Client never runs a hook from this window.
 
 ## Managed by your organization
 
-An administrator can fix the network switches for every user of a machine with a `policy.json` file: lock a host's integration off, force it on, set background fetch, or set the company's Jira or OpenProject site as every repository's default issue tracker. A setting the policy controls shows disabled with the label **Managed by organization policy**, and the app won't contact a locked host whatever the switch said before. The file's place on each platform, and its shape, are in the [integrations guide](https://github.com/gspeager/current-client/blob/develop/docs/integrations.md#managed-policy). With no file, nothing changes.
+An administrator can fix the network switches for every user of a machine with a `policy.json` file: lock a host's integration off, force it on, set background fetch, set the company's Jira or OpenProject site as every repository's default issue tracker, or turn off the terminal panel and Tasks. With those off, **Terminal shell** isn't shown. A setting the policy controls shows disabled with the label **Managed by organization policy**, and the app won't contact a locked host whatever the switch said before. The file's place on each platform, and its shape, are in the [integrations guide](https://github.com/gspeager/current-client/blob/develop/docs/integrations.md#managed-policy). With no file, nothing changes.
