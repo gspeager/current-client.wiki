@@ -29,9 +29,9 @@ When an agent says it's done, open the [Handoff](Handoff) tab on its branch: pic
 Start with **Summary**: the files and lines, which folders it touched, a bar for each commit, and a line each for whether it merges cleanly, its tasks, what's worth a second look and the other worktrees. [Reading an agent's work](Handoff#reading-an-agents-work) on the Handoff page goes through the checks in order. Then:
 
 - **Structure** draws the folders the change touches and the links between folders it adds or removes. Did the agent stay where you expected? A new link from one folder to another is a design decision, made without anyone deciding it.
-- **Files** is [Read through](Read-Through). Its overview starts with **Read first**, the folders the rest of the change uses, so you read them before what depends on them, and **Skim**: lockfiles, generated files and small edits.
-- **Worth a second look** lists what an agent tends to do to get a task to pass: tests skipped or removed, checkers silenced, a secret added (even one removed in a later commit, since it's still in what you push), CI files changed, and changes to agent instructions such as `AGENTS.md`. Each opens its file on its line.
-- **Would conflict** names the files that would conflict with the default branch, and **Tasks** whether the tests ran on the code as it is now.
+- **Files** is [Read through](Read-Through). Its overview starts with **Read first**, the folders the rest of the change uses, so you read them before what depends on them, and **Skim**: lockfiles, generated files, renames with nothing else changed, and small edits.
+- **Worth a second look** lists facts worth checking, such as tests skipped or removed, test expectations changed with the code, checkers silenced, placeholders left in, a secret added (even one removed in a later commit, since it's still in what you push), new dependencies, CI files changed, and changes to agent instructions such as `AGENTS.md`. The full list is in [Committing Changes](Committing-Changes#staged-changes-report). Each opens its file on its line.
+- **Would conflict** names the files that would conflict with its target, usually the default branch, and **Tasks** whether the tests ran on the code as it is now.
 - **Rewritten along the way** counts the lines one commit wrote and a later commit in the same change changed or removed. Moved lines don't count. In the Summary's **How it was built**, a commit marked with rewritten lines is one where the agent redid its earlier work, and the files at the top of the section's list are where it took several tries. Read those most carefully.
 
 Then read file by file. Tick each file once you've read it, and **Next unread** goes on to the next. **Add note** leaves a note on a file, or on one line from the button beside it.
@@ -51,7 +51,7 @@ Then read file by file. Tick each file once you've read it, and **Next unread** 
 ## 6. After it's merged
 
 - **Explore → Timeline** on **This week** or since a release shows what landed, commit by commit and folder by folder.
-- The **code map**'s brightness shows where the commits of the last 30 or 90 days went, and the slider steps through releases to see the code grow.
+- The **code map**'s brightness shows where the commits of the last 30 or 90 days, a year, or all time went, and the slider steps through releases to see the code grow.
 - If a merge went wrong, [Undo](Undo-and-Recovering-Work) shows what will move before it puts it back, and Recover has the working tree saved before any discard, checkout or reset.
 
 ## Getting better work from your agents

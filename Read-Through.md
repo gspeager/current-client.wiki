@@ -16,13 +16,13 @@ Each of these opens the Handoff tab on **Files**:
 
 ## What's compared
 
-Every file that changed since the branch left its target, as of your last fetch. The target is the default branch, the branch below for a [stacked branch](Branches), or a pull request's own target. Choose another in Handoff's **Compare with**.
+Every file that changed since the branch left its target, as of your last fetch. The target is the default branch, the branch below for a [stacked branch](Branches#stacked-branches), or a pull request's own target. Choose another in Handoff's **Compare with**.
 
-Where the branch is checked out, here or in a worktree, uncommitted work is included. Handoff's **Committed** leaves it out, and **Uncommitted** shows only what isn't committed yet. Untracked files of 10 MB or more are left out, and the overview says how many. Another worktree isn't watched, so changes there show when you come back to the window or press **Refresh**.
+Where the branch is checked out, here or in a worktree, uncommitted work is included. Handoff's **Committed** leaves it out, and **Uncommitted** shows only what isn't committed yet. Untracked files of 10 MB or more, and any past 100 MB in all, are left out, and the overview says how many. With **Uncommitted**, **Would conflict** and **Rewritten along the way** aren't shown. Another worktree isn't watched, so changes there show when you come back to the window or press **Refresh**.
 
 ## The overview
 
-First, one line of totals: files, lines added and removed, and how many of each status and kind (tests, generated files, lockfiles). Then a section for each thing worth knowing, one line each, with what it holds beside its title. Click a section to open or close it. One that needs a look opens by itself, and one you open or close stays that way until the app quits. The list groups files by folder, with a test after the code it's for.
+First, one line of totals: files, lines added and removed, and how many of each status and kind (tests, generated files, lockfiles). Then a section for each thing worth knowing, one line each, with what it holds beside its title. Click a section to open or close it. One that needs a look opens by itself, and one you open or close stays that way until the app quits, unless it comes to need a look or stops needing one. The list groups files by folder, with a test after the code it's for.
 
 ## Read first
 
@@ -30,7 +30,7 @@ The folders the rest of the change uses, so you read them before what depends on
 
 ## Worth a second look
 
-Facts about the whole change: the same checks as [what's staged](Committing-Changes) when you commit. Each is one line, its file and line and its kind; point at it for what it found and why that's worth a look. Click one to open its file, on its line where it has one, in the old version for something removed. A secret added in one commit and removed in a later one is listed too, since it's still in what you push; past 500 commits only the total change is read. They're facts, not a score, and nothing is blocked. Opens by itself when there's anything. Turn any off in **Settings → Git → Worth a second look**.
+Facts about the whole change: the same checks as [what's staged](Committing-Changes#staged-changes-report) when you commit. Each is one line, its file and line and its kind; point at it for what it found and why that's worth a look. Click one to open its file, on its line where it has one, in the old version for something removed. A secret added in one commit and removed in a later one is listed too, since it's still in what you push; past 500 commits only the total change is read. Past 100 findings, some of each kind are listed, with how many more there are. They're facts, not a score, and nothing is blocked. Opens by itself when there's anything. Turn any off in **Settings → Git → Worth a second look**.
 
 ## Would conflict
 

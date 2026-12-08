@@ -6,6 +6,7 @@ The Conflict grid shows which local branches would conflict with each other, bef
 
 - **Branch review:** **Conflict grid**, in [Branch review](Branches#branch-review), which the table button in the Branches sidebar opens.
 - **Go to anything:** **Conflict grid**.
+- **Handoff:** the **Conflicts** view, or **Other branches** in its Summary.
 
 Every local branch that isn't merged is merged with every other in memory, so nothing in your files, your branches or the repository changes.
 
@@ -18,14 +19,14 @@ Every local branch that isn't merged is merged with every other in memory, so no
 
 ## What's covered
 
-- Branches come newest first, up to 40. Older ones, and ones that share no history with the others such as `gh-pages`, are left out and named below the grid.
+- Branches come newest first, up to 40, with the default branch always among them. Above the grid, a note says how many older branches were left out and names the ones that share no history with the others, such as `gh-pages`.
 - Branches years apart take long to merge, so it stops after a few seconds. **Check more** goes on.
 - Only committed work counts. For uncommitted work in worktrees, the [worktree board](Worktree-Board-and-Tasks) has its own grid.
 - It needs Git 2.38 or newer, and covers 12 branches on Git 2.38 and 2.39. It isn't available in a partial clone, where merging would fetch.
 
 ## By keyboard
 
-Tab to the grid, move with the arrow keys, and press Enter to open a pair.
+Tab to the grid, move with the arrow keys, Home and End, and press Enter or Space to open a pair.
 
 ## Conflicts with the current branch
 

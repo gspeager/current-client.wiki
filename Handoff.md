@@ -12,11 +12,11 @@ An agent can write a branch faster than anyone can read it. Handoff is the order
 2. **Check where the branch stands.** Choose **Branch** for everything against the branch it will merge into, such as `develop`. Read **Summary**'s checks from the top:
    - **Merge** says whether it merges cleanly into its target. A conflict opens the files.
    - **Other branches** names the branches it would conflict with, and **Worktrees** the other agents working on the same files. Merge or stop one of them while the change is small.
-   - **Tasks** says whether your tests ran on the code as it is now. **Out of date** means they ran on something else.
-   - **Second look** counts what an agent tends to do to get a task to pass: skipped tests, silenced checkers, secrets, changed CI files and agent instructions.
+   - **Tasks** says whether your tests ran on the code as it is now. **out of date** means they ran on something else.
+   - **Second look** counts anything [worth a second look](Read-Through#worth-a-second-look), such as skipped tests, changed test expectations, silenced checkers, placeholders, secrets, new dependencies, CI files and agent instructions.
 3. **Look at the shape before the lines.** **Where it changed** lists the folders, largest first, and which to read first. **Structure** draws the links between folders the change adds or removes: a new link is a design decision nobody made. **How it was built** marks the commits that redid earlier work; that's where the agent took several tries.
 4. **Read it file by file.** **Files** is [Read through](Read-Through). Its overview opens what needs a look: findings, conflicts, failed tasks. Tick each file as you read it, and add notes to a file or a line.
-5. **Send it back, then read only what's new.** **Copy review notes** gives the agent its next instructions, each with its file and line. When it's done, **Since last read** in Files shows only the files that changed again, and only their new lines.
+5. **Send it back, then read only what's new.** **Copy review notes** gives the agent its next instructions, each with its file and line. When it's done, **Since last read** in Files shows only what's new: files not read yet, and files that changed again with only their new lines.
 6. **Hand it on.** When everything is read, merges cleanly and the tasks are current, create the pull request. Its form says how much of the branch you've read, and **Add to description** puts your notes in it. From there it's your peers' turn, in [Pull Requests & Reviews](Pull-Requests-and-Reviews).
 
 The same order works for a coworker's branch: fetch, choose it, and start at step 2.
@@ -27,7 +27,7 @@ Across the top:
 
 - **The branch,** the current one to start with. Worktrees with no branch are listed too, and a branch checked out in another worktree says **worktree**.
 - **Branch**, **Committed** or **Uncommitted,** where the branch is checked out, here or in a worktree. **Branch** is everything, uncommitted work included. **Committed** leaves uncommitted work out. **Uncommitted** is only what isn't committed yet, since the last commit: what an agent has done before anything is committed.
-- **Against,** the branch it's compared with: the default branch, as of your last fetch, or the branch below for a [stacked branch](Branches). Choose another in **Compare with**. **↑** and **↓** count the commits it's ahead of and behind it.
+- **Against,** the branch it's compared with: the default branch, as of your last fetch, or the branch below for a [stacked branch](Branches#stacked-branches). Choose another in **Compare with**. **↑** and **↓** count the commits it's ahead of and behind it.
 - **The view:** Summary, Files, Map, Structure, Worktrees or Conflicts.
 
 Everything below follows what's chosen here.
@@ -48,6 +48,6 @@ Everything below follows what's chosen here.
 
 ## Opening it
 
-The tab itself, or **Handoff** in Go to anything. Everything that opens Read through or the worktree board opens it here: a branch's or worktree's **Read through**, the status bar's reading count, History's **Read through**, a pull request whose head is on this computer, a note in Go to anything, and **Worktree board**.
+The tab itself, or **Handoff** in Go to anything. Everything that opens Read through or the worktree board opens it here: a branch's or worktree's **Read through**, the status bar's reading count, History's **Read through**, a pull request whose head is on this computer, a note in Go to anything, **Read through** *branch* in Go to anything, a tile in Explore's **Changes** for a branch, and **Worktree board**.
 
 What's chosen is kept while the repository is open.
