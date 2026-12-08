@@ -1,19 +1,19 @@
 # Issues & Jira
 
-With [host integration](Host-Integration) on, the **Issues** tab lists the issues assigned to you on GitLab or GitHub, and on a Jira site you add. Issue numbers and Jira keys in commit messages and branch names become links, with integration on or off.
+With [host integration](Host-Integration) on, the **Issues** tab lists the issues assigned to you on GitLab or GitHub, and on a Jira or OpenProject site you add. Issue numbers, Jira keys and OpenProject references in commit messages and branch names become links, with integration on or off.
 
 ## Issues
 
-With integration on, the **Issues** tab beside Pull requests lists the issues assigned to you, on the host and on a Jira site you added, together.
+With integration on, the **Issues** tab beside Pull requests lists the issues assigned to you, on the host and on a Jira or OpenProject site you added, together.
 
 - **Each row** has the service the issue is on, shown with its logo, and the local branch named after it, if any. The tab's count is how many there are.
 - **The selected issue** opens in the pane beside the list: its title, state, author, labels, milestone, description and comments, with **New branch from issue** (or **Check out** the branch already named after it) and **Open on host**.
 - **Refreshing:** the list is the last refresh's. The tab's first open refreshes once, and **Refresh** asks again.
-- **All** and **Closed** list the project's open or closed issues instead, from the host and from Jira's project keys. A Jira site without project keys lists none here. Each is asked for the first time it is chosen and kept until the next refresh.
+- **All** and **Closed** list the project's open or closed issues instead, from the host and from the tracker's project keys or identifiers. A tracker without them lists none here. Each is asked for the first time it is chosen and kept until the next refresh.
 
 ### Issue links
 
-References to issues and pull requests in commit messages and descriptions are colored links with a small logo of where they lead, GitHub, GitLab or Jira, in the same color. Inside a branch name they're colored but have no logo.
+References to issues and pull requests in commit messages and descriptions are colored links with a small logo of where they lead, GitHub, GitLab, Jira or OpenProject, in the same color. Inside a branch name they're colored but have no logo.
 
 Clicking a `#123` reference in a commit message, a branch name or a pull request's description opens that issue in a pane at the window's right, beside what you were reading. **Escape** or × closes it. The issue and its comments are asked for the first time it opens and kept until the next refresh. With integration off, the click opens the issue's page in your browser.
 
@@ -25,7 +25,7 @@ On GitLab and GitHub, with a token that can write:
 - **New issue**, the Issues tab's main button, creates one with a title, a description and labels separated by commas.
 - **Create issue from line…**, on a diff line's right-click menu, opens the same form. The description names the file and line and quotes it, and a `TODO`, `FIXME`, `XXX` or `HACK` comment's text becomes the title.
 
-Nothing is sent until you click the button. A token without write scope gets a message naming the scope it needs (GitLab `api`, GitHub issues write). Jira issues are changed on Jira.
+Nothing is sent until you click the button. A token without write scope gets a message naming the scope it needs (GitLab `api`, GitHub issues write). Jira issues and OpenProject work packages are changed on Jira or OpenProject.
 
 ### A branch named after an issue
 
@@ -33,25 +33,36 @@ A branch named after an issue (`123-short-title`) shows that issue under HEAD in
 
 When the create form opens for such a branch, the description ends with `Closes #123`, so the host links the two and closes the issue when the change merges. A pull request's details list the issues its description says it closes (`Closes`, `Fixes`, `Resolves`), each a link to the panel; the list is read from the description in the app, with no request.
 
-## Jira issue keys
+## Issue trackers: Jira and OpenProject
 
-If your team keeps its issues in Jira while the code is on GitLab or GitHub, add the Jira site under Settings → Integrations → **Issue trackers** with **Add issue tracker…**:
+If your team keeps its issues in Jira or OpenProject while the code is on GitLab or GitHub, add the site under Settings → Integrations → **Issue trackers** with **Add issue tracker…**:
 
-1. Choose Jira Cloud or Jira Data Center.
-2. Enter the site address, such as `https://example.atlassian.net`.
-3. Optionally, list the project keys (`PROJ, OPS`). Without them, anything shaped like `ABC-123` links, including things like `UTF-8`.
+1. Choose **Jira Cloud**, **Jira Data Center** or **OpenProject**.
+2. Enter the site address, such as `https://example.atlassian.net` or `https://openproject.example.com`. A site served under a path keeps its path.
+3. Optionally, list the project keys (Jira, such as `PROJ, OPS`) or project identifiers (OpenProject, as OpenProject shows them, case kept).
 4. Tick the repositories that use the tracker. The open repository is ticked already, and a repository uses one tracker at most.
 
 A tracker no repository uses says **Not used by any repository** on its card, since it links and reads nothing until one does. The host's own `#123` issues keep working beside it.
 
-After that, `PROJ-123` in a commit message, a pull request title or a branch name (`PROJ-123-fix-login`, `feature/PROJ-123`) is a link that opens the issue in your browser. The address is built in the app from the site you entered; Current Client sends nothing to Jira or Atlassian. If your organization sets a tracker, it shows as **Set by organization policy** and applies to every repository without one of its own. **Remove** forgets a tracker and its repositories' keys stop linking.
+After that, references in a commit message, a pull request title or a branch name are links that open the issue in your browser:
 
-To read the issues in Current Client too, turn on the tracker's switch on its row; it starts off. **Set token…** saves a token with Git's credential helper. For Jira Cloud that's the account's email and an API token made at id.atlassian.com; for Jira Data Center, a personal access token from your profile. **Test connection** says whom the token signs in as. While it's on:
+| Tracker | Reference | Opens | In a branch name |
+| --- | --- | --- | --- |
+| Jira | `PROJ-123` | `<site>/browse/PROJ-123` | `PROJ-123-fix-login`, `feature/PROJ-123-fix-login` |
+| OpenProject | `OP#123` | `<site>/work_packages/123` | `OP#123-fix-login`, `feature/OP#123-fix-login` |
 
-- Resting on a key shows its title and state.
-- The Issues tab lists the Jira issues assigned to you beside the host's, each with its Jira status such as **In Progress**, which hover cards show too, and clicking a key opens it with its description and comments, read-only. **Open on host** takes you to Jira to change it.
-- **From an issue** in the new-branch form lists the Jira issues assigned to you and names the branch after the key (`PROJ-123-fix-login`).
-- The Inbox lists those issues too.
-- The status bar names the Jira site; rest on it for when it was last asked.
+On Jira, project keys limit which keys link. Without them, anything shaped like `ABC-123` links, including things like `UTF-8`. On OpenProject, `OP#123` is the form OpenProject's own GitHub and GitLab integrations read, and it names no project, so every `OP#` reference links; project identifiers only choose which projects' work packages are listed. A branch named `123-fix-login` stays the code host's issue 123.
 
-Jira is asked only when you open an issue, when a page of history with keys loads, when you first open the picker, and on a refresh. What it answered is kept until the next refresh. Turn the switch off and nothing more is sent. Your organization can lock it off in `policy.json`, which shows as **Managed by organization policy**.
+The address is built in the app from the site you entered; Current Client sends nothing to the tracker to make a link. If your organization sets a tracker, it shows as **Set by organization policy** and applies to every repository without one of its own. **Remove** forgets a tracker and its repositories' references stop linking.
+
+To read the issues in Current Client too, turn on the tracker's switch on its row; it starts off. **Set token…** saves a token with Git's credential helper: for Jira Cloud, the account's email and an API token; for Jira Data Center, a personal access token; for OpenProject, an API key from the account. **Test connection** says whom the token signs in as. While it's on:
+
+- Resting on a reference shows its title and state.
+- The Issues tab lists the issues or work packages assigned to you beside the host's, each with its status on the tracker, such as **In Progress**, which hover cards show too. Clicking a reference opens it with its description and comments, read-only. **Open on host** takes you to the tracker to change it.
+- **From an issue** in the new-branch form lists the ones assigned to you and names the branch after the reference (`PROJ-123-fix-login`, `OP#123-fix-login`).
+- The Inbox lists them too.
+- The status bar names the tracker's site; rest on it for when it was last asked.
+
+On OpenProject, the Issues tab's **All** and **Closed** need project identifiers; without them those lists show none from OpenProject, and the assigned list still works.
+
+The tracker is asked only when you open an issue, when a page of history with references loads, when you first open the picker, and on a refresh. What it answered is kept until the next refresh. Turn the switch off and nothing more is sent. Your organization can lock it off in `policy.json`, which shows as **Managed by organization policy**.

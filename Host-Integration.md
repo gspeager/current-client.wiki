@@ -31,7 +31,7 @@ Whether integration is on or off, right-click a commit, a branch, a file in a co
 
 ## Hover cards
 
-Rest the pointer on a pull request marker, a CI icon or a `#123` reference in a commit message or branch name (or give it keyboard focus) and a card shows what Current Client already knows: the pull request's title, author, state, branches, CI and unresolved threads; the pipeline's state and failed jobs; the issue's title and state. Hovering never contacts the host. Issue titles are fetched when a page of history that mentions them loads, each once until the next refresh. With integration off, a card shows the number and the link and says the rest needs the host.
+Rest the pointer on a pull request marker, a CI icon or a `#123` reference, or a tracker's `PROJ-123` / `OP#123`, in a commit message or branch name (or give it keyboard focus) and a card shows what Current Client already knows: the pull request's title, author, state, branches, CI and unresolved threads; the pipeline's state and failed jobs; the issue's title and state. Hovering never contacts the host or the tracker. Issue titles are fetched when a page of history that mentions them loads, each once until the next refresh. With integration off, a card shows the number and the link and says the rest needs the host.
 
 ## Protected branches
 
@@ -48,4 +48,4 @@ While integration is on for the current repository, the status bar names the API
 
 ## What is contacted, and when
 
-Only the host your remote already points at, and a Jira site you added, each only while its switch is on, and only on a refresh: opening a host panel, its refresh button, or a fetch or pull you start. Beyond that, a click asks for what the refresh didn't bring: the **Closed** filter, a pull request's **Checks**, **Threads**, **Files** or **Commits** tab, a CI mark, and CI results for commits as they scroll into view, each once until the next refresh. Switching branches or hovering never makes a request. The full list of endpoints, triggers and token scopes is in the repository's [integrations guide](https://github.com/gspeager/current-client/blob/main/docs/integrations.md).
+Only the host your remote already points at, and a Jira or OpenProject site you added, each only while its switch is on, and only on a refresh: opening a host panel, its refresh button, or a fetch or pull you start. Beyond that, a click asks for what the refresh didn't bring: the **Closed** filter, a pull request's **Checks**, **Threads**, **Files** or **Commits** tab, a CI mark, and CI results for commits as they scroll into view, each once until the next refresh. Switching branches or hovering never makes a request. The full list of endpoints, triggers and token scopes is in the repository's [integrations guide](https://github.com/gspeager/current-client/blob/main/docs/integrations.md).
