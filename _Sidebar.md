@@ -18,6 +18,7 @@
 - [Committing Changes](Committing-Changes)
 - [Branches](Branches)
 - [Remotes & Syncing](Remotes-and-Syncing)
+- [Push Preview](Push-Preview)
 - [Signing In to Remotes](Signing-In-to-Remotes)
 - [Worktrees & Submodules](Worktrees-and-Submodules)
 - [The Terminal Panel](The-Terminal-Panel)

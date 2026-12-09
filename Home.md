@@ -1,6 +1,6 @@
 # Current Client
 
-Current Client is a desktop Git client. It runs entirely on your machine, works with any Git host (GitHub, GitLab, Bitbucket, self-hosted servers, or no host at all), and only talks to the network when you fetch, pull, push or clone (or turn on background fetch), turn on a host's or issue tracker's integration, or click **Check for updates**.
+Current Client is a desktop Git client. It runs entirely on your machine, works with any Git host (GitHub, GitLab, Bitbucket, self-hosted servers, or no host at all), and only talks to the network when you fetch, pull, push or clone (or turn on background fetch), turn on a host's or issue tracker's integration, or click **Check for updates**. [Offline](Settings-and-Preferences#offline) stops all of it.
 
 This wiki is a user manual. It explains what each part of the app does and how to use it. It isn't a developer reference.
 
@@ -25,6 +25,7 @@ This wiki is a user manual. It explains what each part of the app does and how t
 - **[Committing Changes](Committing-Changes)**: writing and making commits
 - **[Branches](Branches)**: creating, switching, merging, stacking and comparing branches
 - **[Remotes & Syncing](Remotes-and-Syncing)**: fetch, pull, push and remote safety
+- **[Push Preview](Push-Preview)**: what a push sends, and what's worth a second look, before it goes
 - **[Signing In to Remotes](Signing-In-to-Remotes)**: usernames, access tokens and saved credentials
 - **[Worktrees & Submodules](Worktrees-and-Submodules)**: several branches checked out at once, nested repositories and Git LFS
 - **[The Terminal Panel](The-Terminal-Panel)**: a shell docked under each repository
@@ -43,8 +44,8 @@ This wiki is a user manual. It explains what each part of the app does and how t
 
 ## Your Git host
 
-- **[Host Integration](Host-Integration)**: turning it on for GitLab or GitHub, its settings, and what is contacted
-- **[Connecting Hosts & Trackers](Connecting-Hosts-and-Trackers)**: where to make a token for GitHub, GitLab, Jira or OpenProject, and how it connects
+- **[Host Integration](Host-Integration)**: turning it on for GitHub, GitLab, Gitea or Forgejo, its settings, and what is contacted
+- **[Connecting Hosts & Trackers](Connecting-Hosts-and-Trackers)**: where to make a token for each host, Jira or OpenProject, and how it connects
 - **[Pull Requests & Reviews](Pull-Requests-and-Reviews)**: pull requests and merge requests, review threads, CI results and environments
 - **[Issues & Trackers](Issues-and-Trackers)**: the Issues tab, issue links, and Jira and OpenProject references
 
@@ -55,5 +56,5 @@ This wiki is a user manual. It explains what each part of the app does and how t
 
 ## Configuration
 
-- **[Settings & Preferences](Settings-and-Preferences)**: themes, identity, Git hooks and app behavior
+- **[Settings & Preferences](Settings-and-Preferences)**: themes, identity, network, Offline and Git hooks
 - **[Keyboard Shortcuts](Keyboard-Shortcuts)**: quick reference
