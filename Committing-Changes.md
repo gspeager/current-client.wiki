@@ -16,13 +16,21 @@ Press **⌘/Ctrl+Enter** to commit from the message field.
 
 ## Commit and push
 
-The Commit button is a split button. Its dropdown has **Amend last commit**, **Allow empty commit** and **Sign this commit**, then **Commit and push**, as one step, and **Undo last commit**, which removes the last commit and keeps its changes staged.
+The Commit button is a split button. Its dropdown has **Amend last commit**, **Allow empty commit** and **Sign this commit**, then **Commit and push**, as one step, and **Undo last commit**, which removes the last commit and keeps its changes staged. The push shows its [preview](Push-Preview) first.
 
 If the commit being undone is already pushed, the confirmation says that this rewrites published history.
 
 ## If your identity isn't set
 
 If your name or email isn't set, a prompt in the composer sets them before committing, for this repository only or globally. See **[Settings & Preferences](Settings-and-Preferences)**.
+
+## The right email for each remote
+
+If you commit to work and personal repositories from one computer, rules can pick the email for you. In **Settings → Git → Identity by remote**, add a host (`gitlab.example.com`) or a host and path (`github.com/acme/*`), the email to commit as, and a name if it differs. Each rule says which open repositories it matches. Where two match, the later one applies, as in Git. Remotes are matched by their addresses, on your computer.
+
+When a repository's remotes match a rule and a commit would carry another email, a warning above the commit message says both. **Use** and the rule's email sets that identity for the repository.
+
+A rule works in the app alone until you choose **Write to Git…**, which shows the lines it adds to your global Git config and then adds them. From then on Git commits as that identity in every matching repository, in the terminal too. It needs Git 2.36 or newer, and a repository with its own `user.email` keeps it. Removing the rule takes the lines out.
 
 ## Validation
 
@@ -36,7 +44,7 @@ Opening a commit, from History or anywhere else, shows its signature status, par
 
 Above the commit message, Changes lists anything worth a second look in what's staged:
 
-- **Secret-looking strings:** API keys and tokens, matched on this computer with [gitleaks](https://github.com/gitleaks/gitleaks)'s rules. The value is never shown in full. Test data folders are left out.
+- **Secret-looking strings:** API keys and tokens, matched on this computer with [gitleaks](https://github.com/gitleaks/gitleaks)'s rules. The value is never shown in full. Test data folders are left out. [A push](Push-Preview#secrets) is checked for them too.
 - **Conflict markers** left in.
 - **Files over 10 MB.**
 - **A lockfile changed without its manifest,** or packages changed in a manifest without its lockfile.
