@@ -1,6 +1,6 @@
 # Pull Requests & Reviews
 
-With [host integration](Host-Integration) on, a repository's open pull requests get a tab of their own, with their reviews, checks and threads, and the checked-out branch's pull request shows in the sidebar. GitLab calls them merge requests, and the app uses the host's word: for a GitLab repository the tab and its buttons read **Merge requests**. This page says pull request for both.
+With [host integration](Host-Integration) on, a repository's open pull requests get a tab of their own, with their reviews, checks and threads, and the checked-out branch's pull request shows in the sidebar. GitLab calls them merge requests, and the app uses the host's word: for a GitLab repository the tab and its buttons read **Merge requests**. This page says pull request for both. [Gitea and Forgejo](Host-Integration#gitea-and-forgejo) have most of it.
 
 ## Creating a pull request
 
@@ -10,7 +10,7 @@ After you push a branch that has no pull request yet, a line above the views off
 
 ### In the app
 
-With integration on, **Create pull request** opens a form in the app: the title and description are filled in from your branch's commits and your repository's pull request template, the target is the default branch, and a switch makes it a draft. If the branch isn't pushed yet, it is pushed first. It needs a token with write access, as merging, reviewing and writing to issues do (GitLab `api` scope; GitHub write access to pull requests); with a read-only token the app tells you which scope is missing; turn integration off to use the host's own form instead. The new pull request appears on the branch at once. Above the title, the form says how much of the branch you've read in [Read through](Read-Through), such as **Read through 12 of 40 read**. When the branch has [review notes](Read-Through#notes-to-yourself), the form lists them; choose the ones to keep and **Add to description** puts them in.
+With integration on, **Create pull request** opens a form in the app: the title and description are filled in from your branch's commits and your repository's pull request template, the target is the default branch, and a switch makes it a draft. If the branch isn't pushed yet, it is pushed first. It needs a token with write access, as merging, reviewing and writing to issues do (GitLab `api` scope; GitHub write access to pull requests; Gitea and Forgejo `write:repository`); with a read-only token the app tells you which scope is missing; turn integration off to use the host's own form instead. The new pull request appears on the branch at once. Above the title, the form says how much of the branch you've read in [Read through](Read-Through), such as **Read through 12 of 40 read**. When the branch has [review notes](Read-Through#notes-to-yourself), the form lists them; choose the ones to keep and **Add to description** puts them in.
 
 When the repository has a `CODEOWNERS` file, the form lists **Suggested reviewers**: the owners of the files the branch changes against the target branch, read locally with your host's rules. The form doesn't request their review on the host; add them there once the pull request exists.
 
@@ -30,7 +30,7 @@ While integration is on for a repository, a tab named **Pull requests** (**Merge
 Select one to see its author, branches, each reviewer by state, checks, conflicts and labels, and:
 
 - **Check out locally** fetches the pull request's commits from the remote, with Git's own credentials, and creates a local branch named after its source branch (`owner/branch` for one from a fork). From there the diff, history and blame views work as usual. A branch of that name that already exists is checked out as it is.
-- **Merge…** merges it on the host without leaving the app. Needs write access (GitLab `api` scope; GitHub write access to pull requests).
+- **Merge…** merges it on the host without leaving the app. Needs write access (GitLab `api` scope; GitHub write access to pull requests; Gitea and Forgejo `write:repository`).
   - **What the details say.** The details' facts are what the last refresh knows about merging it, one row each with an icon for passed, needs attention or unknown:
     - checks
     - where its reviews stand, for everyone involved: who requested changes, who approved, who it is still waiting on and who commented

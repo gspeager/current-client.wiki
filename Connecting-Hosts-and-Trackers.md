@@ -62,6 +62,27 @@ Protected-branch rules are visible only to Maintainers. With a lesser role there
 
 **In Current Client.** Settings → Integrations → the host's row: turn the switch on, **Set token…** if you made one, then **Test connection**. If the host isn't listed, add it with **Add host…**.
 
+## Gitea and Forgejo
+
+For your own server, or Codeberg, which runs Forgejo.
+
+**You may not need a token.** As with the other hosts, Current Client first asks Git's own credential helper for the remote's host. If a token with the scopes below is already saved there, there is nothing to set up.
+
+**Where to make the token.** On your server or Codeberg: your profile picture → **Settings** → **Applications** → **Manage Access Tokens** → **Generate New Token**. Give it a name, choose its permissions, and copy the token, which is shown once. On Forgejo, give it access to all your repositories: a token limited to chosen ones can't have the user permission.
+
+Guides: [Gitea](https://docs.gitea.com/development/api-usage), [Forgejo token scopes](https://forgejo.org/docs/latest/user/token-scope/) and [Codeberg](https://docs.codeberg.org/advanced/access-token/).
+
+**What to grant.**
+
+| Permission | Read | Read and write |
+| --- | --- | --- |
+| repository | Pull requests, reviews, threads, CI results, protected-branch warnings | Create and merge pull requests, publish releases |
+| issue | The Issues tab, issue panels, hover cards, **From an issue** | Create, comment on, close and reopen issues |
+| user | Who you are, for **Mine** and the issues assigned to you | |
+| organization | Labels that belong to the organization, only to put one on a new issue | |
+
+**In Current Client.** Settings → Integrations → the host's row: check **Provider**, turn the switch on, **Set token…** if you made one, then **Test connection**. If the host isn't listed, add it with **Add host…**. What isn't offered on these hosts is in [Host Integration](Host-Integration#gitea-and-forgejo).
+
 ## Jira Cloud
 
 For a site at `https://<company>.atlassian.net`. A tracker always needs its own token; Git's sign-in is never used for it.

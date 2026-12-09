@@ -1,6 +1,6 @@
 # Issues & Trackers
 
-With [host integration](Host-Integration) or an [issue tracker](#issue-trackers) on, the **Issues** tab lists the issues assigned to you on GitLab or GitHub, and on a Jira or OpenProject site you add. Issue numbers, Jira keys and OpenProject references in commit messages and branch names become links, with integration on or off.
+With [host integration](Host-Integration) or an [issue tracker](#issue-trackers) on, the **Issues** tab lists the issues assigned to you on your Git host, and on a Jira or OpenProject site you add. Issue numbers, Jira keys and OpenProject references in commit messages and branch names become links, with integration on or off.
 
 ## Issues
 
@@ -19,13 +19,13 @@ Clicking a `#123` reference in a commit message, a branch name or a pull request
 
 ### Commenting, closing and creating
 
-On GitLab and GitHub, with a token that can write:
+On GitHub, GitLab, Gitea and Forgejo, with a token that can write:
 
 - The issue's pane takes a comment, and **Close issue** or **Reopen issue** changes its state.
 - **New issue**, the Issues tab's main button, creates one with a title, a description and labels separated by commas.
 - **Create issue from line…**, on a diff line's right-click menu, opens the same form. The description names the file and line and quotes it, and a `TODO`, `FIXME`, `XXX` or `HACK` comment's text becomes the title.
 
-Nothing is sent until you click the button. A token without write scope gets a message naming the scope it needs: `api` on GitLab, `repo` on GitHub, which for a fine-grained token means Issues read and write. Jira issues and OpenProject work packages are changed on Jira or OpenProject.
+Nothing is sent until you click the button. A token without write scope gets a message naming the scope it needs: `api` on GitLab, `repo` on GitHub, which for a fine-grained token means Issues read and write, and `write:issue` on Gitea and Forgejo. Jira issues and OpenProject work packages are changed on Jira or OpenProject.
 
 ### A branch named after an issue
 
@@ -35,7 +35,7 @@ When the create form opens for such a branch, the description includes `Closes #
 
 ## Issue trackers
 
-If your team keeps its issues in Jira or OpenProject while the code is on GitLab or GitHub, add the site under Settings → Integrations → **Issue trackers** with **Add issue tracker…**:
+If your team keeps its issues in Jira or OpenProject while the code is on another host, add the site under Settings → Integrations → **Issue trackers** with **Add issue tracker…**:
 
 1. Choose **Jira Cloud**, **Jira Data Center** or **OpenProject**.
 2. Enter the site address, such as `https://example.atlassian.net` or `https://openproject.example.com`. A site served under a path keeps its path.
