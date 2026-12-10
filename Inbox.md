@@ -6,7 +6,7 @@ The Inbox lists what is waiting on you across every repository you have open: re
 
 Click your initials at the right of the header and choose **Inbox**. It opens a panel at the window's right, over the open repository's views. The tabs and the rest of the window stay as they are. **Inbox** in Go to anything opens it too.
 
-Choosing a row closes the panel and opens what the row is about, in its repository's tab. **Close** at the top right, the button again, **Escape** or a click outside the panel closes it without going anywhere.
+Choosing a row closes the panel and opens what the row is about, in its repository's tab. **Close** at the top right, **Escape** or a click outside the panel closes it without going anywhere.
 
 ## Groups
 
