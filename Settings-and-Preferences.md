@@ -1,6 +1,6 @@
 # Settings & Preferences
 
-Theme, Git identity, tools, diff, network and integrations. Open Settings from the gear in the header or from Go to anything.
+Theme, Git identity, tools, diff, network and integrations. Open Settings from your initials in the header or from Go to anything.
 
 Settings shows one group at a time; pick one from the list on its left. In Go to anything (**⌘K**/**Ctrl+K**), typing a group's name or something in it (`theme`, `jira`, `editor`) opens Settings on that group.
 
@@ -59,11 +59,11 @@ Passwords and tokens are masked. The list is kept in memory only, the latest 1,0
 
 ## Identity colors
 
-Author badge colors are assigned automatically and consistently. Change an author's color from the swatch in a commit's details in History. **Custom badge colors** lists the ones you've changed, each with **Reset** to return it to its default.
+Author badge colors are assigned automatically and consistently. Change your own from **Badge color…** in the menu your initials open, and anyone's from the swatch in a commit's details in History. A color is saved on this computer only. **Custom badge colors** lists the ones you've changed, each with **Reset** to return it to its default.
 
 ## Support
 
-**Open guide**, in the **User guide** row, opens the user guide in a window of its own. It's part of the app, so it opens without a connection and describes the version you have. **User guide** in Go to anything opens it too, and on macOS **Help → Current Client Guide**. A link to a website opens in your browser.
+**Open guide**, in the **User guide** row, opens the user guide in a window of its own. It's part of the app, so it opens without a connection and describes the version you have. **User guide** in Go to anything or the menu your initials open does too, and on macOS **Help → Current Client Guide**. A link to a website opens in your browser.
 
 The **Version** row shows the version you're running and holds **Check for updates**. It contacts github.com only when you click it, never on its own, and reads the newest published release's version and date from the releases page: you're up to date, a newer version is available (with **Open releases page**; nothing is downloaded or installed for you), you're ahead of the latest release, or a development build can't be compared. It gives up after ten seconds and has a **Cancel** button meanwhile. Without network access it says why, and the releases address is always there to copy and open from another computer.
 

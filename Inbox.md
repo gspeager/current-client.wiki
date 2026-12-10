@@ -4,7 +4,7 @@ The Inbox lists what is waiting on you across every repository you have open: re
 
 ## Opening and closing
 
-**Inbox**, the labeled button at the right of the header beside Settings, opens a panel at the window's right, over the open repository's views. The tabs and the rest of the window stay as they are. **Inbox** in Go to anything opens it too.
+Click your initials at the right of the header and choose **Inbox**. It opens a panel at the window's right, over the open repository's views. The tabs and the rest of the window stay as they are. **Inbox** in Go to anything opens it too.
 
 Choosing a row closes the panel and opens what the row is about, in its repository's tab. **Close** at the top right, the button again, **Escape** or a click outside the panel closes it without going anywhere.
 
@@ -51,7 +51,7 @@ With a Jira or OpenProject [tracker](Issues-and-Trackers#issue-trackers) on for 
 
 Each repository's header says how long ago the refresh that brought its host rows ran, as other host data does.
 
-- **New rows:** a host row the Inbox hasn't shown you yet has a small dot at its left. After a refresh the Inbox button in the header carries a count of them, and opening the Inbox clears it. Local rows aren't counted, since nothing fetches them.
+- **New rows:** a host row the Inbox hasn't shown you yet has a small dot at its left. After a refresh your initials in the header carry a count of them, and opening the Inbox clears it. Local rows aren't counted, since nothing fetches them.
 - **What updates host rows:** a refresh, fetch or pull.
 - **What the refresh reads:** the issues assigned to you, one request per repository, which is the same page **From an issue** shows, the tracker's assigned issues, and the host's to-do list, one request per host however many repositories are open.
 - **What is kept:** only the to-dos about repositories open in the app. Nothing about other repositories stays in memory.

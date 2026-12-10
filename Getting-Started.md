@@ -37,7 +37,7 @@ Each tab remembers its own state while the app is open: the active view, the sel
 - **Header bar**: the repository, its branch, and the sync buttons.
   - Repository tabs and the branch switcher come first. Clicking the repository's name drops a list of recent repositories to switch to, with **Open another…** for the rest. Clicking the branch drops the branch list.
   - **Fetch**, **Pull** and **Push** each have a menu of their other forms, followed by **Undo** for the last operation.
-  - Go to anything, Inbox, Settings and your identity badge are at the end.
+  - Go to anything and your initials are at the end. Your initials open a menu with the Inbox, Settings, the user guide and your badge color, and carry a count of what's new in the Inbox.
 - **Sidebar** (left, collapsible): HEAD, your branch's pull request and issue, and a section for each kind of ref.
   - The HEAD commit is a card at the top. Click it to open the commit.
   - Under it is one row for your branch's pull request: its summary when it has one, otherwise **Create…** or **Push to create** on a branch with commits beyond the default branch. When the branch is named after an issue, a row for that issue follows, with **Details** and **Open on host**.
