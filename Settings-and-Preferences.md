@@ -63,6 +63,8 @@ Author badge colors are assigned automatically and consistently. Change an autho
 
 ## Support
 
+**Open guide**, in the **User guide** row, opens the user guide in a window of its own. It's part of the app, so it opens without a connection and describes the version you have. **User guide** in Go to anything opens it too, and on macOS **Help → Current Client Guide**. A link to a website opens in your browser.
+
 The **Version** row shows the version you're running and holds **Check for updates**. It contacts github.com only when you click it, never on its own, and reads the newest published release's version and date from the releases page: you're up to date, a newer version is available (with **Open releases page**; nothing is downloaded or installed for you), you're ahead of the latest release, or a development build can't be compared. It gives up after ten seconds and has a **Cancel** button meanwhile. Without network access it says why, and the releases address is always there to copy and open from another computer.
 
 **Copy diagnostics**, in the **Diagnostics** row, copies your app and Git versions, OS, which hosts integration is on for, and the last 20 errors shown, to paste into a bug report. Repository paths, tokens and host answers are left out, **Leave out hostnames** replaces host names too, and nothing is sent anywhere.

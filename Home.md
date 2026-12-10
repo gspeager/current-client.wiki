@@ -2,7 +2,7 @@
 
 Current Client is a desktop Git client. It runs entirely on your machine, works with any Git host (GitHub, GitLab, Bitbucket, self-hosted servers, or no host at all), and only talks to the network when you fetch, pull, push or clone (or turn on background fetch), turn on a host's or issue tracker's integration, or click **Check for updates**. [Offline](Settings-and-Preferences#offline) stops all of it.
 
-This wiki is a user manual. It explains what each part of the app does and how to use it. It isn't a developer reference.
+This wiki is a user manual. It explains what each part of the app does and how to use it. It isn't a developer reference. The app has a [user guide](Settings-and-Preferences#support) of its own, which opens without a connection.
 
 ## Start here
 

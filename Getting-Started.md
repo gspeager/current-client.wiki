@@ -61,7 +61,7 @@ Every row in the sidebar (branches, stashes, tags, remotes, worktrees, submodule
 
 Press **⌘K** (macOS) or **Ctrl+K** (Windows/Linux) anywhere in the app to open Go to anything, a palette for jumping to branches, other open or recent repositories, files, commits, tags, pull requests, stashes and notes, and for every feature by name, in groups:
 
-- **Views**: Keyboard shortcuts, Changes, History, Issues, Pull requests (or Merge requests), Activity, Explore, Handoff, Releases, Inbox
+- **Views**: Keyboard shortcuts, User guide, Changes, History, Issues, Pull requests (or Merge requests), Activity, Explore, Handoff, Releases, Inbox
 - **Create**: New branch…, New issue…, New pull request…, Stash changes, Add worktree, Add remote, New tag…
 - **Release**: Release readiness (opens [Next release](Releases-and-the-Changelog#next-release) in the Releases tab), Publish release…
 - **Sync**: Fetch all remotes, Pull, Pull (merge), Pull (rebase), Push
@@ -74,6 +74,7 @@ Synonyms work too: `pr` finds Pull requests, `todo` the Inbox, `release` the rel
 
 ## Where next
 
+- The [user guide](Settings-and-Preferences#support) built into the app, which opens without a connection.
 - [Understanding Your Agents](Understanding-Your-Agents), to follow what coding agents do to a repository, and [Explore](Explore) for a map of the code.
 - [Changes & Staging](Changes-and-Staging) and [Committing Changes](Committing-Changes) for the first commit.
 - [The Terminal Panel](The-Terminal-Panel) for a shell under the repository, and [Tasks](Worktree-Board-and-Tasks#tasks) for running the project's commands.
