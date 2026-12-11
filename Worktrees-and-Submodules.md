@@ -11,7 +11,7 @@ With worktrees, several branches are checked out at once, such as a fix on `main
 - **Open** opens a worktree as its own repository tab.
 - **Remove…** deletes a worktree's folder after confirming, and asks again if it has uncommitted changes, which are lost. It isn't offered for the main worktree, the one that's open, or a locked one. Its commits and branches stay in the repository. If the folder is already gone, the worktree is forgotten.
 
-A branch checked out in one worktree can't be checked out in another. The branch list marks those branches, and trying to check one out says it's checked out in another worktree.
+A branch checked out in one worktree can't be checked out in another. The branch list marks those branches and opens the worktree in place of checking one out. To delete such a branch, remove its worktree first.
 
 The [worktree board](Worktree-Board-and-Tasks) shows every worktree side by side, with what each has changed and which would collide.
 
