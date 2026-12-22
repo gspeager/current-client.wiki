@@ -31,7 +31,7 @@ When a file changes, the result says **out of date**, and when the edit is undon
 
 ### Nothing runs on its own
 
-The first time, the command and folder are shown for you to approve, and again whenever the file it comes from changes. A command you add is there in every worktree of the repository. Each worktree asks once before a command's first run there, since what it runs can differ between branches.
+The first time, the command and folder are shown for you to approve, and again whenever the file it comes from changes. A command you add is there in every worktree of the repository. An approval holds in every worktree, and it asks again only where the command or its file differs. Scripts that the command itself runs aren't compared, and those can differ between branches.
 
 Tick **On commit** or **On push** on a command to run it alongside each commit or push. The commit or push goes ahead either way, a failure shows a warning, and no Git hooks are installed. A command not approved yet isn't run then, and Tasks names it.
 
