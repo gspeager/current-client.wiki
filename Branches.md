@@ -41,7 +41,7 @@ With [host integration](Host-Integration) or an [issue tracker](Issues-and-Track
 
 Right-click a branch and choose **Keep local** to stop it being pushed by accident: an experiment, or work that isn't ready to be seen. A small disk marks it in the sidebar and the header.
 
-While it's on, Current Client holds back anything that would send the branch: **Push**, **Push and set upstream**, **Force-push**, **Push all** for a stack it's in, creating a pull request or merge request from it, and pushing a tag whose commits only it has. Each says why and offers **Allow pushing**, which is on the branch's menu too.
+While it's on, Current Client holds back anything that would send the branch: **Push**, **Push and set upstream**, **Force-push**, **Push all** for a stack it's in, creating a pull request or merge request from it, and pushing a tag whose commits only it has. Each says why and offers **Allow pushing**, which is on the branch's menu too. If the push then fails or is cancelled, the branch is kept local again. Opening the host's own page for a new request pushes nothing, so there it only says why.
 
 - It holds back this app only. `git push` in a terminal still works.
 - What was already pushed stays on the remote.
