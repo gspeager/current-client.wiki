@@ -15,6 +15,18 @@ A branch checked out in one worktree can't be checked out in another. The branch
 
 The [worktree board](Worktree-Board-and-Tasks) shows every worktree side by side, with what each has changed and which would collide.
 
+## Copying ignored files
+
+A new worktree has only the files Git tracks, so `.env`, local settings and installed packages are missing from it. **Copy ignored files**, under **Add worktree**, brings along the ones you choose from the worktree that's open. The choice is remembered for the repository on this computer.
+
+- **A list to share:** a `.worktreeinclude` file at the top of the repository, with the same patterns as `.gitignore`, chooses files for everyone. What it matches is listed with a check mark before anything is copied, and can be unchecked. A file Git tracks or doesn't ignore is never copied, even if it matches.
+- **What's left out:** a file the new worktree already has, a file its branch doesn't ignore, a link that leads out of the new worktree, and on Windows a junction. Each is listed after the worktree is added.
+- **Added by itself:** an ignored `.gitignore` in a folder above a chosen file, because it says what's ignored there.
+- **If a copy fails,** what was copied of that file or folder is removed again. The worktree and the other copies stay.
+- **Files with secrets,** such as `.env`, are then in two places, which is said when it happens. Removing the worktree deletes its copy.
+- **Space:** on macOS (APFS), and on Linux with Btrfs or XFS, copies take next to no space until a file changes.
+- **Installed packages** can hold full paths to where they were installed, as a Python environment's scripts do. Install those again in the new worktree instead of copying them.
+
 ## Submodules
 
 A submodule is another repository included inside yours at a specific commit. The **Submodules** section appears only in repositories that have them.
