@@ -19,6 +19,16 @@ Where staging applies (Changes), each hunk has its own **Stage hunk** or **Unsta
 
 Click the line number of a changed line to select it; Shift-click another to select every changed line in between. The hunk's buttons then act on only those lines: **Stage 2 lines**, **Unstage 1 line**, and so on. Discarding selected lines is available for unstaged changes.
 
+## Moved code
+
+Code a change takes out of one place and puts in another is marked in its own color at both ends, in the same file or in two. The first line of a moved block names the other end; click it to go there.
+
+- **Edited on the way:** a block that moved and changed a little is still recognized, and the lines that changed inside it show as added and removed. A different indentation doesn't count as a change.
+- **Not marked between files:** imports, braces and other lines many files share, unless they're part of a larger block, and lockfiles and generated files. Within one file, any two or more lines put back unchanged somewhere else are marked, without a link when they're only lines like these.
+- The diff shows first, and the marks come once the whole change has been read. In Changes, that's everything staged or everything unstaged, whichever the open file is in. Staging works the same with or without them.
+- In a partial clone, code is matched only where both versions of the files are already here, since with Git 2.45 or newer nothing is downloaded for it.
+- Marks between files show in Changes, in a commit or a range of commits, in Compare, and in [Read through](Read-Through#moved-code).
+
 ## Special cases
 
 - **Whitespace**: **Ignore whitespace**, in the same **View** menu, hides whitespace-only changes. The default is in Settings.
