@@ -9,6 +9,7 @@ While your working tree has changes, a row above HEAD shows a dashed node in HEA
 Each commit is one line, in columns that line up down the list: the graph, its ref badges (a tag starts with a tag icon) and subject, the author with their identity badge, the short hash, the CI result (with [host integration](Host-Integration) on) and how long ago it was made. Only the rows on screen are drawn, however long the history is.
 
 - **More actions** takes the time's place while the pointer rests on a row.
+- **Commit sizes:** turn on **Commit sizes** in [Settings](Settings-and-Preferences#appearance) for a bar on each row, green for lines added and red for lines removed. Its length goes up in five steps, at 10, 50, 250 and 1,000 lines, so one huge commit doesn't flatten the rest. Hover it for the numbers. Merges have none, a partial clone has none since counting could download files, and a narrow list leaves the column out.
 - **Ref badges:** long branch and tag names are shortened to fit, with the full name on hover. A branch and its remote-tracking branch at the same commit share one badge with a small cloud. Hover it for both names.
 - **Highlight a branch:** click a ref badge to highlight that branch's ancestor chain and dim everything else.
 - **Highlight an author:** click a commit's initials badge, or choose **Highlight author's commits** from its right-click menu. That author's commits stay at full strength and the rest dim, with the graph unchanged. Click the badge again or press Escape to clear it.
