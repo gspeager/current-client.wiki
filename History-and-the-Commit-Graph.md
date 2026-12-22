@@ -6,6 +6,8 @@ The **History** tab shows your commit history as a graph, with each branch drawn
 
 While your working tree has changes, a row above HEAD shows a dashed node in HEAD's lane, joined to HEAD, with how many files are changed and your name as the author: that's where your next commit will go. Click it to open Changes. The row appears when HEAD is in the list (all branches, or the current branch) and no search, date, author or type filter is on.
 
+Your other worktrees with uncommitted changes have a row each, above the commit they're on and in their branch's color, with the branch, or the folder's name where none is checked out, and how many files are changed. Click one to open that worktree on Changes. The rows show when yours does, and keep up on their own while History is open. **Changes in other worktrees** in [Settings](Settings-and-Preferences#appearance) turns them off.
+
 Each commit is one line, in columns that line up down the list: the graph, its ref badges (a tag starts with a tag icon) and subject, the author with their identity badge, the short hash, the CI result (with [host integration](Host-Integration) on) and how long ago it was made. Only the rows on screen are drawn, however long the history is.
 
 - **More actions** takes the time's place while the pointer rests on a row.
