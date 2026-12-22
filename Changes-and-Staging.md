@@ -16,7 +16,7 @@ When the repository has a `CODEOWNERS` file (in `.github/`, `.gitlab/`, `docs/` 
 
 ## Staging and unstaging
 
-- Click a file's checkbox to stage or unstage it.
+- Click a file's checkbox to stage or unstage it. Its row is highlighted for a moment where it lands.
 - **Stage all** and **Unstage all** act on a whole section. Conflicted files have no **Stage all**: resolve them one at a time.
 - Select multiple files with Shift-click (everything between two clicks) or Ctrl/Cmd-click (one file at a time), then right-click for a group action: stage, unstage, stash, export as a patch, copy paths, or discard.
 - A selection can span both Staged and Unstaged. Then the group actions are stash, export as a patch, and copy paths; staging and unstaging need a selection within one section, and discarding a selection within Unstaged.
