@@ -7,7 +7,7 @@ The sidebar's list has **Checked out** (the current branch, with `HEAD`, its ahe
 ## Basics
 
 - **Double-click** a branch, or press **Enter** on it, to check it out.
-- **Right-click**, or use the row's **More actions** button, for every action: **Check out**, **Merge into current**, **Merge into current (no fast-forward)**, **Squash into current**, **Merge *main* into current** and [**Tidy up history…**](History-and-the-Commit-Graph#tidy-up-history) (on the current branch), **Rebase current onto…**, **Read through**, **Compare with current**, **New stacked branch…**, **Stack current on this**, **Remove from stack**, **Add note…**, **Rename…**, **Set upstream…**, **Unset upstream** and **Delete**. When the repository has a host there is **Open on host** too, and **Create pull request…** for a pushed branch with none yet, and a branch with an upstream has **Delete *upstream* on remote…**
+- **Right-click**, or use the row's **More actions** button, for every action: **Check out**, **Merge into current**, **Merge into current (no fast-forward)**, **Squash into current**, **Merge *main* into current** and [**Tidy up history…**](History-and-the-Commit-Graph#tidy-up-history) (on the current branch), **Rebase current onto…**, **Read through**, **Compare with current**, **New stacked branch…**, **Stack current on this**, **Remove from stack**, **Add note…**, **Rename…**, **Set upstream…**, **Unset upstream**, [**Keep local**](#keeping-a-branch-local) and **Delete**. When the repository has a host there is **Open on host** too, and **Create pull request…** for a pushed branch with none yet, and a branch with an upstream has **Delete *upstream* on remote…**
 - Each branch shows ahead/behind counts against its upstream; hover a row for when it was last committed to.
 - A branch named after an issue, such as `123-fix-login`, shows its number as a link to that issue on your Git host, built from the remote's URL (see [History](History-and-the-Commit-Graph#links-to-issues-and-pull-requests)). Clicking the number opens the issue without checking out the branch.
 - A branch checked out in another worktree is marked as such. See [Worktrees & Submodules](Worktrees-and-Submodules).
@@ -36,6 +36,18 @@ With [host integration](Host-Integration) or an [issue tracker](Issues-and-Track
 ## Upstreams
 
 **Set upstream…** picks the remote branch a branch tracks, and **Unset upstream** removes it, both without pushing. A branch's upstream is what pull, push, and the ahead/behind counts use.
+
+## Keeping a branch local
+
+Right-click a branch and choose **Keep local** to stop it being pushed by accident: an experiment, or work that isn't ready to be seen. A small disk marks it in the sidebar and the header.
+
+While it's on, Current Client holds back anything that would send the branch: **Push**, **Push and set upstream**, **Force-push**, **Push all** for a stack it's in, creating a pull request or merge request from it, and pushing a tag whose commits only it has. Each says why and offers **Allow pushing**, which is on the branch's menu too.
+
+- It holds back this app only. `git push` in a terminal still works.
+- What was already pushed stays on the remote.
+- Merge the branch into another, or start one from it, and pushing that one sends its commits. The push preview says how many.
+- In a repository with submodules that Git pushes along, a push that would take along new commits in a submodule with a branch kept local is stopped. Push those from the submodule first.
+- The mark is kept in this repository's own Git configuration on this computer. It follows a rename and goes when the branch is deleted. **Undo** after a deletion brings it back, and a branch created from [Recover](Undo-and-Recovering-Work) later needs marking again.
 
 ## Deleting a branch
 
