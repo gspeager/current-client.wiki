@@ -27,6 +27,15 @@ A new worktree has only the files Git tracks, so `.env`, local settings and inst
 - **Space:** on macOS (APFS), and on Linux with Btrfs or XFS, copies take next to no space until a file changes.
 - **Installed packages** can hold full paths to where they were installed, as a Python environment's scripts do. Install those again in the new worktree instead of copying them.
 
+## Running a setup task
+
+**No setup task**, in the same form, can be changed to one of the repository's [tasks](Worktree-Board-and-Tasks#tasks), to run in the new worktree once its files are copied. For a command that isn't listed, such as `npm ci`, use **Add a command** in Tasks first. The choice is remembered for the repository on this computer, and nothing in a repository can make it.
+
+- The command is shown for you to approve first, unless it and its file read just as they did when it was last approved in the repository.
+- Its result is shown under **Worktrees**, with **Stop** while it runs. Anything it leaves running in the background counts, and Stop ends that too. Its output is in Tasks, in the new worktree.
+- If the copy ran into a problem, the task isn't started. **Run** starts it.
+- A worktree can't be removed while one of its tasks is running.
+
 ## Submodules
 
 A submodule is another repository included inside yours at a specific commit. The **Submodules** section appears only in repositories that have them.
