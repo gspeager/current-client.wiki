@@ -38,6 +38,16 @@ Right-click a file, or use its **More actions** button:
 
 To stage only some of a hunk's lines, click their line numbers in the diff, then use the hunk's **Stage** button. See [The Diff Viewer](The-Diff-Viewer#staging-single-lines).
 
+## Fixing up an earlier commit
+
+A change to lines you wrote earlier on the branch, such as after a review comment, often belongs in the commit that wrote them. When every line a hunk changes or removes was last written by one unpushed commit on this branch, the hunk names that commit once the diff is up.
+
+- **Fixup into** the commit's hash commits just that hunk, as a fixup of it. Everything else stays as it was, staged or not.
+- **Fix up hunks…**, under the file list, lists every such hunk in the unstaged files with its commit, or in the staged ones while a staged file is open. It reads the first 200 files. Untick any to leave out, then make one fixup for each commit.
+- **Tidy up history…** is offered in the same place once fixups are waiting, and folds them in. See [Tidy up history](History-and-the-Commit-Graph#tidy-up-history).
+
+Nothing is offered when there's doubt: a hunk that only adds lines, or changes lines from more than one commit, or ones older than the branch, already pushed or only staged. The same goes for a branch with a merge in it, which Tidy up history can't rewrite, and for two commits with the same subject, since a fixup names its commit by that. In a partial clone nothing is offered at all, as finding who wrote a line can mean a download.
+
 ## Stashing some files
 
 Right-click a file, or a selection of files across Staged and Unstaged, and choose **Stash** to shelve only those, leaving everything else as it is. Other staged files stay staged and out of the stash. See [Stashes & Tags](Stashes-and-Tags).
