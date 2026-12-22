@@ -9,6 +9,7 @@ Settings shows one group at a time; pick one from the list on its left. In Go to
 - **Theme**: System, Dark or Light; Dark by default. System follows the operating system's setting.
 - **Density**: Comfortable or Compact, for how tightly History, the file list and the sidebar pack their rows.
 - **Commit sizes**: a bar on each commit in [History](History-and-the-Commit-Graph#browsing) for the lines it added and removed. Off by default.
+- **Changes in other worktrees**: a row in History for each of the repository's other worktrees with uncommitted changes. On by default.
 - **Lane colors**: Default, Vivid or Muted, for branches in the commit graph, branch pills and sidebar dots. Sample rows under it show the colors and density in effect.
 
 ## Git
