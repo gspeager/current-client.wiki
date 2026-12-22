@@ -13,6 +13,18 @@ Explore draws the repository from its own data in four modes: Code, a map of eve
 - **The slider**, **Code at**, steps through your tags, oldest first, to see the code grow. At a release, brightness is off.
 - The **Tests**, **Generated**, **Lockfiles** and **Binary** boxes choose what's shown. Lockfiles and binary files are off to begin with.
 
+### Just edited
+
+**Just edited**, beside **Commits** and **Age**, brightens the files written in the last 5, 15 or 60 minutes, by you or by any program working in the folder. The map keeps itself up to date while it's open.
+
+- **The brightest** files are the latest, and they dim in steps as time passes. Under the map are how many files were written and which was the latest, with its time.
+- **One tile** brightens and dims slowly while its file is being written. With reduced motion turned on in your system, it stays still.
+- **Worktrees**, shown when the repository has more than one, adds the edits in the others. A file edited in several has a frame and their number.
+- **Click a tile** to open an uncommitted file in Changes, or else its history.
+- **Pause** keeps the map as it is until **Resume**.
+
+Ignored files are left out, and so are files Git wrote as it switched branches, pulled, merged or rebased. Files it brings back uncommitted, such as from a stash, are included, and so are ones whose changes you discard. A deleted file has no time of its own, so it's timed from when the map first noticed it was gone, and one deleted before you turned **Just edited** on isn't marked. The times come from your disk: nothing is recorded, and what was seen is forgotten when you leave.
+
 ## Changes
 
 **Changes** maps only what differs, sized by lines changed:
