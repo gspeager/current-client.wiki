@@ -42,6 +42,20 @@ Until then your choices are kept while you look at other files or tabs, but not 
 
 Once every conflicted file is resolved, **Continue merge** in the composer becomes enabled. Edit the message if you like, then continue; the operation finishes with that message.
 
+### Conflicts that need no decision
+
+Some conflicts can be settled by a fixed rule. The strip under the file list counts them ("4 of 6 conflicts need no decision"), and **Review…** lists each with its reason and both sides:
+
+- Both sides made the same change, such as with different line endings.
+- The sides differ only in whitespace at the start or end of lines, or in blank lines.
+- The sides have the same imports in a different order.
+
+Nothing is changed until you accept. Clear the box beside any you want to decide yourself, then **Accept** keeps your branch's lines for the rest and marks a file resolved once it has no conflicts left. The app takes a [snapshot](Undo-and-Recovering-Work) first, and **Undo** in the strip brings the conflicts back, the latest accepted first, until their files change again, the operation ends or the app closes.
+
+In **Resolve**, the reason is shown on the conflict itself. There you also see where both sides only added lines, or have the same lines in a different order. The order may matter, so those aren't in the list.
+
+Lockfiles and generated files are never proposed, because a text merge of them is often wrong. Differences in whitespace are proposed only for languages where it has no meaning, so not in Python, YAML, Makefiles or Markdown, nor in a file with a string that runs over several lines.
+
 ### Viewing the file
 
 **Side by side** shows your branch's version on the left and the incoming branch's on the right, with only the lines that differ marked and each column numbered by that side's version of the file. **File** shows the file as it is on disk, conflict markers and all. A footer under either walks the conflict blocks ("Block 1 of 3", with previous and next; the same keys work here).
