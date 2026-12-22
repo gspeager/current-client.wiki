@@ -25,6 +25,7 @@ Every shortcut in one place, and the actions reachable from anywhere in the app.
 | <kbd>⌥↑</kbd> <kbd>⌥↓</kbd> | <kbd>Alt+↑</kbd> <kbd>Alt+↓</kbd> | Jump to the previous or next diff hunk |
 | <kbd>F7</kbd> <kbd>⇧F7</kbd> | <kbd>F7</kbd> <kbd>Shift+F7</kbd> | Jump to the next or previous diff hunk |
 | <kbd>S</kbd> <kbd>U</kbd> <kbd>D</kbd> | <kbd>S</kbd> <kbd>U</kbd> <kbd>D</kbd> | With focus in the diff, stage, unstage or discard the current hunk. Discard asks first |
+| <kbd>⇧↑</kbd> <kbd>⇧↓</kbd> | <kbd>Shift+↑</kbd> <kbd>Shift+↓</kbd> | In History, select [several commits](History-and-the-Commit-Graph#several-commits-as-one-change) to read as one change |
 | <kbd>⇧F10</kbd> | <kbd>Shift+F10</kbd> <kbd>Menu</kbd> | On a branch, file or commit row, open the row's actions menu, the same one right-click opens. <kbd>↑</kbd>, <kbd>↓</kbd>, <kbd>Home</kbd> and <kbd>End</kbd> move through it, and <kbd>Esc</kbd> closes it |
 
 ## Code map
