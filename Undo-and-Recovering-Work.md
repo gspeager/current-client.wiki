@@ -24,7 +24,7 @@ Deleting a branch shows its own **Undo** beside the delete action, which recreat
 
 Undo takes back Git operations. **Recover** in the Toolbox (**Recover discarded work** in Go to anything) takes back uncommitted work.
 
-Before a discard, checkout, stash, hard reset or undo that Current Client runs, it saves your tracked and untracked changes as a snapshot. Ignored files aren't included, and untracked files of 10 MB or more are left out, which the list says. Each snapshot shows its time, branch and the action that took it, with **Restore** for all of it or **Restore one file**. Restoring first saves what it overwrites, so it can be taken back too.
+Before a discard, checkout, stash, hard reset or undo that Current Client runs, and before it settles conflicts by rule or takes that back, it saves your tracked and untracked changes as a snapshot. Ignored files aren't included, and untracked files of 10 MB or more are left out, which the list says. Each snapshot shows its time, branch and the action that took it, with **Restore** for all of it or **Restore one file**. Restoring first saves what it overwrites, so it can be taken back too.
 
 Force-pushing, or deleting a branch whose commits nothing else reaches, keeps those commits too. Recover has **Create branch** to get them back.
 
