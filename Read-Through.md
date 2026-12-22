@@ -36,6 +36,10 @@ Facts about the whole change: the same checks as [what's staged](Committing-Chan
 
 The files that would conflict if the change, uncommitted work included, were merged into its target, or **Merges into** the target **cleanly**. Where the branch is checked out, the other branches it would conflict with and their files too. Opens by itself when something conflicts with the target. Merges are in memory, against what was last fetched, and leave nothing behind. It needs Git 2.38 or newer, and isn't shown in a partial clone, where merging would fetch.
 
+## Moved code
+
+How much of the change is code that only moved, such as **412 lines moved, 3 changed**, uncommitted work included. Opened, it lists each two files something moved between, the most first; click one to see where it went, and follow the [link in the diff](The-Diff-Viewer#moved-code) back to where it was. In the file list, a file code moved into or out of has a mark, and pointing at it says how much. Closed to start, and not shown when nothing moved.
+
 ## Tasks
 
 The last result of each of the worktree's [tasks](Worktree-Board-and-Tasks#tasks), and whether it ran on the code as it is now. Tasks ticked **On commit** or **On push** that haven't run there are listed as **not run here**. Its line says how many results are out of date, failed or passed. Opens by itself when one failed. Run them from Tasks.
