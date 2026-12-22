@@ -66,6 +66,17 @@ Selecting a commit opens the inspector, a fixed-width pane on the right: author,
 
 **Cherry-pick** and **Revert** also work on merge commits, using the changes the merge brought in, so a merged pull request can be backed out in one step.
 
+## Several commits as one change
+
+To see what a run of commits did together, select the first and **Shift**-click the last, or hold **Shift** with the up and down arrow keys. The inspector then lists the commits, who wrote them, and the files they changed between them, with one diff for each file. A line added in one commit and removed in a later one doesn't appear.
+
+- It compares the oldest commit's parent with the newest commit, as `git diff <oldest>^ <newest>` does. The repository's first commit can be part of it.
+- The commits run along one branch. A merge among them counts with everything it brought in. Commits on separate branches, or one that came in through a merge, can't be an end of the range, and the inspector says why.
+- Commits from other branches that are listed between the two aren't part of it, and aren't highlighted.
+- **Copy hashes**, in the inspector and in the right-click menu, copies every commit's hash, the newest first.
+
+A plain click or arrow key goes back to one commit.
+
 ## Links to issues and pull requests
 
 Issue, pull request and merge request references in a commit's subject or body are links: `#123`, `!45` on GitLab hosts, and `group/project#12`. Clicking one opens the page on your Git host in your browser, or with host integration on, the issue in the app. With a Jira or OpenProject [tracker](Issues-and-Trackers#issue-trackers) set, `PROJ-123` and `OP#123` link too. With integration off, links are built from the remote's address alone and nothing is asked; with it on, History asks once for each referenced issue's title, for its hover card. github.com and gitlab.com are recognized by name, and a provider set in Settings → Integrations wins; a self-hosted server gets GitLab-style links when its name contains "gitlab" or the project is in a nested group, and GitHub-style links otherwise.
