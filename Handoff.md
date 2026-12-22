@@ -34,7 +34,7 @@ Everything below follows what's chosen here.
 
 ## Summary
 
-- **The headline:** files changed, lines added and removed, the commits ahead and behind, and how many files are read, with a bar. Click it to read.
+- **The headline:** files changed, lines added and removed, the commits ahead and behind, how many lines are [moved code](Read-Through#moved-code), and how many files are read, with a bar. Click it to read.
 - **Where it changed:** the folders the change touches, in the colors [Explore](Explore) gives them, with how many of each folder's files are read, and which to read first. **Structure** opens the drawing.
 - **How it was built:** a bar for each commit, oldest first, its height the lines it wrote, with the lines it rewrote of earlier commits' work marked on it. Point at one for its subject and counts.
 - **Checks,** a line each: uncommitted files, whether it merges cleanly into its target, other branches it would conflict with, the last result of each task, anything [worth a second look](Read-Through#worth-a-second-look), and the other worktrees with how many collide with this one. One that needs a look opens its view.
