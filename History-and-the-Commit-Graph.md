@@ -17,7 +17,7 @@ One highlight applies at a time: choosing a lane clears an author, and the other
 
 ## Searching and filtering
 
-The toolbar has a free-text search (subject, author, or SHA) and a branch select: all branches (the default), the current branch, or a specific one. Your choice of branch is remembered next time; if that branch no longer exists, History shows all branches. Stashes are never part of the list, and with all branches shown, the line under it says so. **Read through**, in the toolbar, opens [Read Through](Read-Through) for the branch.
+The toolbar has a free-text search (subject, author, or SHA) and a branch select: all branches (the default), the current branch, or a specific one. Your choice of branch is remembered next time; if that branch no longer exists, History shows all branches. Stashes are never part of the list, and with all branches shown, the line under it says so. Commits that only a coding agent's checkpoints (`refs/agents/`) or Git's background prefetch (`refs/prefetch/`) reach are left out too. **Read through**, in the toolbar, opens [Read Through](Read-Through) for the branch.
 
 **First parent only**, beside the branch select, follows only each merge's first parent. A repository that merges everything then reads as its main line of merges, without every side branch's commits in between. The graph draws that line as one lane, and a merge's details still list every parent. It works with the branch select (with all branches, each branch adds its own first-parent line) and with the filters, and is remembered like the branch choice.
 
