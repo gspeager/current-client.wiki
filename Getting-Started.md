@@ -29,6 +29,13 @@ Each tab remembers its own state while the app is open: the active view, the sel
 ### From outside the app
 
 - **From a terminal:** run `current-client` with a repository's path, such as `current-client .` for the folder you're in. If it's already running, that window opens the repository in a tab, or focuses the tab that has it. The `.deb` and `.rpm` install the command. Elsewhere, **Settings → Tools and folders → Terminal command → Install** adds it, after showing where: `~/.local/bin` on macOS and Linux (if that folder isn't on your `PATH`, Settings shows the line to add to your shell), and on Windows a folder of the app's own that it adds to your `PATH`, for new terminals. The command returns straight away. **Remove** takes it out.
+- **Straight to a view:** `current-client history`, `blame`, `show` and `handoff` open the repository that holds the folder you're in, and go there:
+  - `current-client history` shows the history, or a branch's or a file's with its name after it. A branch comes before a file of the same name; `./name` means the file.
+  - `current-client blame <file>` shows who last changed each line.
+  - `current-client show <commit>` shows the history from a commit on, with it selected. Name it by its ID, a tag or anything else Git takes for one.
+  - `current-client handoff` opens Handoff for the branch that's checked out, or the one named after it.
+
+  A script, an editor or an agent can run them too. What can't be found is said in the app. A folder with one of these names still opens with `current-client ./history`, and a link can't use them.
 - **From a link:** `current-client://open?path=/path/to/repo` does the same for a repository Current Client already knows. For any other, it shows the full path and asks first, because a repository's settings can run programs once Git reads it. A link never clones, runs anything or contacts anything, and network paths are refused.
 - **From the file manager:** on Windows, right-click a folder and choose **Open in Current Client**. On Linux, use **Open With Other Application**. On macOS, drop a folder on the app's icon.
 
